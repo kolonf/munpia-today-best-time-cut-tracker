@@ -405022,5 +405022,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-11-29T19:00:45.476344+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623279",
+        "title": "퇴사한 13년차 PD가 알고 보니 에이스였음",
+        "author": "윤준모",
+        "view_count": 551,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626073",
+        "title": "미국이 먼저 배신했으니 무너뜨려도 괜찮겠죠?",
+        "author": "브리쓰",
+        "view_count": 370,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623802",
+        "title": "세상은 니들이 지키세요",
+        "author": "루리나",
+        "view_count": 218,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "622650",
+        "title": "하와이에서 보물 찾으니 거물들이 집착함",
+        "author": "지나83",
+        "view_count": 124,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "623241",
+        "title": "버려진 미국 농장으로 전세계 식량을 쥐어버림",
+        "author": "한탄경",
+        "view_count": 91,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "622720",
+        "title": "전주 이씨가 일제를 파먹음",
+        "author": "Merkava",
+        "view_count": 75,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625413",
+        "title": "또라이 천재셰프를 해고했으면 뒷수습은 알아서 하세요",
+        "author": "오태혁",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "623110",
+        "title": "퇴직금 대신 받은 낚시터에 재벌들이 줄을 섰다",
+        "author": "아이아이엔",
+        "view_count": 48,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "624464",
+        "title": "글로벌 대기업 과장의 성과급 때문에 회사가 뒤집어짐",
+        "author": "카이남",
+        "view_count": 40,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627052",
+        "title": "신의 눈을 가지고 세상 모든 비리를 생중계하는 유튜버",
+        "author": "신들의정원",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
