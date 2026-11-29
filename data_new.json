@@ -407422,5 +407422,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-11-30T08:30:38.552968+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "622898",
+        "title": "해고 후 1조로 힐링하는데 투자가 자꾸 대박남",
+        "author": "원일더",
+        "view_count": 819,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622477",
+        "title": "월가를 뒤집어 엎은 사람은 한국의 기러기 아빠였다",
+        "author": "팥빵맨",
+        "view_count": 491,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "622860",
+        "title": "회귀해서 가족만 챙겼는데 인생이 술술 풀림",
+        "author": "방탄커피",
+        "view_count": 330,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "624080",
+        "title": "망한 무인도를 샀는데 복원이 너무 쉽다",
+        "author": "야근중독",
+        "view_count": 153,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "624546",
+        "title": "간판 예능 만들어줬더니 해고당함",
+        "author": "진필.",
+        "view_count": 106,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "625584",
+        "title": "해고당한 기사는 황실의 데릴사위",
+        "author": "방구석용사",
+        "view_count": 85,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627326",
+        "title": "1％ VIP 전담 주치의를 해고하면 벌어지는 일",
+        "author": "여성작가",
+        "view_count": 70,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "624240",
+        "title": "규격 외 등급 초각성으로 탑 등반",
+        "author": "크림뽕",
+        "view_count": 61,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "624937",
+        "title": "버림받은 E급 짐꾼, 회귀해 최초(EX)를 독식함",
+        "author": "기세(氣勢)",
+        "view_count": 50,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625739",
+        "title": "999레벨로 탑 99개 깼더니 다시 1층이랍니다",
+        "author": "명도파민",
+        "view_count": 41,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
