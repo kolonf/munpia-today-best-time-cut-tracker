@@ -403966,5 +403966,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-11-29T12:30:40.538988+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623595",
+        "title": "특수요원이 미국 깡촌에 집 샀더니 대박남",
+        "author": "글빚",
+        "view_count": 694,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626119",
+        "title": "이혼했으니 아내의 경험치부터 뺐겠습니다",
+        "author": "플로우77",
+        "view_count": 358,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623732",
+        "title": "먼치킨 소환사의 탑 사용법",
+        "author": "곰대리",
+        "view_count": 224,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626653",
+        "title": "해고했으니 제가 키운 연예인들 스탯은 몰수할게요",
+        "author": "버드와칭",
+        "view_count": 113,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "623850",
+        "title": "천재 포수인 줄 알고 선수들이 줄을 섬",
+        "author": "페디아",
+        "view_count": 90,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "616450",
+        "title": "무한동력 셸터를 독점했다",
+        "author": "겡가",
+        "view_count": 73,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625401",
+        "title": "해고후 초월급 융합 능력으로 헬난이도 탑 공략",
+        "author": "설필",
+        "view_count": 60,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627085",
+        "title": "삼국지 기령, 천하의 대장군이 되다",
+        "author": "골드그린",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "625875",
+        "title": "해고당한 짐꾼이 경험치 1,000배 대마법사였다",
+        "author": "진독자",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626625",
+        "title": "1982",
+        "author": "팥고당",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
