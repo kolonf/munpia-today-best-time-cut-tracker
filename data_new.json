@@ -406558,5 +406558,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-11-30T04:00:46.847444+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624299",
+        "title": "배신당한 국정원 직원이 1890 미국 대재벌이 되었다",
+        "author": "코락스",
+        "view_count": 703,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "623671",
+        "title": "나를 제명한 의사협회가 내 신약이 필요해짐",
+        "author": "크로노크",
+        "view_count": 419,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623548",
+        "title": "해고된 힐러가 딜러로 대박남",
+        "author": "구채",
+        "view_count": 277,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "622463",
+        "title": "재능 농사로 만든 스킬 팝니다",
+        "author": "곰산타",
+        "view_count": 138,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "623340",
+        "title": "나만 천사의 언어가 들린다",
+        "author": "피너피넛",
+        "view_count": 99,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "621323",
+        "title": "사이버펑크의 슈퍼히어로는 퇴근하고 싶다",
+        "author": "편곤",
+        "view_count": 81,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "624672",
+        "title": "퇴직금 대신 판권 받은 PD앞에 방송국이 무릎꿇음",
+        "author": "하몽크래커",
+        "view_count": 61,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "625401",
+        "title": "해고후 초월급 융합 능력으로 헬난이도 탑 공략",
+        "author": "설필",
+        "view_count": 55,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627348",
+        "title": "천재로 환생당한 뒤 힐링함",
+        "author": "초코팝",
+        "view_count": 46,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626653",
+        "title": "해고했으니 제가 키운 연예인들 스탯은 몰수할게요",
+        "author": "버드와칭",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
