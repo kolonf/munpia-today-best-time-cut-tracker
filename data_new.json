@@ -410878,5 +410878,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-01T07:00:46.453864+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623272",
+        "title": "배신당한 S급 헌터가 EX급 특성으로 탑 등반",
+        "author": "카피캣",
+        "view_count": 837,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "623199",
+        "title": "탑을 나만 깰 수 있는데 해고당함",
+        "author": "므닐",
+        "view_count": 410,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623364",
+        "title": "뇌절 대통령이 공산당 박살내고 전 세계를 다 씹어먹음",
+        "author": "느린손",
+        "view_count": 270,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "623105",
+        "title": "장희빈의 오빠로 살아남기",
+        "author": "누텔라.",
+        "view_count": 155,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625893",
+        "title": "해고당하고 EX급 무공서 제작 각성함",
+        "author": "자까떼껄룩",
+        "view_count": 105,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "624659",
+        "title": "봉쇄된 서울 아포칼립스에서 나만 공간이동함",
+        "author": "육개장.",
+        "view_count": 87,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "624672",
+        "title": "퇴직금 대신 판권 받은 PD앞에 방송국이 무릎꿇음",
+        "author": "하몽크래커",
+        "view_count": 72,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626653",
+        "title": "해고했으니 제가 키운 연예인들 스탯은 몰수할게요",
+        "author": "버드와칭",
+        "view_count": 59,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626002",
+        "title": "내쫓았으니 여포는 알아서 막으세요",
+        "author": "동시",
+        "view_count": 50,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626502",
+        "title": "해고당한 날, 노숙자를 주웠더니 돈벼락이 쏟아짐",
+        "author": "소리얀",
+        "view_count": 40,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
