@@ -410974,5 +410974,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-01T07:30:42.788335+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623272",
+        "title": "배신당한 S급 헌터가 EX급 특성으로 탑 등반",
+        "author": "카피캣",
+        "view_count": 856,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622193",
+        "title": "스킬 흡수로 비자발적 전쟁영웅",
+        "author": "휴헤",
+        "view_count": 428,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623732",
+        "title": "먼치킨 소환사의 탑 사용법",
+        "author": "곰대리",
+        "view_count": 278,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "623105",
+        "title": "장희빈의 오빠로 살아남기",
+        "author": "누텔라.",
+        "view_count": 157,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "623919",
+        "title": "해고당한 개발자가 만든 AI가 국가 재앙급임",
+        "author": "냥재",
+        "view_count": 109,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "624659",
+        "title": "봉쇄된 서울 아포칼립스에서 나만 공간이동함",
+        "author": "육개장.",
+        "view_count": 89,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626653",
+        "title": "해고했으니 제가 키운 연예인들 스탯은 몰수할게요",
+        "author": "버드와칭",
+        "view_count": 73,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "624963",
+        "title": "생방송 켰더니 놈들의 치부가 자막으로 뜬다",
+        "author": "무성(無聲)",
+        "view_count": 63,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "622999",
+        "title": "세상이 터졌는데 내 병원만 대박남",
+        "author": "디오피",
+        "view_count": 50,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625921",
+        "title": "영웅 안 합니다, 알아서 지키세요",
+        "author": "도도한강동",
+        "view_count": 40,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
