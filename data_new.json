@@ -408958,5 +408958,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-11-30T19:00:48.409846+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "622150",
+        "title": "해고 후 파워볼 당첨으로 인생 역전",
+        "author": "발렌타",
+        "view_count": 670,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622418",
+        "title": "이혼 해고 후 냥줍했더니 복권 당첨에 카페 대박남",
+        "author": "마인부유",
+        "view_count": 404,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "625196",
+        "title": "S급탱커 해고했으니 대한민국 협회는 각오 단단히 하세요",
+        "author": "MaUna",
+        "view_count": 230,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "624988",
+        "title": "주식 대박날 줄 모르고 해고에 이혼당하고 버림받음",
+        "author": "늬파랑",
+        "view_count": 143,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "623363",
+        "title": "무공 익힌 직장인도 출근합니다",
+        "author": "창조소설러",
+        "view_count": 105,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "625501",
+        "title": "추방했으면 일본은 알아서 지키세요",
+        "author": "릴리프현",
+        "view_count": 81,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626850",
+        "title": "고졸 망나니가 돈이 너무 많음",
+        "author": "전장범",
+        "view_count": 65,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "624464",
+        "title": "글로벌 대기업 과장의 성과급 때문에 회사가 뒤집어짐",
+        "author": "카이남",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626924",
+        "title": "경질 당했는데 300억 잭팟이 터짐.",
+        "author": "글로운",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626214",
+        "title": "선협에서 내 무덤 2만 개를 털어 먹음",
+        "author": "악연(惡緣)",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
