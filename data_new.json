@@ -409726,5 +409726,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-11-30T23:30:44.134651+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "622153",
+        "title": "코인으로 1조 벌고 은퇴했다",
+        "author": "월백남",
+        "view_count": 715,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622982",
+        "title": "천재배우가 색마를 숨김",
+        "author": "쏘하이",
+        "view_count": 333,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626653",
+        "title": "해고했으니 제가 키운 연예인들 스탯은 몰수할게요",
+        "author": "버드와칭",
+        "view_count": 219,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "623500",
+        "title": "EX급 포식 능력을 각성했다.",
+        "author": "잔나비V",
+        "view_count": 120,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627371",
+        "title": "알아서 지키라길래 핵무장합니다",
+        "author": "꼬노네",
+        "view_count": 87,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626795",
+        "title": "미국이 무시하니 국방력에 올인하겠습니다",
+        "author": "브리쓰",
+        "view_count": 70,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625023",
+        "title": "무림맹 무사는 퇴사후, 파이어족",
+        "author": "컨트리셰프",
+        "view_count": 57,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "622992",
+        "title": "미국 포도밭에서 와인 만드니까 달러가 쏟아짐",
+        "author": "페이지원",
+        "view_count": 50,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "625976",
+        "title": "욕먹을수록 돈이 복사된다",
+        "author": "강그리니",
+        "view_count": 40,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626440",
+        "title": "천살성이 회귀함",
+        "author": "블루티풀",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
