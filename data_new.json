@@ -407710,5 +407710,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-11-30T11:00:47.269694+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624733",
+        "title": "해고했으면 영약은 알아서 만드세요",
+        "author": "즈즈브브",
+        "view_count": 753,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "621429",
+        "title": "나 혼자만 사기급 스킬로 탑 S급 클리어",
+        "author": "백륜",
+        "view_count": 449,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "625185",
+        "title": "파면당한 기사가 적대국으로 가니 각성함",
+        "author": "시르베르",
+        "view_count": 254,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "625595",
+        "title": "33333년 산 드래곤의 유산을 얻었다!",
+        "author": "고독한아재",
+        "view_count": 131,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625413",
+        "title": "또라이 천재셰프를 해고했으면 뒷수습은 알아서 하세요",
+        "author": "오태혁",
+        "view_count": 98,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627326",
+        "title": "1％ VIP 전담 주치의를 해고하면 벌어지는 일",
+        "author": "여성작가",
+        "view_count": 83,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625894",
+        "title": "폐업했으니까 S급 무기는 알아서 만드세요",
+        "author": "이소파",
+        "view_count": 68,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "624963",
+        "title": "생방송 켰더니 놈들의 치부가 자막으로 뜬다",
+        "author": "무성(無聲)",
+        "view_count": 57,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "622298",
+        "title": "해고했으니 무림은 알아서 지키세요",
+        "author": "어른호박",
+        "view_count": 44,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "622881",
+        "title": "해고당한 마사지사는 신의 손을 가졌다",
+        "author": "mirtail",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
