@@ -638591,5 +638591,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-01T15:00:47.779505+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623845",
+        "title": "F급이라 이혼당했는데, 전처의 S급을 이자까지 회수함",
+        "author": "텐버드",
+        "view_count": 2445,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "617136",
+        "title": "만렙 블랙 요원은 쉬고 싶다",
+        "author": "임완",
+        "view_count": 1301,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "616072",
+        "title": "메이저리그 먹튀의 회귀",
+        "author": "크림커피",
+        "view_count": 1015,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "623641",
+        "title": "늙어서 해고당한 헌터들을 회춘시켰다",
+        "author": "귀농재벌",
+        "view_count": 736,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "623690",
+        "title": "나 혼자만 빠른무한으로 마석 캡니다",
+        "author": "후양煦揚",
+        "view_count": 566,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "623927",
+        "title": "폭염 세상에 나 혼자 빙결법사로 힐링 재벌",
+        "author": "필드스틱",
+        "view_count": 479,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625185",
+        "title": "파면당한 기사가 적대국으로 가니 각성함",
+        "author": "시르베르",
+        "view_count": 394,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "622463",
+        "title": "재능 농사로 만든 스킬 팝니다",
+        "author": "곰산타",
+        "view_count": 339,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "618813",
+        "title": "초월급 헌터가 버림받았다",
+        "author": "빌림",
+        "view_count": 265,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "621285",
+        "title": "알아서 하지 말고 와서 신점이나 보세요",
+        "author": "안복",
+        "view_count": 219,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
