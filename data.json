@@ -639455,5 +639455,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-01T19:30:43.931145+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "618930",
+        "title": "해고당한 천재 작가인데 돈이 계속 벌림",
+        "author": "전능원",
+        "view_count": 2599,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "617942",
+        "title": "선조가 고종보다 근대화를 잘함",
+        "author": "슈타인호프",
+        "view_count": 1470,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623652",
+        "title": "강대국 눈치 안보고 전쟁합니다 미사일은 알아서 막으세요",
+        "author": "미친재능",
+        "view_count": 1057,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "622225",
+        "title": "델타포스는 방송도 잘함",
+        "author": "인스톨",
+        "view_count": 745,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "620285",
+        "title": "국정원 관두고 독재자 됐더니 전세계가 친해지려 안달남",
+        "author": "참숯닭구이",
+        "view_count": 602,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "620781",
+        "title": "로펌에서 해고당한 변호사에게 의뢰인이 다 따라옴",
+        "author": "뽕따팬더",
+        "view_count": 480,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "623850",
+        "title": "천재 포수인 줄 알고 선수들이 줄을 섬",
+        "author": "페디아",
+        "view_count": 408,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "618409",
+        "title": "지구가 멸망한다길래 대한민국을 옮겼다",
+        "author": "그랜드파파",
+        "view_count": 354,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "618998",
+        "title": "흑화한 시스템으로 천재 작곡가가 되었다!",
+        "author": "담덕™",
+        "view_count": 278,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "624602",
+        "title": "해고했으면 한국은 알아서 지키세요, 힐링이나 할 거니까",
+        "author": "늬파랑",
+        "view_count": 216,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
