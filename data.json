@@ -639167,5 +639167,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-01T18:00:52.074898+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623916",
+        "title": "남작가 장남은 무신이었다",
+        "author": "넉울히",
+        "view_count": 2524,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "612097",
+        "title": "퇴사 후 요트 타고 힐링 유튜버",
+        "author": "그레이c",
+        "view_count": 1569,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "616122",
+        "title": "날 해고한 회사의 공장이 멈췄다",
+        "author": "잡탕드래곤",
+        "view_count": 1070,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "620770",
+        "title": "해고했으면, 새로운 탑은 알아서 공략하세요",
+        "author": "필쏘글",
+        "view_count": 830,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "622150",
+        "title": "해고 후 파워볼 당첨으로 인생 역전",
+        "author": "발렌타",
+        "view_count": 598,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "622898",
+        "title": "해고 후 1조로 힐링하는데 투자가 자꾸 대박남",
+        "author": "원일더",
+        "view_count": 496,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "614739",
+        "title": "각하의 정치가 대국적임",
+        "author": "빅타이거",
+        "view_count": 413,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "622049",
+        "title": "21세기 영국 백작으로 살아가는 법",
+        "author": "콘페이토",
+        "view_count": 355,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "621511",
+        "title": "퇴사 후 힐링하려는데 망해가던 섬이 자꾸 잘됨",
+        "author": "닮은계란",
+        "view_count": 281,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "617604",
+        "title": "월세밀린 한의사 재벌친부와 깐부먹다",
+        "author": "가프",
+        "view_count": 245,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
