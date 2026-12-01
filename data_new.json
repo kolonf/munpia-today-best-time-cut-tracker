@@ -414238,5 +414238,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-02T03:30:38.544637+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624299",
+        "title": "배신당한 국정원 직원이 1890 미국 대재벌이 되었다",
+        "author": "코락스",
+        "view_count": 748,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626073",
+        "title": "미국이 먼저 배신했으니 무너뜨려도 괜찮겠죠?",
+        "author": "브리쓰",
+        "view_count": 394,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623850",
+        "title": "천재 포수인 줄 알고 선수들이 줄을 섬",
+        "author": "페디아",
+        "view_count": 222,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626234",
+        "title": "미국에서 해고당하고 1조 복권 터졌다",
+        "author": "주맛사탕",
+        "view_count": 131,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625501",
+        "title": "추방했으면 일본은 알아서 지키세요",
+        "author": "릴리프현",
+        "view_count": 102,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "625566",
+        "title": "해고했으면 보스는 알아서 잡으세요",
+        "author": "해고냥이",
+        "view_count": 76,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625739",
+        "title": "999레벨로 탑 99개 깼더니 다시 1층이랍니다",
+        "author": "명도파민",
+        "view_count": 60,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "623703",
+        "title": "대학원생인 내가 조조군의 일등 책사",
+        "author": "찾는꽃",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626356",
+        "title": "마법이 생겼는데 생활형임",
+        "author": "말글",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626264",
+        "title": "해고했으면 미래는 알아서 확인하세요",
+        "author": "연어캔",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
