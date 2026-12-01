@@ -413566,5 +413566,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-01T23:30:48.318262+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "622153",
+        "title": "코인으로 1조 벌고 은퇴했다",
+        "author": "월백남",
+        "view_count": 713,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626073",
+        "title": "미국이 먼저 배신했으니 무너뜨려도 괜찮겠죠?",
+        "author": "브리쓰",
+        "view_count": 350,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623927",
+        "title": "폭염 세상에 나 혼자 빙결법사로 힐링 재벌",
+        "author": "필드스틱",
+        "view_count": 238,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "623500",
+        "title": "EX급 포식 능력을 각성했다.",
+        "author": "잔나비V",
+        "view_count": 118,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "624659",
+        "title": "봉쇄된 서울 아포칼립스에서 나만 공간이동함",
+        "author": "육개장.",
+        "view_count": 86,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "623823",
+        "title": "해고시킨 의사가 자꾸만 거물이 되어간다",
+        "author": "글택",
+        "view_count": 68,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "622992",
+        "title": "미국 포도밭에서 와인 만드니까 달러가 쏟아짐",
+        "author": "페이지원",
+        "view_count": 55,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "625948",
+        "title": "아포칼립스 전에 초월급 냉장고를 얻었다",
+        "author": "[이태화]",
+        "view_count": 45,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "625186",
+        "title": "등록금 털어 영화에 투자했더니 충무로 재벌됨",
+        "author": "꼬노네",
+        "view_count": 36,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626440",
+        "title": "천살성이 회귀함",
+        "author": "블루티풀",
+        "view_count": 31,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
