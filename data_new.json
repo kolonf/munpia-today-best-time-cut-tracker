@@ -415006,5 +415006,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-02T08:00:48.773204+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624226",
+        "title": "추방당한 서포터가 버프를 회수했다",
+        "author": "범미르",
+        "view_count": 879,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "623241",
+        "title": "버려진 미국 농장으로 전세계 식량을 쥐어버림",
+        "author": "한탄경",
+        "view_count": 431,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623850",
+        "title": "천재 포수인 줄 알고 선수들이 줄을 섬",
+        "author": "페디아",
+        "view_count": 273,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "624546",
+        "title": "간판 예능 만들어줬더니 해고당함",
+        "author": "진필.",
+        "view_count": 154,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625501",
+        "title": "추방했으면 일본은 알아서 지키세요",
+        "author": "릴리프현",
+        "view_count": 110,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "620438",
+        "title": "해고당한 무림맹주가 중세판타지에서 무공으로 휩쓸고 다님",
+        "author": "단군하부지",
+        "view_count": 85,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "624395",
+        "title": "이혼해고후 국가권력급 초지능을 각성했다",
+        "author": "리얼탄산",
+        "view_count": 71,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "625888",
+        "title": "미국 시골 폐가 샀더니 1조짜리 지하 벙커가 발견됐다",
+        "author": "황자리",
+        "view_count": 55,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "624300",
+        "title": "문종을 죽인 어의가 되었다",
+        "author": "일광자",
+        "view_count": 45,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626548",
+        "title": "58억 로또 맞고 병원 차린 돌싱 의사",
+        "author": "사랑사구",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
