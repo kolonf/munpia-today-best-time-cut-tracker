@@ -417214,5 +417214,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-02T23:30:41.002365+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624299",
+        "title": "배신당한 국정원 직원이 1890 미국 대재벌이 되었다",
+        "author": "코락스",
+        "view_count": 662,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622650",
+        "title": "하와이에서 보물 찾으니 거물들이 집착함",
+        "author": "지나83",
+        "view_count": 381,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "622463",
+        "title": "재능 농사로 만든 스킬 팝니다",
+        "author": "곰산타",
+        "view_count": 241,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "623919",
+        "title": "해고당한 개발자가 만든 AI가 국가 재앙급임",
+        "author": "냥재",
+        "view_count": 117,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "622867",
+        "title": "아포칼립스에서 나 혼자 힐링 셸터를 운영합니다",
+        "author": "농어촌작가",
+        "view_count": 83,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "624286",
+        "title": "재앙급 마왕이 꼬마 소환사에게 소환당해 지구로 귀환함",
+        "author": "카라닥",
+        "view_count": 70,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "623935",
+        "title": "중졸 배달맨! 서울 땅 다 내꺼!",
+        "author": "상상너머",
+        "view_count": 57,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "623539",
+        "title": "천마가 국정원을 장악했다",
+        "author": "proveme",
+        "view_count": 50,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "620584",
+        "title": "내가 후원해서 키운 애들이 너무 거물이 되어버렸다",
+        "author": "그야재미",
+        "view_count": 40,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627065",
+        "title": "나 혼자 스킬 현질로 초월급 헌터",
+        "author": "싱숗",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
