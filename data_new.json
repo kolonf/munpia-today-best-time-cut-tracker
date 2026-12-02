@@ -417022,5 +417022,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-02T22:30:39.012793+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624055",
+        "title": "회귀한 코인 재벌인 줄 모르고 아내가 이혼하자함",
+        "author": "백건우.",
+        "view_count": 721,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624080",
+        "title": "혼자 살려고 샀는데 무인도가 자꾸 대박남",
+        "author": "야근중독",
+        "view_count": 394,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623199",
+        "title": "탑을 나만 깰 수 있는데 해고당함",
+        "author": "므닐",
+        "view_count": 272,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "623269",
+        "title": "중세 영주님이 너무 유능함",
+        "author": "시인단테",
+        "view_count": 129,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626795",
+        "title": "미국이 무시하니 국방력에 올인하겠습니다",
+        "author": "브리쓰",
+        "view_count": 88,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "624286",
+        "title": "재앙급 마왕이 꼬마 소환사에게 소환당해 지구로 귀환함",
+        "author": "카라닥",
+        "view_count": 69,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "624300",
+        "title": "문종을 죽인 어의가 되었다",
+        "author": "일광자",
+        "view_count": 57,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "623557",
+        "title": "해고당한 헌터가 귀촌했더니 거물들이 몰려옴",
+        "author": "참새친구",
+        "view_count": 50,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627207",
+        "title": "재벌집 막내 아들로 다시 태어났는데 축구 천재임",
+        "author": "싱숗",
+        "view_count": 44,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626214",
+        "title": "6만 번 죽었더니 선협 세계가 통째로 내 창고임",
+        "author": "악연(惡緣)",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
