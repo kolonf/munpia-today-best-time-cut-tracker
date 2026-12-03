@@ -419134,5 +419134,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-03T13:30:40.146463+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623652",
+        "title": "강대국 눈치 안보고 전쟁합니다 미사일은 알아서 막으세요",
+        "author": "미친재능",
+        "view_count": 727,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626081",
+        "title": "필요없다고 쫓아냈으니 헬 난이도는 알아서 하세요",
+        "author": "글쓰는벌레",
+        "view_count": 398,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623978",
+        "title": "100조 코인 지갑 열자마자 퇴사갈겼습니다",
+        "author": "매트",
+        "view_count": 247,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "623823",
+        "title": "해고시킨 의사가 자꾸만 거물이 되어간다",
+        "author": "글택",
+        "view_count": 121,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "622745",
+        "title": "빙의 첫날 해고당한 금융황제",
+        "author": "팟장",
+        "view_count": 92,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626764",
+        "title": "우리의 회귀를 이순신에게 알리지 마라",
+        "author": "이소파",
+        "view_count": 72,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626622",
+        "title": "퇴출당한 헌터가 캐나다에서 잘나감",
+        "author": "와인조아",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628574",
+        "title": "은퇴당하는 날 사법고시 붙었습니다",
+        "author": "주맛사탕",
+        "view_count": 48,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "623974",
+        "title": "6.25 전쟁의 말단 장교가 되었다.",
+        "author": "디용",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627443",
+        "title": "방출당한 서포터는 천마였다",
+        "author": "쾌조",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
