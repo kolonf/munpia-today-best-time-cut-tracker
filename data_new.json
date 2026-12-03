@@ -420958,5 +420958,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-04T05:00:49.726396+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623896",
+        "title": "파워볼 당첨 후 휴게소 차려서 힐링합니다",
+        "author": "연진(連進)",
+        "view_count": 673,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624522",
+        "title": "삼국지, 나 혼자 무력 255로 시작한다!",
+        "author": "최선을다해",
+        "view_count": 404,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623105",
+        "title": "장희빈의 오빠로 살아남기",
+        "author": "누텔라.",
+        "view_count": 248,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626338",
+        "title": "해고해 놓고 멸망까지 막아달라는 건 뭡니까",
+        "author": "크림뽕",
+        "view_count": 129,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "623069",
+        "title": "죽음을 독점했다.",
+        "author": "태대비",
+        "view_count": 94,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "624670",
+        "title": "PC방 말아먹고 캔 비트코인이 40만 개였다",
+        "author": "쓸쓸한배",
+        "view_count": 75,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "624458",
+        "title": "야간 편의점 알바는 규칙을 어기지 않는다",
+        "author": "밝은들판",
+        "view_count": 65,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "624268",
+        "title": "해고당하고 차린 백반집에 거물들이 줄 섬",
+        "author": "[덕우]",
+        "view_count": 59,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627062",
+        "title": "아포칼립스 쉘터에서 쫓겨났으니 알아서 힐링할게요",
+        "author": "마에스토소",
+        "view_count": 50,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626776",
+        "title": "내 이기어검은 사거리가 무제한이다",
+        "author": "글글겔겔",
+        "view_count": 42,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
