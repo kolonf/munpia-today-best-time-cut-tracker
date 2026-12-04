@@ -423166,5 +423166,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-05T04:30:38.063803+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623548",
+        "title": "해고된 힐러가 딜러로 대박남",
+        "author": "구채",
+        "view_count": 676,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "623364",
+        "title": "뇌절 대통령이 공산당 박살내고 전 세계를 다 씹어먹음",
+        "author": "느린손",
+        "view_count": 392,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623978",
+        "title": "100조 코인 지갑 열자마자 퇴사갈겼습니다",
+        "author": "매트",
+        "view_count": 249,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "624128",
+        "title": "회귀했으니 인터넷은 이제 제 겁니다",
+        "author": "Guybrush",
+        "view_count": 141,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625888",
+        "title": "미국 시골 폐가 샀더니 1조짜리 지하 벙커가 발견됐다",
+        "author": "황자리",
+        "view_count": 95,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "625186",
+        "title": "등록금 털어 영화에 투자했더니 충무로 재벌됨",
+        "author": "꼬노네",
+        "view_count": 80,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627757",
+        "title": "귀환하면 집이 가난해야 하는거 아니야!",
+        "author": "공학박사형",
+        "view_count": 67,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628773",
+        "title": "한물간 헌터의 회귀",
+        "author": "마지막검사",
+        "view_count": 56,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626949",
+        "title": "텍사스 깡촌 수의사는 동물 말이 들림",
+        "author": "네발의사",
+        "view_count": 46,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628312",
+        "title": "해고 당한 삼촌이 3스타 셰프라고?",
+        "author": "건쇼",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
