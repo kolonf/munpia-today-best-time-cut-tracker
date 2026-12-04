@@ -656255,5 +656255,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-05T08:30:47.971933+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "619162",
+        "title": "해고당한 셰프가 너무 유능함",
+        "author": "탈주병",
+        "view_count": 2594,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622322",
+        "title": "저는 지쳤으니까 한국은 알아서 지키세요",
+        "author": "오천자",
+        "view_count": 1484,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "619655",
+        "title": "대한민국 미래항모가 2026년에 떨어졌다",
+        "author": "스키리",
+        "view_count": 1000,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "623896",
+        "title": "파워볼 당첨 후 휴게소 차려서 힐링합니다",
+        "author": "연진(連進)",
+        "view_count": 772,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "623030",
+        "title": "탑 등반 핵심특허의 독점공급자가 되었다",
+        "author": "치규치규",
+        "view_count": 607,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "625635",
+        "title": "퇴사하려던 김 과장, 바이오 재벌이 되다",
+        "author": "엽전한냥",
+        "view_count": 490,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "622150",
+        "title": "해고 후 파워볼 당첨으로 인생 역전",
+        "author": "발렌타",
+        "view_count": 384,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "617458",
+        "title": "선협 최강자가 망나니 몸에 들어옴",
+        "author": "쩝쩝새",
+        "view_count": 316,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "624508",
+        "title": "회장님 남자친구인줄 모르고 해고당함",
+        "author": "말랑제이",
+        "view_count": 262,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "623629",
+        "title": "내 해골들이 노가다를 너무 잘함",
+        "author": "진강™",
+        "view_count": 204,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
