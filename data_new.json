@@ -422494,5 +422494,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-04T21:30:38.758019+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623671",
+        "title": "나를 제명한 의사협회가 내 신약이 필요해짐",
+        "author": "크로노크",
+        "view_count": 665,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624824",
+        "title": "인간쓰레기를 보물로 바꾸는 연금술사",
+        "author": "토이카",
+        "view_count": 353,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626101",
+        "title": "이혼 후 비트코인 십만 개를 찾았다",
+        "author": "레테라투",
+        "view_count": 179,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "622997",
+        "title": "블랙기업에서 쫓겨난 S급 헌터는 나홀로 던전을 휩씁니다",
+        "author": "펭귄맨8417",
+        "view_count": 113,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "623069",
+        "title": "죽음을 독점했다.",
+        "author": "태대비",
+        "view_count": 81,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626871",
+        "title": "해고하셨으니 회장님 목숨은 알아서 지키세요",
+        "author": "기영수",
+        "view_count": 64,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627399",
+        "title": "해고당한 전기공이 너무 유능함",
+        "author": "스파크직",
+        "view_count": 55,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626764",
+        "title": "우리의 회귀를 이순신에게 알리지 마라",
+        "author": "이소파",
+        "view_count": 46,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627756",
+        "title": "인생 2회차니까 우리가족은 알아서 재벌 될게요",
+        "author": "우유식빵",
+        "view_count": 39,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629068",
+        "title": "내 매니저 잘랐다고? 그럼 나도 안 찍어",
+        "author": "TQX",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
