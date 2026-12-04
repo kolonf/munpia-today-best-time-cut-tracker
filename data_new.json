@@ -422590,5 +422590,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-04T23:30:39.346984+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623548",
+        "title": "해고된 힐러가 딜러로 대박남",
+        "author": "구채",
+        "view_count": 580,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622734",
+        "title": "힐링하려고 만든 게임 속 마을이 세계적인 명소가 됨",
+        "author": "유노이아",
+        "view_count": 341,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624508",
+        "title": "회장님 남자친구인줄 모르고 해고당함",
+        "author": "말랑제이",
+        "view_count": 198,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "622881",
+        "title": "해고당한 마사지사는 신의 손을 가졌다",
+        "author": "mirtail",
+        "view_count": 108,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628028",
+        "title": "해고했으니 약초는 알아서 기르세요",
+        "author": "초선택자",
+        "view_count": 77,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "624659",
+        "title": "봉쇄된 서울 아포칼립스에서 나만 공간이동함",
+        "author": "육개장.",
+        "view_count": 66,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627443",
+        "title": "방출당한 서포터는 천마였다",
+        "author": "쾌조",
+        "view_count": 56,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "623935",
+        "title": "중졸 배달맨! 서울 땅 다 내꺼!",
+        "author": "상상너머",
+        "view_count": 46,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "624787",
+        "title": "절대은신 유령짐꾼은 미궁이 너무 쉽다",
+        "author": "제갈근철",
+        "view_count": 39,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628826",
+        "title": "아버지가 물려준 700억으로 고물상 운영합니다",
+        "author": "서리안",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
