@@ -422878,5 +422878,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-05T02:30:42.551935+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623548",
+        "title": "해고된 힐러가 딜러로 대박남",
+        "author": "구채",
+        "view_count": 644,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "623734",
+        "title": "회귀한 월가 전설인 줄 모르고 해고당했다",
+        "author": "참맛글",
+        "view_count": 384,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623978",
+        "title": "100조 코인 지갑 열자마자 퇴사갈겼습니다",
+        "author": "매트",
+        "view_count": 235,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "624128",
+        "title": "회귀했으니 인터넷은 이제 제 겁니다",
+        "author": "Guybrush",
+        "view_count": 137,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625378",
+        "title": "해고당했으니 제 행운은 돌려받겠습니다",
+        "author": "단추공장",
+        "view_count": 91,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626232",
+        "title": "대한민국 대리가 무한 에너지로 전 세계를 줄 세우다",
+        "author": "한담고월",
+        "view_count": 75,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "623269",
+        "title": "중세 영주님이 너무 유능함",
+        "author": "시인단테",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628773",
+        "title": "한물간 헌터의 회귀",
+        "author": "마지막검사",
+        "view_count": 52,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626105",
+        "title": "선협에서 영수로 수선함",
+        "author": "정육면체",
+        "view_count": 44,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628693",
+        "title": "이혼 후 모든 복권에 당첨됐다.",
+        "author": "플로우77",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
