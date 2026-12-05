@@ -426526,5 +426526,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-06T05:30:38.240730+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624334",
+        "title": "해고했으면 S급 장비는 알아서 수리하세요",
+        "author": "폭파중",
+        "view_count": 593,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "625196",
+        "title": "쫓겨난 S급 탱커가 협회장도 S급으로 잘함",
+        "author": "MaUna",
+        "view_count": 378,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "625426",
+        "title": "폐가를 샀는데 지하에 초호화 쉘터가 있었다",
+        "author": "웹소툰",
+        "view_count": 250,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627094",
+        "title": "위자료로 110조 받았는데 몰래 숨어서 갈빗집 합니다",
+        "author": "힐링예찬",
+        "view_count": 127,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "624286",
+        "title": "재앙급 마왕이 꼬마 소환사에게 소환당해 지구로 귀환함",
+        "author": "카라닥",
+        "view_count": 91,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "624670",
+        "title": "PC방 말아먹고 캔 비트코인이 40만 개였다",
+        "author": "쓸쓸한배",
+        "view_count": 75,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627710",
+        "title": "해고당한 F급 짐꾼의 아공간이 아포칼립스와 연결됨",
+        "author": "더비트",
+        "view_count": 66,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628545",
+        "title": "회사에서 잘리고 보니 내 감각이 사기였다",
+        "author": "갓타",
+        "view_count": 55,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626946",
+        "title": "해고당한 개발자가 1조 파워볼에 당첨됨",
+        "author": "힐링화원",
+        "view_count": 48,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629293",
+        "title": "자발적 백수 삼촌을 국가가 모셔가려고 안달남",
+        "author": "시르베르",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
