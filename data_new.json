@@ -426142,5 +426142,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-06T03:30:36.081262+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624080",
+        "title": "혼자 살려고 샀는데 무인도가 자꾸 대박남",
+        "author": "야근중독",
+        "view_count": 620,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "625196",
+        "title": "쫓겨난 S급 탱커가 협회장도 S급으로 잘함",
+        "author": "MaUna",
+        "view_count": 365,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "625566",
+        "title": "해고했으면 보스는 알아서 잡으세요",
+        "author": "해고냥이",
+        "view_count": 221,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628028",
+        "title": "해고했으니 약초는 알아서 기르세요",
+        "author": "초선택자",
+        "view_count": 119,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625888",
+        "title": "미국 시골 폐가 샀더니 1조짜리 지하 벙커가 발견됐다",
+        "author": "황자리",
+        "view_count": 86,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626486",
+        "title": "해고당한 국정원이 얼굴천재 톱스타",
+        "author": "이룬.",
+        "view_count": 72,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627443",
+        "title": "방출당한 서포터는 천마였다",
+        "author": "쾌조",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627464",
+        "title": "내 소소한 취미가 돈이 됨",
+        "author": "후추발바닥",
+        "view_count": 54,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627481",
+        "title": "NBA를 박살 낼 피지컬을 타고났다",
+        "author": "카스짱좋아",
+        "view_count": 45,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628645",
+        "title": "해고됐으니 최강 빌런으로 흑화하겠습니다",
+        "author": "브리쓰",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
