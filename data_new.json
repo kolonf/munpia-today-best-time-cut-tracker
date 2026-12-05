@@ -425470,5 +425470,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-05T23:00:44.782635+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627383",
+        "title": "길드에서 해고됐는데 얼마나 강한지 감도 안 옴",
+        "author": "연함™",
+        "view_count": 558,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628351",
+        "title": "폐위 했으니까 제국은 알아서 살리세요",
+        "author": ".로튼애플.",
+        "view_count": 276,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623500",
+        "title": "EX급 포식 능력을 각성했다.",
+        "author": "잔나비V",
+        "view_count": 171,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "625584",
+        "title": "해고당한 기사는 황실의 데릴사위",
+        "author": "방구석용사",
+        "view_count": 101,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629165",
+        "title": "해고하셨으니 오너 일가 뒤처리는 알아서 하세요",
+        "author": "ola",
+        "view_count": 79,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628589",
+        "title": "해고했으니 즉사기를 발동하겠습니다.",
+        "author": "레테라투",
+        "view_count": 63,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626297",
+        "title": "이별 후 내게 딸이 생겼다",
+        "author": "땅콩붕어빵",
+        "view_count": 52,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628763",
+        "title": "돈이 너무 많음!",
+        "author": "흑곰작가",
+        "view_count": 45,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626851",
+        "title": "은퇴당한 헌터가 S급 약초밭을 숨김",
+        "author": "사제락",
+        "view_count": 39,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628106",
+        "title": "해고당한 회사원에게 1000조짜리 창고가 생김",
+        "author": "서재24",
+        "view_count": 32,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
