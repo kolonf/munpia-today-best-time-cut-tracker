@@ -659423,5 +659423,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-06T00:00:44.911311+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "616494",
+        "title": "해고당한 MLB 단장이 3743억 스카우트 제의 받음",
+        "author": "자유수달",
+        "view_count": 2355,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "618863",
+        "title": "미국 사막에 K-마트를 열었더니 모두가 집착함",
+        "author": "몬도리아",
+        "view_count": 1214,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "621269",
+        "title": "무적 치트로 헬 난이도가 너무 쉬움",
+        "author": "글미르",
+        "view_count": 802,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "612097",
+        "title": "퇴사 후 요트 타고 힐링 유튜버",
+        "author": "그레이c",
+        "view_count": 580,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "623641",
+        "title": "늙어서 해고당한 헌터들을 회춘시켰다",
+        "author": "귀농재벌",
+        "view_count": 461,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "622477",
+        "title": "월가를 뒤집어 엎은 사람은 한국의 기러기 아빠였다",
+        "author": "팥빵맨",
+        "view_count": 391,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "623850",
+        "title": "천재 포수인 줄 알고 선수들이 줄을 섬",
+        "author": "페디아",
+        "view_count": 325,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "623871",
+        "title": "공약대로 했을 뿐인데 역대급 대통령이 됨",
+        "author": "연무(煙霧)",
+        "view_count": 249,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "623105",
+        "title": "장희빈의 오빠로 살아남기",
+        "author": "누텔라.",
+        "view_count": 219,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626278",
+        "title": "해고 후 방구석 힐러가 됐으니까 병원은 알아서 하세요",
+        "author": "성공할",
+        "view_count": 156,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
