@@ -661247,5 +661247,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-06T09:00:48.228029+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "619220",
+        "title": "하룻밤 보낸 미망인이 왕위 계승자였다",
+        "author": "취랑(醉郞)",
+        "view_count": 2643,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "608087",
+        "title": "1조 파워볼 당첨된 대리가 퇴사를 안 함",
+        "author": "이공이공",
+        "view_count": 1632,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "619801",
+        "title": "월가의 전설은 동네 백수였다",
+        "author": "팥빵맨",
+        "view_count": 1020,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "625893",
+        "title": "해고당하고 EX급 무공서 제작 각성함",
+        "author": "자까떼껄룩",
+        "view_count": 755,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "621469",
+        "title": "방출당한 에이스는 우승 반지를 돌려받기로 했다",
+        "author": "한유림",
+        "view_count": 579,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "615708",
+        "title": "일하기 싫어서 퇴사 후 힐링했더니 전 세계가 주목함",
+        "author": "따상",
+        "view_count": 477,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "622150",
+        "title": "해고 후 파워볼 당첨으로 인생 역전",
+        "author": "발렌타",
+        "view_count": 400,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "621429",
+        "title": "나 혼자만 사기급 스킬로 탑 S급 클리어",
+        "author": "백륜",
+        "view_count": 325,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "623802",
+        "title": "해고했으면 세상은 너네 알아서 지키세요",
+        "author": "루리나",
+        "view_count": 273,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "608937",
+        "title": "명예퇴직당한 전귀 (전투귀신.돈귀신)",
+        "author": "모모다",
+        "view_count": 209,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
