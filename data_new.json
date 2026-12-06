@@ -429790,5 +429790,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-07T05:30:38.003291+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628351",
+        "title": "폐위 했으니까 제국은 알아서 살리세요",
+        "author": ".로튼애플.",
+        "view_count": 772,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626081",
+        "title": "필요없다고 쫓아냈으니 헬 난이도는 알아서 하세요",
+        "author": "글쓰는벌레",
+        "view_count": 415,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624891",
+        "title": "선협에서 심마 면역을 숨김",
+        "author": "존매",
+        "view_count": 206,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626168",
+        "title": "해고당한 구매팀장이 망한 국도변 식당을 인수함",
+        "author": "오직젬민",
+        "view_count": 135,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626871",
+        "title": "해고하셨으니 회장님 목숨은 알아서 지키세요",
+        "author": "기영수",
+        "view_count": 97,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "623069",
+        "title": "죽음을 독점했다.",
+        "author": "태대비",
+        "view_count": 83,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627710",
+        "title": "해고당한 F급 짐꾼의 아공간이 아포칼립스와 연결됨",
+        "author": "더비트",
+        "view_count": 69,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626946",
+        "title": "해고당한 개발자가 1조 파워볼에 당첨됨",
+        "author": "힐링화원",
+        "view_count": 55,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627385",
+        "title": "핵전쟁 후 아공간 텃밭으로 살아남기",
+        "author": "limkun",
+        "view_count": 45,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628214",
+        "title": "나를 무시하던 동네, 1,000억으로 통째로 샀다",
+        "author": "강그리니",
+        "view_count": 39,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
