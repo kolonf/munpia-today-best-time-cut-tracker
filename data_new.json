@@ -429502,5 +429502,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-07T04:00:43.922462+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628351",
+        "title": "폐위 했으니까 제국은 알아서 살리세요",
+        "author": ".로튼애플.",
+        "view_count": 737,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626081",
+        "title": "필요없다고 쫓아냈으니 헬 난이도는 알아서 하세요",
+        "author": "글쓰는벌레",
+        "view_count": 383,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626234",
+        "title": "미국에서 해고당하고 1조 복권 터졌다",
+        "author": "주맛사탕",
+        "view_count": 200,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "624672",
+        "title": "판권은 내꺼니까 방송국은 알아서 지키세요",
+        "author": "하몽크래커",
+        "view_count": 125,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628962",
+        "title": "해고 했으면 포션은 알아서 만드세요",
+        "author": "커피시러러",
+        "view_count": 94,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627207",
+        "title": "재벌집 막내 아들로 다시 태어났는데 축구 천재임",
+        "author": "싱숗",
+        "view_count": 82,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626622",
+        "title": "퇴출당한 헌터가 캐나다에서 잘나감",
+        "author": "와인조아",
+        "view_count": 67,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "620584",
+        "title": "내가 후원해서 키운 애들이 너무 거물이 되어버렸다",
+        "author": "그야재미",
+        "view_count": 54,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626870",
+        "title": "무한 진화로 탑 등반하니 전 세계가 벌벌떰",
+        "author": "란장",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626214",
+        "title": "6만 번 죽었더니 선협 세계가 통째로 내 창고임",
+        "author": "악연(惡緣)",
+        "view_count": 36,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
