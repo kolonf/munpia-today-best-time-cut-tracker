@@ -428926,5 +428926,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-07T01:00:44.260950+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628267",
+        "title": "이혼했으니까 은퇴합니다. 처가 길드는 알아서 지키세요",
+        "author": "레디큐",
+        "view_count": 647,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624046",
+        "title": "퇴사하고 이탈리아로 귀농하니 내 치즈에 거물들이 줄 섬",
+        "author": "뜨끈아이스",
+        "view_count": 382,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624891",
+        "title": "선협에서 심마 면역을 숨김",
+        "author": "존매",
+        "view_count": 173,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628495",
+        "title": "버림받은 후계자는 무력 100 영주가 되었다",
+        "author": "블루티풀",
+        "view_count": 118,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628395",
+        "title": "해고했으면 멸망쯤은 알아서 막을 수 있잖아요?",
+        "author": "어나인",
+        "view_count": 88,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628163",
+        "title": "추방당한 영능력자의 중요성을 뒤늦게 깨달음",
+        "author": "진소화",
+        "view_count": 76,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627638",
+        "title": "무시당하던 백수가 1조 상속후 버킷리스트로 개꿀 힐링함",
+        "author": "챠슈",
+        "view_count": 64,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629742",
+        "title": "폐위했으니 북부는 알아서 지키세요",
+        "author": "가좌",
+        "view_count": 52,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626805",
+        "title": "맵핵 든 천재 제독은 전쟁이 너무 쉬움",
+        "author": "대형수상함",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626214",
+        "title": "6만 번 죽었더니 선협 세계가 통째로 내 창고임",
+        "author": "악연(惡緣)",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
