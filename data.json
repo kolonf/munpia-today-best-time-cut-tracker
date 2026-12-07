@@ -667583,5 +667583,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-07T16:00:47.099695+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624309",
+        "title": "재앙급 몬스터들이 내 말만 듣는 줄 모르고 해고당함",
+        "author": "이자까야™",
+        "view_count": 2733,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "623279",
+        "title": "퇴사한 13년차 PD가 알고 보니 에이스였음",
+        "author": "윤준모",
+        "view_count": 1583,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "616072",
+        "title": "메이저리그 먹튀의 회귀",
+        "author": "크림커피",
+        "view_count": 1098,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 79,
+        "novel_id": "622153",
+        "title": "코인으로 1조 벌고 은퇴했다",
+        "author": "월백남",
+        "view_count": 760,
+        "substituted": true
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "619524",
+        "title": "90년대에 나 혼자 구속혁명",
+        "author": "지언(至言)",
+        "view_count": 599,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "623641",
+        "title": "늙어서 해고당한 헌터들을 회춘시켰다",
+        "author": "귀농재벌",
+        "view_count": 471,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "619020",
+        "title": "내 신점에 거물들이 돈 바치고 FBI가 매달림",
+        "author": "글거북.",
+        "view_count": 415,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626398",
+        "title": "14조 졸부가 되었다.",
+        "author": "네레우스",
+        "view_count": 316,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "623611",
+        "title": "탑에서 캠핑했더니 거물들이 찾아옴",
+        "author": "도의지",
+        "view_count": 260,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "614334",
+        "title": "회장님들이 줄 서는 신점 스트리밍",
+        "author": "벨노트",
+        "view_count": 206,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
