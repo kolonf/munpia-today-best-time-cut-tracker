@@ -431326,5 +431326,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-07T17:00:44.972895+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624046",
+        "title": "퇴사하고 이탈리아로 귀농하니 내 치즈에 거물들이 줄 섬",
+        "author": "뜨끈아이스",
+        "view_count": 631,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624988",
+        "title": "주식 대박날 줄 모르고 해고에 이혼당하고 버림받음",
+        "author": "늬파랑",
+        "view_count": 374,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626874",
+        "title": "해고했으니 필살기는 하루에 한 번만 쓰세요",
+        "author": "만점",
+        "view_count": 174,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "625999",
+        "title": "댓글 보고 연기 고쳤더니 대배우됨",
+        "author": "32일",
+        "view_count": 107,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629742",
+        "title": "폐위했으니 북부는 알아서 지키세요",
+        "author": "가좌",
+        "view_count": 79,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "623918",
+        "title": "로또 당첨됐으니 시골에서 쉬겠습니다",
+        "author": "포롱새",
+        "view_count": 63,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627019",
+        "title": "해고했으면 버프는 알아서 주세요",
+        "author": "계란탁",
+        "view_count": 54,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "625357",
+        "title": "100만 원에 산 폐던전이 인류 최후의 방주였다",
+        "author": "폰루겔",
+        "view_count": 47,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627445",
+        "title": "스킬 9,999개인 줄 모르고 해고당함",
+        "author": "어른호박",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629463",
+        "title": "밥 잘 사주는 이쁜 건물주 누나",
+        "author": "김태평",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
