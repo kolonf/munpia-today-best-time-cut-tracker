@@ -431902,5 +431902,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-07T20:30:38.155523+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624080",
+        "title": "혼자 살려고 샀는데 무인도가 자꾸 대박남",
+        "author": "야근중독",
+        "view_count": 649,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "623611",
+        "title": "탑에서 캠핑했더니 거물들이 찾아옴",
+        "author": "도의지",
+        "view_count": 342,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624508",
+        "title": "내 여자친구가 재계 1위 회장님이었다",
+        "author": "말랑제이",
+        "view_count": 158,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626871",
+        "title": "해고하셨으니 회장님 목숨은 알아서 지키세요",
+        "author": "기영수",
+        "view_count": 99,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626924",
+        "title": "경질당한 감독이 라이벌 구단을 인수함",
+        "author": "글로운",
+        "view_count": 82,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628545",
+        "title": "회사에서 잘리고 보니 내 감각이 사기였다",
+        "author": "갓타",
+        "view_count": 69,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626002",
+        "title": "내쫓았으니 여포는 알아서 막으세요",
+        "author": "동시",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628693",
+        "title": "이혼 후 모든 복권에 당첨됐다.",
+        "author": "플로우77",
+        "view_count": 53,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629985",
+        "title": "해고했으니 독재자의 비자금7000억은 제가 꿀꺽 할게요",
+        "author": "만슬라",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628608",
+        "title": "선협에서 수억 현질한 계정으로 기연을 독식함",
+        "author": "하긴™",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
