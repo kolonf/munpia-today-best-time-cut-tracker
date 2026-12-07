@@ -433054,5 +433054,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-08T04:00:45.403948+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624334",
+        "title": "해고했으면 S급 장비는 알아서 수리하세요",
+        "author": "폭파중",
+        "view_count": 696,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "623802",
+        "title": "해고했으면 한국은 니들 알아서 지키세요",
+        "author": "루리나",
+        "view_count": 292,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "621323",
+        "title": "지구 안전보장 슈퍼히어로 연합",
+        "author": "편곤",
+        "view_count": 177,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626590",
+        "title": "K-진돗개가 미국을 씹어먹음",
+        "author": "제스키위",
+        "view_count": 114,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628163",
+        "title": "해고하셨으면 귀신 아포칼립스는 알아서 해보시던가 ㅋ",
+        "author": "진소화",
+        "view_count": 93,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627937",
+        "title": "특수교사 그만두니 재벌들이 줄을 선다",
+        "author": "쨈스톤",
+        "view_count": 78,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626946",
+        "title": "파워볼에 당첨된 개발자가 회사를 차림",
+        "author": "힐링화원",
+        "view_count": 64,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628608",
+        "title": "선협에서 수억 현질한 계정으로 기연을 독식함",
+        "author": "하긴™",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "623918",
+        "title": "로또 당첨됐으니 시골에서 쉬겠습니다",
+        "author": "포롱새",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626411",
+        "title": "1919, 황태자가 군수 재벌이 됨",
+        "author": "다복고복",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
