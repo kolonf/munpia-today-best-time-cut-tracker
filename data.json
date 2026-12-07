@@ -669983,5 +669983,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-08T04:00:46.066334+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624309",
+        "title": "재앙급 몬스터들이 내 말만 듣는 줄 모르고 해고당함",
+        "author": "이자까야™",
+        "view_count": 2633,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622898",
+        "title": "해고 후 1조로 힐링하는데 투자가 자꾸 대박남",
+        "author": "원일더",
+        "view_count": 1553,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "618644",
+        "title": "1964 천재 법의학자가 살아가는 법",
+        "author": "자몽라임",
+        "view_count": 1019,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "617066",
+        "title": "아포칼립스에서 나만 답이 보임",
+        "author": "강철민",
+        "view_count": 782,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625056",
+        "title": "해고하셨으니 제가 준 재능은 회수할게요",
+        "author": "재귀개선",
+        "view_count": 627,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "622477",
+        "title": "월가를 뒤집어 엎은 사람은 한국의 기러기 아빠였다",
+        "author": "팥빵맨",
+        "view_count": 498,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "622523",
+        "title": "해고 후 미국에서 고물상 차렸더니 빅테크가 집착함",
+        "author": "베르나르베",
+        "view_count": 412,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "618519",
+        "title": "위대한 대문호의 낙원",
+        "author": "임한백",
+        "view_count": 316,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "624128",
+        "title": "회귀했으니 인터넷은 이제 제 겁니다",
+        "author": "Guybrush",
+        "view_count": 255,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "619124",
+        "title": "해고당한 팀장이 철강업계 끝판왕임",
+        "author": "르블랑",
+        "view_count": 208,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
