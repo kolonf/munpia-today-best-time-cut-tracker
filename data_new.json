@@ -430750,5 +430750,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-07T12:30:36.312186+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626398",
+        "title": "14조 졸부가 되었다.",
+        "author": "네레우스",
+        "view_count": 812,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626795",
+        "title": "미국이 무시하니 국방력에 올인하겠습니다",
+        "author": "브리쓰",
+        "view_count": 394,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "622410",
+        "title": "해고했으니 빌려드린 경험치 9999999 압류하겠습니다",
+        "author": "자극맨",
+        "view_count": 189,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "625150",
+        "title": "천재 과학자의 수선은 특별하다",
+        "author": "최뚝",
+        "view_count": 115,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629653",
+        "title": "해고했으니 제가 만든 토템은 전부 회수할게요",
+        "author": "바워",
+        "view_count": 95,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627710",
+        "title": "해고당한 F급 짐꾼의 아공간이 아포칼립스와 연결됨",
+        "author": "더비트",
+        "view_count": 76,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628294",
+        "title": "해고당했는데 S급들이 전부 따라옴",
+        "author": "고옹",
+        "view_count": 61,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627761",
+        "title": "EX급 절대 패링으로 헬난이도가 쉬움",
+        "author": "글도리",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628214",
+        "title": "나를 무시하던 동네, 1,000억으로 통째로 샀다",
+        "author": "강그리니",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627714",
+        "title": "F급 스킬 독식해서 국가권력급",
+        "author": "깍깍까마귀",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
