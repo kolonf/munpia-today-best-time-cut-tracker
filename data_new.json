@@ -432382,5 +432382,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-08T00:00:48.881695+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628267",
+        "title": "이혼했으니까 은퇴합니다. 처가 길드는 알아서 지키세요",
+        "author": "레디큐",
+        "view_count": 589,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628028",
+        "title": "해고했으니 약초는 알아서 기르세요",
+        "author": "초선택자",
+        "view_count": 218,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "625566",
+        "title": "해고했으면 보스는 알아서 잡으세요",
+        "author": "해고냥이",
+        "view_count": 146,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "625505",
+        "title": "나 대마법사인데 지구 곧 망함",
+        "author": "오브더",
+        "view_count": 101,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628545",
+        "title": "회사에서 잘리고 보니 내 감각이 사기였다",
+        "author": "갓타",
+        "view_count": 81,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626622",
+        "title": "퇴출당한 헌터가 캐나다에서 잘나감",
+        "author": "와인조아",
+        "view_count": 70,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628688",
+        "title": "EX급 각성할 줄 모르고 해고에 이혼당하고 버림받음",
+        "author": "늬파랑",
+        "view_count": 56,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628299",
+        "title": "부적합주셨으니 지금부터 신들을 부릴게요",
+        "author": "장탄",
+        "view_count": 45,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628484",
+        "title": "선협에서 분신술로 수선함",
+        "author": "진백양",
+        "view_count": 38,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "623918",
+        "title": "로또 당첨됐으니 시골에서 쉬겠습니다",
+        "author": "포롱새",
+        "view_count": 31,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
