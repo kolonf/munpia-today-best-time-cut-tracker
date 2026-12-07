@@ -433726,5 +433726,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-08T08:30:36.664094+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628267",
+        "title": "이혼했으니까 은퇴합니다. 처가 길드는 알아서 지키세요",
+        "author": "레디큐",
+        "view_count": 761,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "625426",
+        "title": "폐가를 샀는데 지하에 초호화 쉘터가 있었다",
+        "author": "웹소툰",
+        "view_count": 324,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "621323",
+        "title": "지구 안전보장 슈퍼히어로 연합",
+        "author": "편곤",
+        "view_count": 202,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628832",
+        "title": "이혼한 전처가 버린 통장이 10조 비트코인임",
+        "author": "짝인",
+        "view_count": 122,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625749",
+        "title": "상속받은 야산 속 벙커에 무기고가 있다",
+        "author": "반달곰81",
+        "view_count": 100,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627757",
+        "title": "귀환하면 집이 가난해야 하는거 아니야!",
+        "author": "공학박사형",
+        "view_count": 84,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626946",
+        "title": "파워볼에 당첨된 개발자가 회사를 차림",
+        "author": "힐링화원",
+        "view_count": 72,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630124",
+        "title": "삼국지 퇴사한 책사가 전쟁을 너무 잘함.",
+        "author": "산타클라스",
+        "view_count": 57,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "619830",
+        "title": "해고전에 퇴사하고 상태창딸린 양식장 상속받아 힐링합니다",
+        "author": "돌의미",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628628",
+        "title": "미국에서 MZ 조폭만 조집니다 감정없는 사이코패스라서요",
+        "author": "도파민딜러",
+        "view_count": 39,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
