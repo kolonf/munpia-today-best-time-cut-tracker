@@ -667775,5 +667775,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-07T17:00:50.111502+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624309",
+        "title": "재앙급 몬스터들이 내 말만 듣는 줄 모르고 해고당함",
+        "author": "이자까야™",
+        "view_count": 2788,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "619655",
+        "title": "대한민국 미래항모가 2026년에 떨어졌다",
+        "author": "스키리",
+        "view_count": 1608,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624299",
+        "title": "블랙요원이 옥장판으로 미국을 정복함",
+        "author": "코락스",
+        "view_count": 1109,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "617513",
+        "title": "현대로 귀환한 진선이 갈수록 무서워진다",
+        "author": "한성악",
+        "view_count": 759,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "623671",
+        "title": "나를 제명한 의사협회가 내 신약이 필요해짐",
+        "author": "크로노크",
+        "view_count": 596,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "621269",
+        "title": "무적 치트로 헬 난이도가 너무 쉬움",
+        "author": "글미르",
+        "view_count": 486,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "617066",
+        "title": "아포칼립스에서 나만 답이 보임",
+        "author": "강철민",
+        "view_count": 407,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "625635",
+        "title": "퇴사하려던 김 과장, 바이오 재벌이 되다",
+        "author": "엽전한냥",
+        "view_count": 341,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "621121",
+        "title": "미국 김씨네 세탁소 아들이 천재라고?",
+        "author": "김리노",
+        "view_count": 276,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "617604",
+        "title": "월세밀린 한의사 재벌친부와 깐부먹다",
+        "author": "가프",
+        "view_count": 207,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
