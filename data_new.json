@@ -430366,5 +430366,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-07T09:00:51.275047+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624334",
+        "title": "해고했으면 S급 장비는 알아서 수리하세요",
+        "author": "폭파중",
+        "view_count": 774,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "625595",
+        "title": "33333년 산 드래곤의 유산을 얻었다!",
+        "author": "고독한아재",
+        "view_count": 456,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626338",
+        "title": "해고해 놓고 멸망까지 막아달라는 건 뭡니까",
+        "author": "크림뽕",
+        "view_count": 215,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626625",
+        "title": "1982",
+        "author": "팥고당",
+        "view_count": 133,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626327",
+        "title": "동물의 왕국 보고 축구가 너무 잘해짐",
+        "author": "초록뚜껑",
+        "view_count": 98,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628693",
+        "title": "이혼 후 모든 복권에 당첨됐다.",
+        "author": "플로우77",
+        "view_count": 83,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628545",
+        "title": "회사에서 잘리고 보니 내 감각이 사기였다",
+        "author": "갓타",
+        "view_count": 70,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627522",
+        "title": "사표내고 시골 간 야동 수의사에게 거물들이 집착한다",
+        "author": "땅콩헌터",
+        "view_count": 58,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626739",
+        "title": "만렙 게임 캐릭터로 탑 등반",
+        "author": "아몬드리치",
+        "view_count": 48,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629032",
+        "title": "2032년 대한민국이 1910년에 떨어졌다.",
+        "author": "꼬질이9",
+        "view_count": 40,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
