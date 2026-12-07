@@ -668255,5 +668255,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-07T19:00:45.275061+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "615486",
+        "title": "삼국지에서 18제후 포신으로 살아남기",
+        "author": "다작김절필",
+        "view_count": 2946,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624733",
+        "title": "해고했으면 영약은 알아서 만드세요",
+        "author": "즈즈브브",
+        "view_count": 1583,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "622225",
+        "title": "델타포스는 방송도 잘함",
+        "author": "인스톨",
+        "view_count": 987,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "619801",
+        "title": "월가의 전설은 동네 백수였다",
+        "author": "팥빵맨",
+        "view_count": 703,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "624080",
+        "title": "혼자 살려고 샀는데 무인도가 자꾸 대박남",
+        "author": "야근중독",
+        "view_count": 576,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "619492",
+        "title": "이혼할 때 전처가 버린 주식, 다음 날 3천억 됨",
+        "author": "깡조",
+        "view_count": 507,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625566",
+        "title": "해고했으면 보스는 알아서 잡으세요",
+        "author": "해고냥이",
+        "view_count": 433,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "619139",
+        "title": "무림맹 군사, 첩보 요원이 되다",
+        "author": "예린채린",
+        "view_count": 340,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "623364",
+        "title": "뇌절 대통령이 국방력에 올인하고 전 세계를 다 씹어먹음",
+        "author": "느린손",
+        "view_count": 296,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628351",
+        "title": "폐위 했으니까 제국은 알아서 살리세요",
+        "author": ".로튼애플.",
+        "view_count": 213,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
