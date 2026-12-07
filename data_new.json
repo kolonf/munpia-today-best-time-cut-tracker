@@ -433534,5 +433534,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-08T07:30:39.013713+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624793",
+        "title": "살인자 , 비트코인 대재벌",
+        "author": "팥빵맨",
+        "view_count": 760,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "625426",
+        "title": "폐가를 샀는데 지하에 초호화 쉘터가 있었다",
+        "author": "웹소툰",
+        "view_count": 314,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623035",
+        "title": "마계의 도파민 중독자",
+        "author": "박제후",
+        "view_count": 199,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628423",
+        "title": "신빨인 줄 모르고 국정원에서 해고됐다",
+        "author": "로드케이",
+        "view_count": 120,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625749",
+        "title": "상속받은 야산 속 벙커에 무기고가 있다",
+        "author": "반달곰81",
+        "view_count": 98,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627638",
+        "title": "무시당하던 백수가 1조 상속후 버킷리스트로 개꿀 힐링함",
+        "author": "챠슈",
+        "view_count": 83,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629855",
+        "title": "날 해고한 회사가 터져서 없어짐 수고하세요",
+        "author": "시공전사",
+        "view_count": 72,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626546",
+        "title": "해고됐으니 떨어지는 주가는 알아서 막으세요",
+        "author": "황혼녘우주",
+        "view_count": 56,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629293",
+        "title": "해고된 백수 삼촌이 돈을 너무 잘 벎",
+        "author": "시르베르",
+        "view_count": 46,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630143",
+        "title": "퇴사 대신 부장 모가지를 날렸다",
+        "author": "통조림9호",
+        "view_count": 41,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
