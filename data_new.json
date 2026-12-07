@@ -431614,5 +431614,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-07T18:30:39.794938+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627383",
+        "title": "길드에서 해고됐는데 얼마나 강한지 감도 안 옴",
+        "author": "연함™",
+        "view_count": 643,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626910",
+        "title": "FA대박 포수가 리그를 폭격함",
+        "author": "아카디아",
+        "view_count": 425,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624128",
+        "title": "회귀했으니 인터넷은 이제 제 겁니다",
+        "author": "Guybrush",
+        "view_count": 157,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "625999",
+        "title": "댓글 보고 연기 고쳤더니 대배우됨",
+        "author": "32일",
+        "view_count": 116,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "624286",
+        "title": "재앙급 마왕이 꼬마 소환사에게 소환당해 지구로 귀환함",
+        "author": "카라닥",
+        "view_count": 87,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626486",
+        "title": "해고당한 국정원이 얼굴천재 톱스타",
+        "author": "이룬.",
+        "view_count": 70,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627443",
+        "title": "방출당한 서포터는 천마였다",
+        "author": "쾌조",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626327",
+        "title": "동물의 왕국 보고 축구가 너무 잘해짐",
+        "author": "초록뚜껑",
+        "view_count": 52,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627062",
+        "title": "아포칼립스 쉘터에서 쫓겨났으니 알아서 힐링할게요",
+        "author": "마에스토소",
+        "view_count": 46,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625749",
+        "title": "상속받은 야산 속 벙커에 무기고가 있다",
+        "author": "반달곰81",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
