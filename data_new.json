@@ -433342,5 +433342,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-08T05:30:41.597095+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624334",
+        "title": "해고했으면 S급 장비는 알아서 수리하세요",
+        "author": "폭파중",
+        "view_count": 725,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "625196",
+        "title": "쫓겨난 S급 탱커가 협회장도 S급으로 잘함",
+        "author": "MaUna",
+        "view_count": 303,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "621323",
+        "title": "지구 안전보장 슈퍼히어로 연합",
+        "author": "편곤",
+        "view_count": 188,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "624286",
+        "title": "재앙급 마왕이 꼬마 소환사에게 소환당해 지구로 귀환함",
+        "author": "카라닥",
+        "view_count": 119,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625749",
+        "title": "상속받은 야산 속 벙커에 무기고가 있다",
+        "author": "반달곰81",
+        "view_count": 95,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627439",
+        "title": "무능했던 재벌가 삼남이 회귀해 모두 집어삼킨다",
+        "author": "창조소설러",
+        "view_count": 79,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625888",
+        "title": "미국 시골 폐가 샀더니 1조짜리 지하 벙커가 발견됐다",
+        "author": "황자리",
+        "view_count": 67,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629494",
+        "title": "해고했으니 미국 갑니다 환자는 알아서 살리세요",
+        "author": "가좌",
+        "view_count": 55,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629666",
+        "title": "파문했으니 종문의 액운은 알아서 감당하세요",
+        "author": "이립기필",
+        "view_count": 44,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625136",
+        "title": "실직자에겐 아포칼립스도 기회입니다!",
+        "author": "네버에버",
+        "view_count": 36,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
