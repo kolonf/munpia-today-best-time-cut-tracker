@@ -434398,5 +434398,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-08T15:30:42.915260+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "625595",
+        "title": "33333년 산 드래곤의 유산을 얻었다!",
+        "author": "고독한아재",
+        "view_count": 613,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624891",
+        "title": "선협에서 심마 면역을 숨김",
+        "author": "존매",
+        "view_count": 326,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628189",
+        "title": "갑자기 1조가 생겼다.",
+        "author": "말캉몰캉이",
+        "view_count": 146,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626356",
+        "title": "마법이 생겼는데 생활형임",
+        "author": "말글",
+        "view_count": 102,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627207",
+        "title": "재벌집 막내 아들로 다시 태어났는데 축구 천재임",
+        "author": "싱숗",
+        "view_count": 80,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "623918",
+        "title": "로또 당첨됐으니 시골에서 쉬겠습니다",
+        "author": "포롱새",
+        "view_count": 69,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629637",
+        "title": "추방당한 기사가 귀환을 거부함",
+        "author": "글택",
+        "view_count": 57,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627937",
+        "title": "특수교사 그만두니 재벌들이 줄을 선다",
+        "author": "쨈스톤",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630197",
+        "title": "해고당했는데 새로운 탑이 나랑 뭔 상관인가요",
+        "author": "구장개",
+        "view_count": 46,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629293",
+        "title": "출근하기 싫으니까 괴이는 알아서 처리하세요",
+        "author": "시르베르",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
