@@ -671903,5 +671903,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-08T13:30:38.691871+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "619220",
+        "title": "하룻밤 보낸 미망인이 왕위 계승자였다",
+        "author": "취랑(醉郞)",
+        "view_count": 2651,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "623815",
+        "title": "해고 했으니까 은퇴합니다. 게이트는 알아서 막으세요",
+        "author": "임부키",
+        "view_count": 1504,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "616714",
+        "title": "초한지 금쪽이 항우 클리닉",
+        "author": "간절히",
+        "view_count": 1072,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "625424",
+        "title": "해고당한 보석 감정사가 경매에서 100억짜리만 주움",
+        "author": "아이아이엔",
+        "view_count": 811,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627383",
+        "title": "길드에서 해고됐는데 얼마나 강한지 감도 안 옴",
+        "author": "연함™",
+        "view_count": 610,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627417",
+        "title": "무한인벤토리를 가진 포터",
+        "author": "하기동",
+        "view_count": 479,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "622838",
+        "title": "F급도 아닌 내가 탑의 모든 기록을 갈아치운다",
+        "author": "만렙화살",
+        "view_count": 387,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "621429",
+        "title": "나 혼자만 사기급 스킬로 탑 S급 클리어",
+        "author": "백륜",
+        "view_count": 319,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "622433",
+        "title": "심해 자원으로 세계 1등 재벌 됨",
+        "author": "크림파이",
+        "view_count": 250,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626398",
+        "title": "14조 졸부가 되었다.",
+        "author": "네레우스",
+        "view_count": 179,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
