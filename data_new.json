@@ -434302,5 +434302,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-08T14:30:38.706267+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624824",
+        "title": "인간쓰레기를 보물로 바꾸는 연금술사",
+        "author": "토이카",
+        "view_count": 640,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624891",
+        "title": "선협에서 심마 면역을 숨김",
+        "author": "존매",
+        "view_count": 317,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "625150",
+        "title": "천재 과학자의 수선은 특별하다",
+        "author": "최뚝",
+        "view_count": 148,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626264",
+        "title": "해고했으면 미래는 알아서 확인하세요",
+        "author": "연어캔",
+        "view_count": 113,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628423",
+        "title": "해고했으면 국정원은 자문료 1,000배 내세요",
+        "author": "로드케이",
+        "view_count": 81,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627723",
+        "title": "은퇴한 헌터가 회춘했더니 랭커들이 집착한다",
+        "author": "이우진.",
+        "view_count": 67,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628608",
+        "title": "과금수선전",
+        "author": "하긴™",
+        "view_count": 58,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629494",
+        "title": "해고했으니 미국 갑니다 환자는 알아서 살리세요",
+        "author": "가좌",
+        "view_count": 48,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627471",
+        "title": "해고된 2군 코치가 야구를 너무 잘함",
+        "author": "글쎄용",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630136",
+        "title": "러시아 제국의 성자가 되었다",
+        "author": "빅타이거",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
