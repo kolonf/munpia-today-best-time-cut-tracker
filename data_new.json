@@ -435262,5 +435262,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-08T21:30:40.625684+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624226",
+        "title": "추방당한 서포터가 버프를 회수했다",
+        "author": "범미르",
+        "view_count": 569,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624128",
+        "title": "회귀했으니 인터넷은 이제 제 겁니다",
+        "author": "Guybrush",
+        "view_count": 247,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628574",
+        "title": "은퇴당하는 날 사법고시 붙었습니다",
+        "author": "주맛사탕",
+        "view_count": 133,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "625401",
+        "title": "초월급 융합 능력으로 헬난이도 탑을 씹어먹음",
+        "author": "설필",
+        "view_count": 101,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629418",
+        "title": "전역시켰으면 장벽은 알아서 지키세요",
+        "author": "일억뷰",
+        "view_count": 88,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "624891",
+        "title": "선협에서 심마 면역을 숨김",
+        "author": "존매",
+        "view_count": 73,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629494",
+        "title": "해고했으니 미국 갑니다 환자는 알아서 살리세요",
+        "author": "가좌",
+        "view_count": 60,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628688",
+        "title": "EX급 각성할 줄 모르고 해고에 이혼당하고 버림받음",
+        "author": "늬파랑",
+        "view_count": 52,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629944",
+        "title": "해고했으면 드라마는 알아서 찍으세요. 전 3천억 있으니",
+        "author": "이창모",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629900",
+        "title": "핵폭발 능력자인 줄 모르고 해고 당함",
+        "author": "[동주]",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
