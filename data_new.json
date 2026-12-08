@@ -436126,5 +436126,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-09T04:00:47.726856+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629165",
+        "title": "해고하셨으니 오너 일가 뒤처리는 알아서 하세요",
+        "author": "ola",
+        "view_count": 634,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624128",
+        "title": "회귀했으니 인터넷은 이제 제 겁니다",
+        "author": "Guybrush",
+        "view_count": 317,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "625566",
+        "title": "해고했으면 보스는 알아서 잡으세요",
+        "author": "해고냥이",
+        "view_count": 186,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "625150",
+        "title": "천재 과학자의 수선은 특별하다",
+        "author": "최뚝",
+        "view_count": 132,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627304",
+        "title": "해고당할 줄 알고 EX급 감정안을 숨김",
+        "author": "로또맥스",
+        "view_count": 107,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626127",
+        "title": "해고당한 작곡가가 미국 갔더니 저작권료가 쏟아짐",
+        "author": "말로굿",
+        "view_count": 85,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627516",
+        "title": "S급 직전인데 회귀해버림",
+        "author": "수국칼",
+        "view_count": 68,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629084",
+        "title": "귀환병생활백서",
+        "author": "건드리고고",
+        "view_count": 56,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628484",
+        "title": "선협에서 분신술로 수선함",
+        "author": "진백양",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627764",
+        "title": "멸망 첫 날 대통령을 죽였다",
+        "author": "마개조",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
