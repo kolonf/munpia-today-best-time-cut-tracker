@@ -675167,5 +675167,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-09T05:30:40.961040+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "620785",
+        "title": "관상으로 결혼시키니 거물들이 몰려옴",
+        "author": "스이베라트콘",
+        "view_count": 2690,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "616404",
+        "title": "삼국지 강동의패왕",
+        "author": "運月",
+        "view_count": 1557,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623896",
+        "title": "파워볼 당첨 후 휴게소 차려서 힐링합니다",
+        "author": "연진(連進)",
+        "view_count": 1090,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "624334",
+        "title": "해고했으면 S급 장비는 알아서 수리하세요",
+        "author": "폭파중",
+        "view_count": 801,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626874",
+        "title": "해고했으니 필살기는 하루에 한 번만 쓰세요",
+        "author": "만점",
+        "view_count": 640,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "622463",
+        "title": "재능 농사로 만든 스킬 팝니다",
+        "author": "곰산타",
+        "view_count": 521,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "622523",
+        "title": "해고 후 미국에서 고물상 차렸더니 빅테크가 집착함",
+        "author": "베르나르베",
+        "view_count": 410,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "617606",
+        "title": "회귀한 아공간 능력자 밀수 금괴 얻어 재벌됨",
+        "author": "야바위꾼",
+        "view_count": 322,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "621245",
+        "title": "환생한 무사는 소드마스터의 꿈을 꾸는가?",
+        "author": "글로장생.",
+        "view_count": 261,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "598780",
+        "title": "겜판을 정상화하는 디렉터가 됐다",
+        "author": "라구.B.P",
+        "view_count": 215,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
