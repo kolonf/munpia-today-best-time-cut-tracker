@@ -438334,5 +438334,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-09T21:00:46.893553+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626081",
+        "title": "필요없다고 쫓아냈으니 헬 난이도는 알아서 하세요",
+        "author": "글쓰는벌레",
+        "view_count": 733,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626625",
+        "title": "1982",
+        "author": "팥고당",
+        "view_count": 320,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626356",
+        "title": "마법이 생겼는데 생활형임",
+        "author": "말글",
+        "view_count": 183,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628139",
+        "title": "해고당하고 시골 가서 1조 들고 힐링할테니 알아서하세요",
+        "author": "사랑사구",
+        "view_count": 119,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627638",
+        "title": "무시당하던 백수가 1조 상속후 버킷리스트로 개꿀 힐링함",
+        "author": "챠슈",
+        "view_count": 95,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628332",
+        "title": "해고당한 상담사에게 거물들이 돈다발 들고 몰려옴",
+        "author": "크로마농",
+        "view_count": 71,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628887",
+        "title": "돈되는 특전이 쏟아져 선협이 너무 쉬움",
+        "author": "음음123",
+        "view_count": 61,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630360",
+        "title": "탑 등반물인데 지구가 막는 쪽임",
+        "author": "주창범",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627576",
+        "title": "드래프트 미지명, 회귀하고 슬롯 돌려서 메이저 감",
+        "author": "김해평",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629021",
+        "title": "외상센터가 구급차 기사에게 집착함",
+        "author": "칼만",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
