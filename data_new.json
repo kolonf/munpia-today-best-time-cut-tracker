@@ -439774,5 +439774,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-10T06:30:40.051605+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624522",
+        "title": "삼국지, 나 혼자 무력 255로 시작한다!",
+        "author": "최선을다해",
+        "view_count": 679,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624128",
+        "title": "회귀했으니 인터넷은 이제 제 겁니다",
+        "author": "Guybrush",
+        "view_count": 366,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "625775",
+        "title": "해고당하고 돌아왔는데 아무도 없어 나 홀로 무인도 살이",
+        "author": "겸업작가",
+        "view_count": 258,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626884",
+        "title": "방치형 헌터는 가만히 있어도 성장한다",
+        "author": "배소리",
+        "view_count": 149,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625999",
+        "title": "댓글 보고 연기 고쳤더니 대배우됨",
+        "author": "32일",
+        "view_count": 104,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628962",
+        "title": "해고 했으면 포션은 알아서 만드세요",
+        "author": "커피시러러",
+        "view_count": 85,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628294",
+        "title": "해고당했는데 S급들이 전부 따라옴",
+        "author": "고옹",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627220",
+        "title": "해고당한 팀장이 게이트에서 농사지어 장사 대박",
+        "author": "이동동",
+        "view_count": 54,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629857",
+        "title": "2040억 잭팟 터지고 그리스 무인도에서 힐링합니다",
+        "author": "녹수(淥水)",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626069",
+        "title": "텍사스 식당을 물려받았더니 석유 재벌들이 집착함",
+        "author": "유후인",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
