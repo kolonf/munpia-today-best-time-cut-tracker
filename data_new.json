@@ -437278,5 +437278,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-09T12:00:47.580711+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624522",
+        "title": "삼국지, 나 혼자 무력 255로 시작한다!",
+        "author": "최선을다해",
+        "view_count": 781,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624128",
+        "title": "회귀했으니 인터넷은 이제 제 겁니다",
+        "author": "Guybrush",
+        "view_count": 351,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627757",
+        "title": "귀환하면 집이 가난해야 하는거 아니야!",
+        "author": "공학박사형",
+        "view_count": 185,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626105",
+        "title": "선협에서 영수로 수선함",
+        "author": "정육면체",
+        "view_count": 132,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629685",
+        "title": "해고했으니 제가 만든 초월급 무기는 회수할게요",
+        "author": "진독자",
+        "view_count": 103,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628652",
+        "title": "방출 통보받은 날 리그 최강 거포가 깨어났다",
+        "author": "ex마키나",
+        "view_count": 79,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626776",
+        "title": "내 이기어검은 사거리가 무제한이다",
+        "author": "글글겔겔",
+        "view_count": 66,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630538",
+        "title": "인류 최강을 해고했으니 멸망쯤은 알아서 막으세요",
+        "author": "로얄블루",
+        "view_count": 54,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628887",
+        "title": "돈되는 특전이 쏟아져 선협이 너무 쉬움",
+        "author": "음음123",
+        "view_count": 44,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630136",
+        "title": "러시아 제국의 성자가 되었다",
+        "author": "빅타이거",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
