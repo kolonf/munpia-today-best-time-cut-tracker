@@ -678527,5 +678527,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-09T22:30:43.623141+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "616494",
+        "title": "MLB 우승이 단장 덕인지 모르고 해고당함",
+        "author": "자유수달",
+        "view_count": 2616,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622189",
+        "title": "은퇴당한 헌터는 미국령 무인도에서 개꿀 힐링합니다",
+        "author": "토산",
+        "view_count": 1542,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "617513",
+        "title": "현대로 귀환한 진선이 갈수록 무서워진다",
+        "author": "한성악",
+        "view_count": 929,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "620285",
+        "title": "블랙요원 퇴사하고 남미의 국부로 취업했습니다",
+        "author": "참숯닭구이",
+        "view_count": 692,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "612123",
+        "title": "원룸에 부적 공방을 숨김",
+        "author": "하우트",
+        "view_count": 516,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626278",
+        "title": "해고 후 방구석 힐러가 됐으니까 병원은 알아서 하세요",
+        "author": "성공할",
+        "view_count": 425,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "623641",
+        "title": "늙어서 해고당한 헌터들을 회춘시켰다",
+        "author": "귀농재벌",
+        "view_count": 362,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "622463",
+        "title": "재능 농사로 만든 스킬 팝니다",
+        "author": "곰산타",
+        "view_count": 300,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629418",
+        "title": "전역시켰으면 장벽은 알아서 지키세요",
+        "author": "일억뷰",
+        "view_count": 219,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "610745",
+        "title": "1802, 미합중국의 군수재벌이 되었다",
+        "author": "I알자스I",
+        "view_count": 172,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
