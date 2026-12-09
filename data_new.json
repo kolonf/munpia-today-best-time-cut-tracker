@@ -437662,5 +437662,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-09T15:00:44.478707+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626530",
+        "title": "느그나라는 너희끼리 지키세요",
+        "author": "횬타이",
+        "view_count": 737,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "625426",
+        "title": "폐가를 샀는데 지하에 초호화 쉘터가 있었다",
+        "author": "웹소툰",
+        "view_count": 354,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "625196",
+        "title": "쫓겨난 S급 탱커가 협회장도 S급으로 잘함",
+        "author": "MaUna",
+        "view_count": 171,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "624106",
+        "title": "100년 전 미국에 막장드라마를 풀었다",
+        "author": "이터널",
+        "view_count": 124,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625888",
+        "title": "미국 시골 폐가 샀더니 1조짜리 지하 벙커가 발견됐다",
+        "author": "황자리",
+        "view_count": 89,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627399",
+        "title": "해고당한 전기공이 너무 유능함",
+        "author": "스파크직",
+        "view_count": 70,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630538",
+        "title": "인류 최강을 해고했으니 멸망쯤은 알아서 막으세요",
+        "author": "로얄블루",
+        "view_count": 60,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627735",
+        "title": "이혼 후, 미국땅에서 9999조 화석이 나옴",
+        "author": "기시감이",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627723",
+        "title": "은퇴한 헌터가 회춘했더니 랭커들이 집착한다",
+        "author": "이우진.",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626761",
+        "title": "해고당한 무림맹주가 천마로 재취업함",
+        "author": "단군하부지",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
