@@ -440062,5 +440062,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-10T08:30:40.573623+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629410",
+        "title": "퇴사 날 1.4나노 특허권도 같이 빠졌다",
+        "author": "민간인L",
+        "view_count": 694,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626910",
+        "title": "FA대박 포수가 리그를 폭격함",
+        "author": "아카디아",
+        "view_count": 385,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626356",
+        "title": "마법이 생겼는데 생활형임",
+        "author": "말글",
+        "view_count": 286,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626884",
+        "title": "방치형 헌터는 가만히 있어도 성장한다",
+        "author": "배소리",
+        "view_count": 155,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628763",
+        "title": "돈이 너무 많음!",
+        "author": "흑곰작가",
+        "view_count": 112,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "629068",
+        "title": "내 매니저 잘랐다고? 그럼 나도 안 찍어",
+        "author": "TQX",
+        "view_count": 83,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629084",
+        "title": "귀환병생활백서",
+        "author": "건드리고고",
+        "view_count": 63,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627445",
+        "title": "스킬 9,999개인 줄 모르고 해고당함",
+        "author": "어른호박",
+        "view_count": 55,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630732",
+        "title": "핵무장 못하게 해서 외계 기술로 무장합니다",
+        "author": "오천자",
+        "view_count": 46,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629484",
+        "title": "EX급 성기사는 F급 힐러로 착각 당했다",
+        "author": "맨발의시인",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
