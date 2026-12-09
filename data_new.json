@@ -437374,5 +437374,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-09T13:00:48.184287+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "625424",
+        "title": "해고당한 보석 감정사가 경매에서 100억짜리만 주움",
+        "author": "아이아이엔",
+        "view_count": 797,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624128",
+        "title": "회귀했으니 인터넷은 이제 제 겁니다",
+        "author": "Guybrush",
+        "view_count": 355,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "622040",
+        "title": "대마법사의 뼈를 이식했다",
+        "author": "놋버",
+        "view_count": 185,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626327",
+        "title": "동물의 왕국 보고 축구가 너무 잘해짐",
+        "author": "초록뚜껑",
+        "view_count": 128,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628545",
+        "title": "회사에서 잘리고 보니 내 감각이 사기였다",
+        "author": "갓타",
+        "view_count": 100,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "629418",
+        "title": "전역시켰으면 장벽은 알아서 지키세요",
+        "author": "일억뷰",
+        "view_count": 75,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627019",
+        "title": "내 버프가 EX급인 줄 모르고 해고당함",
+        "author": "계란탁",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "625401",
+        "title": "초월급 융합 능력으로 헬난이도 탑을 씹어먹음",
+        "author": "설필",
+        "view_count": 48,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626169",
+        "title": "재벌 1980년으로 회귀하다",
+        "author": "시크릿K",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628272",
+        "title": "처가는 내가 비트코인 고래인 줄 모름",
+        "author": "과치감사",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
