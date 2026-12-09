@@ -437086,5 +437086,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-09T10:30:37.761665+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "625424",
+        "title": "해고당한 보석 감정사가 경매에서 100억짜리만 주움",
+        "author": "아이아이엔",
+        "view_count": 750,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626342",
+        "title": "선협에서 고아들 밥 좀 먹였더니 천하제일 종문이 됨",
+        "author": "빌라",
+        "view_count": 361,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628275",
+        "title": "딸이 장난감인 줄 알고 숨긴 USB에 비트코인이 있었다",
+        "author": "과치감사",
+        "view_count": 179,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626127",
+        "title": "배신당한 천재 작곡가가 미국에서 너무 잘나감",
+        "author": "말로굿",
+        "view_count": 133,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625154",
+        "title": "재벌 회장도 줄 서는 농장의 주인이 되었다",
+        "author": "디플로",
+        "view_count": 103,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627905",
+        "title": "해고당한 F급 차장이 1위 길드 버프 본체였다",
+        "author": "어둔밤",
+        "view_count": 85,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627385",
+        "title": "핵전쟁 후 아공간 텃밭으로 살아남기",
+        "author": "limkun",
+        "view_count": 69,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630124",
+        "title": "삼국지 퇴사한 책사가 전쟁을 너무 잘함.",
+        "author": "산타클라스",
+        "view_count": 57,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627839",
+        "title": "변호사님, 의대 출신이세요?",
+        "author": "부팅",
+        "view_count": 46,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626068",
+        "title": "아포칼립스에 나만 EX급 능력자",
+        "author": "decloud",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
