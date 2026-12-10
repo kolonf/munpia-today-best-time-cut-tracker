@@ -683231,5 +683231,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-10T22:30:41.916035+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "621499",
+        "title": "선협에서 AI 상태창을 숨김",
+        "author": "친별",
+        "view_count": 2733,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622189",
+        "title": "은퇴당한 헌터는 미국령 무인도에서 개꿀 힐링합니다",
+        "author": "토산",
+        "view_count": 1595,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "616346",
+        "title": "나 혼자만 특이점",
+        "author": "율담",
+        "view_count": 950,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "618409",
+        "title": "지구가 멸망한다길래 대한민국을 옮겼다",
+        "author": "그랜드파파",
+        "view_count": 678,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "624522",
+        "title": "삼국지, 나 혼자 무력 255로 시작한다!",
+        "author": "최선을다해",
+        "view_count": 513,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "619839",
+        "title": "쫓아냈으면 서버는 알아서 지키세요",
+        "author": "자침",
+        "view_count": 425,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "623364",
+        "title": "뇌절 대통령이 국방력에 올인하고 전 세계를 다 씹어먹음",
+        "author": "느린손",
+        "view_count": 371,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "617604",
+        "title": "월세밀린 한의사 재벌친부와 깐부먹다",
+        "author": "가프",
+        "view_count": 298,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626081",
+        "title": "필요없다고 쫓아냈으니 헬 난이도는 알아서 하세요",
+        "author": "글쓰는벌레",
+        "view_count": 228,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629637",
+        "title": "추방당한 기사가 귀환을 거부함",
+        "author": "글택",
+        "view_count": 165,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
