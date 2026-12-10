@@ -442078,5 +442078,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-10T20:30:43.380694+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626653",
+        "title": "해고했으니 제가 키운 연예인들 스탯은 몰수할게요",
+        "author": "버드와칭",
+        "view_count": 796,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626625",
+        "title": "1982",
+        "author": "팥고당",
+        "view_count": 378,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627905",
+        "title": "해고당한 F급 차장이 1위 길드 버프 본체였다",
+        "author": "어둔밤",
+        "view_count": 196,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628139",
+        "title": "해고당하고 시골 가서 1조 들고 힐링할테니 알아서하세요",
+        "author": "사랑사구",
+        "view_count": 131,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628421",
+        "title": "해고 후 고졸백수가 1000억 재벌이 되어 힐링함",
+        "author": "나없고",
+        "view_count": 98,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627094",
+        "title": "위자료로 110조 받았는데 몰래 숨어서 갈빗집 합니다",
+        "author": "힐링예찬",
+        "view_count": 81,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625177",
+        "title": "해고당한 한의사의 눈에 기가 보이기 시작함",
+        "author": "나이막",
+        "view_count": 63,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628484",
+        "title": "선협에서 분신술로 수선함",
+        "author": "진백양",
+        "view_count": 53,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629774",
+        "title": "힐러가 뒤통수 맞고 EX급 네크로맨서",
+        "author": "김세로수",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630642",
+        "title": "이혼 후 해고까지 당해서 국제결혼!",
+        "author": "상타",
+        "view_count": 40,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
