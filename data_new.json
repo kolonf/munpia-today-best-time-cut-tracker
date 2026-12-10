@@ -442942,5 +442942,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-11T06:30:40.916882+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624963",
+        "title": "생방송 켰더니 놈들의 치부가 자막으로 뜬다",
+        "author": "무성(無聲)",
+        "view_count": 721,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626245",
+        "title": "빌어먹을 대학원 깽판치고, 굿즈 만들어 인생역전!",
+        "author": "묵묵히간다",
+        "view_count": 421,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626653",
+        "title": "해고했으니 제가 키운 연예인들 스탯은 몰수할게요",
+        "author": "버드와칭",
+        "view_count": 276,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628574",
+        "title": "은퇴당하는 날 사법고시 붙었습니다",
+        "author": "주맛사탕",
+        "view_count": 143,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628545",
+        "title": "해고했으니 매출은 알아서 올리세요",
+        "author": "갓타",
+        "view_count": 116,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628962",
+        "title": "해고 했으면 포션은 알아서 만드세요",
+        "author": "커피시러러",
+        "view_count": 87,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625641",
+        "title": "초인공지능 들고 중국에서 추방됨",
+        "author": "김찰찰",
+        "view_count": 70,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629655",
+        "title": "해고당하고 고물 뒤져서 헌터장비 복원했더니 집착당함",
+        "author": "사골수제비",
+        "view_count": 59,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628131",
+        "title": "아포칼립스에 나 혼자 무한 파밍",
+        "author": "자하산장",
+        "view_count": 48,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628645",
+        "title": "999번 회귀한 탑주인데, 공략은 알아서 하세요",
+        "author": "브리쓰",
+        "view_count": 40,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
