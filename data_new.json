@@ -440446,5 +440446,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-10T11:00:49.144412+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "625424",
+        "title": "해고당한 보석 감정사가 경매에서 100억짜리만 주움",
+        "author": "아이아이엔",
+        "view_count": 724,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "629439",
+        "title": "해고하셨으니 제가 대신 맞던 데미지는 돌려드릴게요",
+        "author": "백로그",
+        "view_count": 409,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628773",
+        "title": "해고당한 퇴물은 대체불가였다",
+        "author": "마지막검사",
+        "view_count": 220,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628189",
+        "title": "갑자기 1조가 생겼다.",
+        "author": "말캉몰캉이",
+        "view_count": 144,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "630831",
+        "title": "해고당한 문지기가 마왕군을 잡아먹음",
+        "author": "적백赤白",
+        "view_count": 95,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627481",
+        "title": "NBA를 박살 낼 피지컬을 타고났다",
+        "author": "카스짱좋아",
+        "view_count": 77,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628173",
+        "title": "각성하자마자 경험치 100조를 상속받았다",
+        "author": "낭만꼬맹이",
+        "view_count": 64,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631047",
+        "title": "파워볼 당첨된 블랙요원이 갑질을 잘함",
+        "author": "치킨순애보",
+        "view_count": 54,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631055",
+        "title": "나를 해고하더니 왕국이 알아서 무너진다",
+        "author": "나인제로",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627764",
+        "title": "멸망 첫 날 대통령을 죽였다",
+        "author": "마개조",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
