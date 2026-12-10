@@ -441598,5 +441598,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-10T17:00:56.717424+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627383",
+        "title": "길드에서 해고됐는데 얼마나 강한지 감도 안 옴",
+        "author": "연함™",
+        "view_count": 833,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628423",
+        "title": "국정원에서 해고했으니 인맥은 전부 회수할게요",
+        "author": "로드케이",
+        "view_count": 385,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "625196",
+        "title": "쫓겨난 S급 탱커가 협회장도 S급으로 잘함",
+        "author": "MaUna",
+        "view_count": 192,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626442",
+        "title": "남미에서 패배자들의 왕이 되었다",
+        "author": "운비양",
+        "view_count": 127,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628294",
+        "title": "해고당했는데 S급들이 전부 따라옴",
+        "author": "고옹",
+        "view_count": 93,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "625887",
+        "title": "퇴사한 PD가 방송계에 5조를 풀었다",
+        "author": "비엔나작가",
+        "view_count": 74,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629857",
+        "title": "2040억 잭팟 터지고 그리스 무인도에서 힐링합니다",
+        "author": "녹수(淥水)",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628962",
+        "title": "해고 했으면 포션은 알아서 만드세요",
+        "author": "커피시러러",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630519",
+        "title": "선협에서 전생자는 끝을 원한다",
+        "author": "풀잎곰",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627643",
+        "title": "제명당해서 미궁에 집 짓고 해외 탑을 깹니다",
+        "author": "백일동안",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
