@@ -445438,5 +445438,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-12T02:30:42.595548+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626874",
+        "title": "해고했으니 필살기는 하루에 한 번만 쓰세요",
+        "author": "만점",
+        "view_count": 641,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626245",
+        "title": "빌어먹을 대학원 깽판치고, 굿즈 만들어 부자됩니다",
+        "author": "묵묵히간다",
+        "view_count": 357,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628139",
+        "title": "해고당하고 시골 가서 1조 들고 힐링할테니 알아서하세요",
+        "author": "사랑사구",
+        "view_count": 232,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626486",
+        "title": "해고당한 국정원이 얼굴천재 톱스타",
+        "author": "이룬.",
+        "view_count": 128,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628312",
+        "title": "해고 당한 셰프가 미국에서 장사를 잘함",
+        "author": "건쇼",
+        "view_count": 103,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630856",
+        "title": "해고하셨으니 빌려드린 소환수는 회수할게요",
+        "author": "쉽게써진글",
+        "view_count": 78,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625252",
+        "title": "미 해군도 포기한 버뮤다에서 나만 100조 보물 인양함",
+        "author": "황혼녘우주",
+        "view_count": 63,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630646",
+        "title": "선협에서 버려진 선계를 주웠다",
+        "author": "풍류진인",
+        "view_count": 54,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630519",
+        "title": "선협에서 전생자는 끝을 원한다",
+        "author": "풀잎곰",
+        "view_count": 46,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630194",
+        "title": "아버지가 해고 당했으니 100억 엔 배우가 되겠습니다",
+        "author": "빨간Bull",
+        "view_count": 40,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
