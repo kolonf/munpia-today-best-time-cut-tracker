@@ -445822,5 +445822,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-12T06:30:44.058902+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628028",
+        "title": "해고했으니 약초는 알아서 기르세요",
+        "author": "초선택자",
+        "view_count": 725,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626342",
+        "title": "선협에서 고아들 밥 좀 먹였더니 천하제일 종문이 됨",
+        "author": "빌라",
+        "view_count": 399,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "622040",
+        "title": "대마법사의 뼈를 이식했다",
+        "author": "놋버",
+        "view_count": 278,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626127",
+        "title": "배신당한 천재 작곡가가 미국에서 너무 잘나감",
+        "author": "말로굿",
+        "view_count": 150,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "630244",
+        "title": "이혼 전 비트코인 5만개를 되찾았다",
+        "author": "아이스바인™",
+        "view_count": 115,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628187",
+        "title": "아버지가 남긴 주식 만주가 엔비디아였다.",
+        "author": "안과장",
+        "view_count": 86,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628173",
+        "title": "각성하자마자 경험치 100조를 상속받았다",
+        "author": "낭만꼬맹이",
+        "view_count": 69,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629830",
+        "title": "해고 후 힐링하려는데 미국 큰손들이 한입만",
+        "author": "오늘은거",
+        "view_count": 60,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627687",
+        "title": "마교 집법당주는 미국에서 현상금 사냥을 한다",
+        "author": "괴인h",
+        "view_count": 52,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631333",
+        "title": "버림받았으니 모든 걸 회수하겠습니다",
+        "author": "심연으로",
+        "view_count": 45,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
