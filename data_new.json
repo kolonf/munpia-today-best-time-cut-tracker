@@ -443518,5 +443518,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-11T10:00:44.625923+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629165",
+        "title": "해고하셨으니 오너 일가 뒤처리는 알아서 하세요",
+        "author": "ola",
+        "view_count": 686,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628275",
+        "title": "딸이 장난감인 줄 알고 숨긴 USB에 비트코인이 있었다",
+        "author": "과치감사",
+        "view_count": 420,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628139",
+        "title": "해고당하고 시골 가서 1조 들고 힐링할테니 알아서하세요",
+        "author": "사랑사구",
+        "view_count": 200,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631203",
+        "title": "S급배신자들스탯은전부 내 대출이었다.",
+        "author": "물닥",
+        "view_count": 146,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627937",
+        "title": "특수교사 그만두니 재벌들이 줄을 선다",
+        "author": "향토문학",
+        "view_count": 106,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628604",
+        "title": "멸망 후 컨테이너선을 주웠다.",
+        "author": "쉬림프피자",
+        "view_count": 84,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627764",
+        "title": "다 망했는데 한국만 강대국 됨",
+        "author": "마개조",
+        "view_count": 65,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "624968",
+        "title": "무한 강화 로봇으로 탑 등반",
+        "author": "호늬",
+        "view_count": 53,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630519",
+        "title": "선협에서 전생자는 끝을 원한다",
+        "author": "풀잎곰",
+        "view_count": 45,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629914",
+        "title": "물리치료 해줬더니 힐러로 추앙 받음",
+        "author": "황색콩",
+        "view_count": 40,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
