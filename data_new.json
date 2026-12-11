@@ -443806,5 +443806,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-11T13:30:41.334324+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "625424",
+        "title": "해고당한 보석 감정사가 경매에서 100억짜리만 주움",
+        "author": "아이아이엔",
+        "view_count": 761,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "625893",
+        "title": "해고당하고 EX급 무공서 제작 각성함",
+        "author": "자까떼껄룩",
+        "view_count": 426,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630540",
+        "title": "무시하길래 국방력 올인합니다. 재앙은 알아서 막으세요",
+        "author": "임부키",
+        "view_count": 200,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "629985",
+        "title": "해고했으니 독재자의 비자금7000억은 제가 꿀꺽 할게요",
+        "author": "만슬라",
+        "view_count": 133,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626546",
+        "title": "해고됐으니 떨어지는 주가는 알아서 막으세요",
+        "author": "황혼녘우주",
+        "view_count": 93,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626356",
+        "title": "마법이 생겼는데 생활형임",
+        "author": "말글",
+        "view_count": 75,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626548",
+        "title": "58억 로또 맞고 병원 차린 돌싱 의사",
+        "author": "사랑사구",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629293",
+        "title": "출근하기 싫으니까 괴이는 알아서 처리하세요",
+        "author": "시르베르",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631244",
+        "title": "정신 면역이라 외신의 마도서가 너무 쉽다",
+        "author": "진사육",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626761",
+        "title": "해고당한 무림맹주가 천마로 재취업함",
+        "author": "단군하부지",
+        "view_count": 41,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
