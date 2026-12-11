@@ -443614,5 +443614,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-11T10:30:40.012029+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627464",
+        "title": "내 소소한 취미가 돈이 됨",
+        "author": "후추발바닥",
+        "view_count": 708,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626342",
+        "title": "선협에서 고아들 밥 좀 먹였더니 천하제일 종문이 됨",
+        "author": "빌라",
+        "view_count": 435,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624963",
+        "title": "생방송 켰더니 놈들의 치부가 자막으로 뜬다",
+        "author": "무성(無聲)",
+        "view_count": 210,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626105",
+        "title": "선협에서 영수로 수선함",
+        "author": "정육면체",
+        "view_count": 149,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628901",
+        "title": "나만 받는 아포칼립스 예언으로 자원을 모두 쓸어담음",
+        "author": "지우연",
+        "view_count": 111,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626546",
+        "title": "해고됐으니 떨어지는 주가는 알아서 막으세요",
+        "author": "황혼녘우주",
+        "view_count": 87,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627922",
+        "title": "선협에서 출석 시스템을 얻음",
+        "author": "을미",
+        "view_count": 73,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628272",
+        "title": "처가는 내가 비트코인 고래인 줄 모름",
+        "author": "과치감사",
+        "view_count": 55,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629293",
+        "title": "출근하기 싫으니까 괴이는 알아서 처리하세요",
+        "author": "시르베르",
+        "view_count": 46,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629774",
+        "title": "힐러가 뒤통수 맞고 EX급 네크로맨서",
+        "author": "김세로수",
+        "view_count": 42,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
