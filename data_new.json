@@ -446014,5 +446014,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-12T08:00:51.301365+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "625056",
+        "title": "해고하셨으니 제가 준 재능은 회수할게요",
+        "author": "재귀개선",
+        "view_count": 727,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626081",
+        "title": "필요없다고 쫓아냈으니 헬 난이도는 알아서 하세요",
+        "author": "글쓰는벌레",
+        "view_count": 394,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627062",
+        "title": "아포칼립스 쉘터에서 쫓겨났으니 알아서 힐링할게요",
+        "author": "마에스토소",
+        "view_count": 282,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628901",
+        "title": "나만 받는 아포칼립스 예언으로 자원을 모두 쓸어담음",
+        "author": "지우연",
+        "view_count": 145,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629685",
+        "title": "해고했으니 제가 만든 초월급 무기는 회수할게요",
+        "author": "진독자",
+        "view_count": 114,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630856",
+        "title": "해고하셨으니 빌려드린 소환수는 회수할게요",
+        "author": "쉽게써진글",
+        "view_count": 86,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630511",
+        "title": "선협에서 즉사기로 무한 성장",
+        "author": "장인o정신",
+        "view_count": 69,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628522",
+        "title": "퇴사각 매니저인데 회장 딸들이 매달림",
+        "author": "세담",
+        "view_count": 60,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630453",
+        "title": "해고했으니 1타 강사나 하렵니다 탑은 알아서들 오르세요",
+        "author": "신쌤",
+        "view_count": 51,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630384",
+        "title": "폭탄 만드는 헌터가 되었다",
+        "author": "E787",
+        "view_count": 45,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
