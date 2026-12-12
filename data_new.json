@@ -447262,5 +447262,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-12T21:30:42.060717+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627467",
+        "title": "즉사기 들고 아포칼립스 속으로",
+        "author": "희나리T",
+        "view_count": 607,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626127",
+        "title": "배신당한 천재 작곡가가 미국에서 너무 잘나감",
+        "author": "말로굿",
+        "view_count": 345,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628139",
+        "title": "해고당하고 시골 가서 1조 들고 힐링할테니 알아서하세요",
+        "author": "사랑사구",
+        "view_count": 179,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627764",
+        "title": "다 망했는데 한국만 강대국 됨",
+        "author": "마개조",
+        "view_count": 125,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626525",
+        "title": "나 혼자 100년씩 수련하는 줄 모르고 해고당함",
+        "author": "아라가야",
+        "view_count": 97,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631626",
+        "title": "회귀자가 아포칼립스가 오기전 기연을 독식하는 법",
+        "author": "포더엠",
+        "view_count": 75,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628173",
+        "title": "각성하자마자 경험치 100조를 상속받았다",
+        "author": "낭만꼬맹이",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630646",
+        "title": "선협에서 버려진 선계를 주웠다",
+        "author": "풍류진인",
+        "view_count": 53,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627934",
+        "title": "하위권 육상선수가 시합때마다 칼 든 강도한테 쫓김",
+        "author": "청유현",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630519",
+        "title": "선협에서 전생자는 끝을 원한다",
+        "author": "풀잎곰",
+        "view_count": 36,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
