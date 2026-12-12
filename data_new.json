@@ -448510,5 +448510,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-13T07:00:46.675026+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626278",
+        "title": "해고 후 방구석 힐러가 됐으니까 병원은 알아서 하세요",
+        "author": "성공할",
+        "view_count": 627,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628832",
+        "title": "이혼한 전처가 버린 통장이 10조 비트코인임",
+        "author": "짝인",
+        "view_count": 391,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626805",
+        "title": "전투기 게임 속 미친 전함 함장이 되었다",
+        "author": "대형수상함",
+        "view_count": 254,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626127",
+        "title": "배신당한 천재 작곡가가 미국에서 너무 잘나감",
+        "author": "말로굿",
+        "view_count": 142,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626548",
+        "title": "58억 로또 맞고 병원 차린 돌싱 의사",
+        "author": "사랑사구",
+        "view_count": 110,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "619830",
+        "title": "EX급 상태창 달린 양식장 상속받아 힐링합니다",
+        "author": "돌의미",
+        "view_count": 83,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625252",
+        "title": "미 해군도 포기한 버뮤다에서 나만 100조 보물 인양함",
+        "author": "황혼녘우주",
+        "view_count": 68,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627922",
+        "title": "선협에서 출석 시스템을 얻음",
+        "author": "을미",
+        "view_count": 59,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631243",
+        "title": "해고당하고 산 미국 농장이 만병통치약임",
+        "author": "베르나르베",
+        "view_count": 50,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627734",
+        "title": "해고하셨으니 80억 인류는 알아서 지키세요",
+        "author": "슈퍼밴드",
+        "view_count": 43,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
