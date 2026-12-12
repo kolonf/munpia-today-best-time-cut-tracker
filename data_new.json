@@ -447454,5 +447454,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-12T22:30:41.655791+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628253",
+        "title": "해고했으면 성좌들은 알아서 달래세요",
+        "author": "호수담",
+        "view_count": 595,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "625501",
+        "title": "추방했으면 일본은 알아서 지키세요",
+        "author": "릴리프현",
+        "view_count": 317,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628150",
+        "title": "해고하셨으니 제가 준 무기는 회수할게요",
+        "author": "한생한사",
+        "view_count": 182,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627955",
+        "title": "이혼당한 농사꾼 회귀 후 돈을 쓸어담음",
+        "author": "독산유리알",
+        "view_count": 118,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628484",
+        "title": "선협에서 분신술로 수선함",
+        "author": "진백양",
+        "view_count": 91,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631744",
+        "title": "해고당해서 성장 버프 회수했으니 이제 알아서 하세요",
+        "author": "아스리",
+        "view_count": 72,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625252",
+        "title": "미 해군도 포기한 버뮤다에서 나만 100조 보물 인양함",
+        "author": "황혼녘우주",
+        "view_count": 57,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629824",
+        "title": "1920 미국에서 군수재벌로 독립운동함",
+        "author": "서부",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628214",
+        "title": "나를 무시하던 동네, 1,000억으로 통째로 샀다",
+        "author": "강그리니",
+        "view_count": 40,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631947",
+        "title": "해고당한 날, 내가 묶어둔 던전 보스들이 풀려났다",
+        "author": "우파룸파",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
