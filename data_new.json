@@ -446398,5 +446398,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-12T12:30:38.909615+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627383",
+        "title": "길드에서 해고됐는데 얼마나 강한지 감도 안 옴",
+        "author": "연함™",
+        "view_count": 781,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "629742",
+        "title": "추방당한 북부 대공이 너무 강함",
+        "author": "가좌",
+        "view_count": 428,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "629855",
+        "title": "액막이 해고했더니 300조 기업이 터져서 없어짐",
+        "author": "시공전사",
+        "view_count": 262,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "629084",
+        "title": "귀환병생활백서",
+        "author": "건드리고고",
+        "view_count": 144,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627839",
+        "title": "변호사님, 해고당한 의사 출신이세요?",
+        "author": "부팅",
+        "view_count": 99,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627563",
+        "title": "나 유배 당했는데... 적성에 맞네?",
+        "author": "승룡(乘龍)",
+        "view_count": 77,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629830",
+        "title": "해고 후 힐링하려는데 미국 큰손들이 한입만",
+        "author": "오늘은거",
+        "view_count": 69,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626848",
+        "title": "연기했더니 재능이 쌓인다.",
+        "author": "팔자소관",
+        "view_count": 56,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631499",
+        "title": "부자들만 타는 구명정에 무임승차했다",
+        "author": "초록뚜껑",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630158",
+        "title": "배신당한 축구천재가 맨시티에 복수함",
+        "author": "치킨순애보",
+        "view_count": 41,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
