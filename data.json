@@ -697343,5 +697343,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-13T22:00:46.987021+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "615438",
+        "title": "미국이 탐내고 중국이 죽이고 싶은 탑 관리자가 되었다",
+        "author": "낙필",
+        "view_count": 2679,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "617942",
+        "title": "선조가 고종보다 근대화를 잘함",
+        "author": "슈타인호프",
+        "view_count": 1486,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626910",
+        "title": "FA대박 포수가 리그를 폭격함",
+        "author": "아카디아",
+        "view_count": 992,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626795",
+        "title": "신무기를 장착하니 전 세계가 벌벌 떱니다",
+        "author": "브리쓰",
+        "view_count": 679,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "622860",
+        "title": "회귀해서 가족만 챙겼는데 인생이 술술 풀림",
+        "author": "방탄커피",
+        "view_count": 552,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "629349",
+        "title": "해고 후 EX급 즉사기를 얻었으니 다들 알아서 기세요",
+        "author": "감다살이",
+        "view_count": 452,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "619124",
+        "title": "해고당한 팀장이 철강업계 끝판왕임",
+        "author": "르블랑",
+        "view_count": 375,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "625424",
+        "title": "해고당한 보석 감정사가 경매에서 100억짜리만 주움",
+        "author": "아이아이엔",
+        "view_count": 287,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "622463",
+        "title": "재능 농사로 만든 스킬 팝니다",
+        "author": "곰산타",
+        "view_count": 210,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 199,
+        "novel_id": "628139",
+        "title": "해고당하고 시골 가서 1조 들고 힐링할테니 알아서하세요",
+        "author": "사랑사구",
+        "view_count": 181,
+        "substituted": true
+      }
+    },
+    "ok": true
   }
 ]
