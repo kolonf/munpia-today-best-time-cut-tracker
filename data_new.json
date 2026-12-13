@@ -449374,5 +449374,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-13T15:30:40.038807+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628351",
+        "title": "폐위 했으니까 제국은 알아서 살리세요",
+        "author": ".로튼애플.",
+        "view_count": 569,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626625",
+        "title": "1982",
+        "author": "팥고당",
+        "view_count": 346,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "631240",
+        "title": "해고했으니 저작권 전부 회수하겠습니다.",
+        "author": "플로우77",
+        "view_count": 207,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628863",
+        "title": "비트코인 1조 찍고 퇴사 후 아내와 힐링합니다",
+        "author": "두부맛두유",
+        "view_count": 118,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627445",
+        "title": "스킬 9,999개인 줄 모르고 해고당함",
+        "author": "어른호박",
+        "view_count": 94,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626486",
+        "title": "해고당한 국정원이 얼굴천재 톱스타",
+        "author": "이룬.",
+        "view_count": 75,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630244",
+        "title": "이혼 전 비트코인 5만개를 되찾았다",
+        "author": "아이스바인™",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630384",
+        "title": "폭탄 만드는 헌터가 되었다",
+        "author": "E787",
+        "view_count": 54,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626053",
+        "title": "중세 용병 영주 되다",
+        "author": "최고재벌",
+        "view_count": 44,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630434",
+        "title": "해고 당한 공장 일용직이 S급 직업으로 각성함",
+        "author": "태영(太影)",
+        "view_count": 36,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
