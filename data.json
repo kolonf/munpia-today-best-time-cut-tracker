@@ -695615,5 +695615,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-13T13:00:46.612073+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "608087",
+        "title": "1조 파워볼 당첨된 대리가 퇴사를 안 함",
+        "author": "이공이공",
+        "view_count": 2718,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "619655",
+        "title": "대한민국 미래항모가 2026년에 떨어졌다",
+        "author": "스키리",
+        "view_count": 1533,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623348",
+        "title": "해고하셨으니 제 덕에 얻은 경험치는 회수할게요",
+        "author": "모라칸",
+        "view_count": 988,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "612123",
+        "title": "원룸에 부적 공방을 숨김",
+        "author": "하우트",
+        "view_count": 757,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "619839",
+        "title": "쫓아냈으면 서버는 알아서 지키세요",
+        "author": "자침",
+        "view_count": 551,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628423",
+        "title": "국정원에서 해고했으니 인맥은 전부 회수할게요",
+        "author": "로드케이",
+        "view_count": 473,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "624963",
+        "title": "생방송 켰더니 놈들의 치부가 자막으로 뜬다",
+        "author": "무성(無聲)",
+        "view_count": 374,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626805",
+        "title": "전투기 게임 속 미친 전함 함장이 되었다",
+        "author": "대형수상함",
+        "view_count": 299,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628021",
+        "title": "선협에서 나만 기연이 보임",
+        "author": "진백양",
+        "view_count": 249,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "616947",
+        "title": "배신당한 군인이 장비창 각성하니 군이 집착함",
+        "author": "은퇴생활",
+        "view_count": 186,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
