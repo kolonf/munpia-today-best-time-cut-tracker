@@ -450622,5 +450622,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-14T04:00:49.544171+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626874",
+        "title": "해고했으니 필살기는 하루에 한 번만 쓰세요",
+        "author": "만점",
+        "view_count": 608,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628421",
+        "title": "해고 후 고졸백수가 1000억 재벌이 되어 힐링함",
+        "author": "나없고",
+        "view_count": 376,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628901",
+        "title": "나만 받는 아포칼립스 예언으로 자원을 모두 쓸어담음",
+        "author": "지우연",
+        "view_count": 259,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627937",
+        "title": "특수교사 그만두니 재벌들이 줄을 선다",
+        "author": "향토문학",
+        "view_count": 137,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629540",
+        "title": "대홍수 D-30, 퇴역 군함을 해상 요새로 개조했다",
+        "author": "황금보리",
+        "view_count": 108,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "616632",
+        "title": "재벌집 막내아들 비트코인으로 인생역전",
+        "author": "소수림",
+        "view_count": 81,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629824",
+        "title": "1920 미국에서 군수재벌로 독립운동함",
+        "author": "서부",
+        "view_count": 71,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631079",
+        "title": "해고했으면 영약은 알아서 기르세요",
+        "author": "주르고엘",
+        "view_count": 57,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626169",
+        "title": "재벌 1980년으로 회귀하다",
+        "author": "시크릿K",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631055",
+        "title": "나를 해고하더니 왕국이 알아서 무너진다",
+        "author": "나인제로",
+        "view_count": 39,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
