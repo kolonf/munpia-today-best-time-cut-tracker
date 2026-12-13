@@ -695807,5 +695807,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-13T14:00:53.284823+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623850",
+        "title": "천재 포수인 줄 알고 선수들이 줄을 섬",
+        "author": "페디아",
+        "view_count": 2504,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "623927",
+        "title": "강소기업 천재 아들은 대마법사였다",
+        "author": "필드스틱",
+        "view_count": 1389,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623690",
+        "title": "나 혼자만 빠른무한으로 마석 캡니다",
+        "author": "후양煦揚",
+        "view_count": 945,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626910",
+        "title": "FA대박 포수가 리그를 폭격함",
+        "author": "아카디아",
+        "view_count": 740,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627304",
+        "title": "해고당할 줄 알고 EX급 감정안을 숨김",
+        "author": "로또맥스",
+        "view_count": 529,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "620773",
+        "title": "월가의 전설, 알고 보니 무능한 김대리였다",
+        "author": "로디로디",
+        "view_count": 439,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626924",
+        "title": "경질당한 감독이 라이벌 구단을 인수함",
+        "author": "글로운",
+        "view_count": 339,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627347",
+        "title": "해고당한 통역사가 AI 안경 들고 회귀함",
+        "author": "염주",
+        "view_count": 288,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627710",
+        "title": "해고당한 F급 짐꾼의 아공간이 아포칼립스와 연결됨",
+        "author": "더비트",
+        "view_count": 232,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629068",
+        "title": "방출당한 매니저가 톱스타만 골라 키움",
+        "author": "TQX",
+        "view_count": 177,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
