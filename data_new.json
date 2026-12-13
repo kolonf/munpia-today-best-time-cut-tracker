@@ -448894,5 +448894,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-13T09:30:41.853778+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627509",
+        "title": "복학생이 너무 돈이 많다",
+        "author": "서사의정원",
+        "view_count": 627,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631998",
+        "title": "버프 셔틀이라 자르더니 나 없이는 1층도 못 깸",
+        "author": "플로우77",
+        "view_count": 396,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "625426",
+        "title": "폐가를 샀는데 지하에 초호화 쉘터가 있었다",
+        "author": "웹소툰",
+        "view_count": 214,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628489",
+        "title": "오영근이라고 파문당했는데 종문이 망함",
+        "author": "신화필",
+        "view_count": 136,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626789",
+        "title": "은퇴한 S급 헌터가 회춘했다!",
+        "author": "황쿠",
+        "view_count": 96,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626525",
+        "title": "나 혼자 100년씩 수련하는 줄 모르고 해고당함",
+        "author": "아라가야",
+        "view_count": 80,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627481",
+        "title": "NBA를 박살 낼 피지컬을 타고났다",
+        "author": "카스짱좋아",
+        "view_count": 65,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626843",
+        "title": "괴이회전",
+        "author": "다원.",
+        "view_count": 54,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629484",
+        "title": "EX급 성기사는 F급 힐러로 착각 당했다",
+        "author": "맨발의시인",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628997",
+        "title": "해고당한 힐러의 회춘스킬에 거물들이 집착함",
+        "author": "야바위꾼",
+        "view_count": 39,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
