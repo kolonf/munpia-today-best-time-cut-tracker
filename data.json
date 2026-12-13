@@ -694751,5 +694751,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-13T09:00:50.123614+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "619590",
+        "title": "지구 멸망했는데 내 쉘터만 너무 쾌적함",
+        "author": "[쥬시]",
+        "view_count": 2919,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "616404",
+        "title": "삼국지 강동의패왕",
+        "author": "運月",
+        "view_count": 1802,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627464",
+        "title": "내 소소한 취미가 돈이 됨",
+        "author": "후추발바닥",
+        "view_count": 1068,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "622860",
+        "title": "회귀해서 가족만 챙겼는데 인생이 술술 풀림",
+        "author": "방탄커피",
+        "view_count": 745,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "617458",
+        "title": "선협 마도수사가 망나니 몸에 빙의함",
+        "author": "수선록",
+        "view_count": 583,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "625424",
+        "title": "해고당한 보석 감정사가 경매에서 100억짜리만 주움",
+        "author": "아이아이엔",
+        "view_count": 487,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628150",
+        "title": "해고하셨으니 제가 준 무기는 회수할게요",
+        "author": "한생한사",
+        "view_count": 409,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "625150",
+        "title": "천재 과학자의 수선은 특별하다",
+        "author": "최뚝",
+        "view_count": 339,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "623364",
+        "title": "뇌절 대통령이 국방력에 올인하고 전 세계를 다 씹어먹음",
+        "author": "느린손",
+        "view_count": 271,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "608937",
+        "title": "명예퇴직당한 전귀 (전투귀신.돈귀신)",
+        "author": "모모다",
+        "view_count": 195,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
