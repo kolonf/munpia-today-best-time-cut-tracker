@@ -696575,5 +696575,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-13T18:00:45.510746+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623690",
+        "title": "나 혼자만 빠른무한으로 마석 캡니다",
+        "author": "후양煦揚",
+        "view_count": 3108,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "625893",
+        "title": "해고당하고 EX급 무공서 제작 각성함",
+        "author": "자까떼껄룩",
+        "view_count": 1706,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624522",
+        "title": "삼국지, 나 혼자 무력 255로 시작한다!",
+        "author": "최선을다해",
+        "view_count": 1093,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "612123",
+        "title": "원룸에 부적 공방을 숨김",
+        "author": "하우트",
+        "view_count": 825,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "624891",
+        "title": "선협에서 심마 면역을 숨김",
+        "author": "존매",
+        "view_count": 606,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626776",
+        "title": "내 이기어검은 사거리가 무제한이다",
+        "author": "글글겔겔",
+        "view_count": 516,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 139,
+        "novel_id": "619020",
+        "title": "신빨 미친 뉴욕 천재 무당",
+        "author": "글거북.",
+        "view_count": 410,
+        "substituted": true
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "624298",
+        "title": "국가 부도 365일 전, 재벌 회장이 회귀했다",
+        "author": "준강(俊剛)",
+        "view_count": 331,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "614334",
+        "title": "회장님들이 줄 서는 신점 스트리밍",
+        "author": "벨노트",
+        "view_count": 252,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "614007",
+        "title": "회귀한 짐꾼의 만물 독식 인벤토리",
+        "author": "빛나는수정",
+        "view_count": 200,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
