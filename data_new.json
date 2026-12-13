@@ -449566,5 +449566,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-13T19:00:43.430551+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "625056",
+        "title": "해고하셨으니 제가 준 재능은 회수할게요",
+        "author": "재귀개선",
+        "view_count": 693,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "629855",
+        "title": "액막이 해고했더니 300조 기업이 터져서 없어짐",
+        "author": "시공전사",
+        "view_count": 395,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "625999",
+        "title": "댓글 보고 연기 고쳤더니 대배우됨",
+        "author": "32일",
+        "view_count": 244,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627347",
+        "title": "해고당한 통역사가 AI 안경 들고 회귀함",
+        "author": "염주",
+        "view_count": 130,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631626",
+        "title": "회귀자가 아포칼립스가 오기전 기연을 독식하는 법",
+        "author": "포더엠",
+        "view_count": 94,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630538",
+        "title": "인류 최강을 해고했으니 멸망쯤은 알아서 막으세요",
+        "author": "로얄블루",
+        "view_count": 82,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627532",
+        "title": "귀환한 사령관이 커맨드 센터로 탑 등반함",
+        "author": "서이랑",
+        "view_count": 66,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630669",
+        "title": "해고된 단장에게 회장님이 어쩔 줄 몰라함",
+        "author": "시간순삭",
+        "view_count": 53,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630871",
+        "title": "지구를 침공했으면 그쪽 행성 멸망은 알아서 막으세요",
+        "author": "대상필",
+        "view_count": 45,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628867",
+        "title": "티라노 좀 키웠더니 탑 등반이 너무 쉬움",
+        "author": "하늘바다땅",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
