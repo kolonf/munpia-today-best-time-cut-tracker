@@ -450334,5 +450334,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-14T01:30:48.212576+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631285",
+        "title": "알아서 지키라길래 그냥 은퇴합니다",
+        "author": "오천자",
+        "view_count": 634,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628421",
+        "title": "해고 후 고졸백수가 1000억 재벌이 되어 힐링함",
+        "author": "나없고",
+        "view_count": 357,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628901",
+        "title": "나만 받는 아포칼립스 예언으로 자원을 모두 쓸어담음",
+        "author": "지우연",
+        "view_count": 231,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630244",
+        "title": "이혼 전 비트코인 5만개를 되찾았다",
+        "author": "아이스바인™",
+        "view_count": 124,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631357",
+        "title": "해고당한 날 이혼통보 받았으니 회사는 알아서 키우세요",
+        "author": "동화구연가",
+        "view_count": 103,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628962",
+        "title": "해고 했으면 포션은 알아서 만드세요",
+        "author": "커피시러러",
+        "view_count": 78,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629824",
+        "title": "1920 미국에서 군수재벌로 독립운동함",
+        "author": "서부",
+        "view_count": 65,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631488",
+        "title": "10년 버틴 짐꾼이 퇴사하고 떡상하니 이제 와서 후회함",
+        "author": "루리용",
+        "view_count": 54,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630017",
+        "title": "영웅인데 해고당했으니 지금부터는 유료입니다",
+        "author": "고수빈",
+        "view_count": 44,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630334",
+        "title": "내 원룸 옷장으로 미 연방교도소 VIP 비자금이 쏟아짐",
+        "author": "성공합시다",
+        "view_count": 36,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
