@@ -450814,5 +450814,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-14T05:30:38.042948+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626874",
+        "title": "해고했으니 필살기는 하루에 한 번만 쓰세요",
+        "author": "만점",
+        "view_count": 634,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628423",
+        "title": "국정원에서 해고했으니 인맥은 전부 회수할게요",
+        "author": "로드케이",
+        "view_count": 405,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628901",
+        "title": "나만 받는 아포칼립스 예언으로 자원을 모두 쓸어담음",
+        "author": "지우연",
+        "view_count": 269,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626338",
+        "title": "해고해 놓고 멸망까지 막아달라는 건 뭡니까",
+        "author": "크림뽕",
+        "view_count": 140,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628727",
+        "title": "EX급 미래 예지로 신점 봐주니 거물들이 집착함",
+        "author": "진필.",
+        "view_count": 111,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630143",
+        "title": "퇴사 대신 부장 모가지를 날렸다",
+        "author": "통조림9호",
+        "view_count": 85,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631993",
+        "title": "퇴사하고 던전 앞에 정비소 차렸더니 매출이 이상하다",
+        "author": "봄살이",
+        "view_count": 73,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629415",
+        "title": "종말 31개월 전, 세계 2위 재벌이 움직였다!",
+        "author": "강바기",
+        "view_count": 59,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631073",
+        "title": "내 농사 방송에 초월자들이 환장함",
+        "author": "라쿤캣",
+        "view_count": 50,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630871",
+        "title": "지구를 침공했으면 그쪽 행성 멸망은 알아서 막으세요",
+        "author": "대상필",
+        "view_count": 40,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
