@@ -449182,5 +449182,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-13T13:30:39.629243+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627467",
+        "title": "즉사기 들고 아포칼립스 속으로",
+        "author": "희나리T",
+        "view_count": 562,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "629855",
+        "title": "액막이 해고했더니 300조 기업이 터져서 없어짐",
+        "author": "시공전사",
+        "view_count": 311,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628163",
+        "title": "해고당했더니 내 성좌님들이 개빡쳤다",
+        "author": "진소화",
+        "view_count": 182,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628421",
+        "title": "해고 후 고졸백수가 1000억 재벌이 되어 힐링함",
+        "author": "나없고",
+        "view_count": 114,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628213",
+        "title": "유비군의 그냥 책사임",
+        "author": "88진학",
+        "view_count": 87,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630453",
+        "title": "해고했으니 1타 강사나 하렵니다 탑은 알아서들 오르세요",
+        "author": "신쌤",
+        "view_count": 74,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625714",
+        "title": "역사는 알 바 아니고, 조선 대재벌이 되겠어",
+        "author": "강찬强璨",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630680",
+        "title": "성과급은 거들 뿐, 10년 묵은 주식이 떡상했다.",
+        "author": "뚜껑84",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "620584",
+        "title": "내가 후원해서 키운 애들이 너무 거물이 되어버렸다",
+        "author": "그야재미",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630394",
+        "title": "외과의사 잘랐으면 수술은 알아서 하세요",
+        "author": "칼만",
+        "view_count": 36,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
