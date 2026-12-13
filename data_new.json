@@ -451006,5 +451006,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-14T07:30:37.739934+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626598",
+        "title": "무림에 왔는데 아포칼립스가 시작됨",
+        "author": "금의행",
+        "view_count": 652,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628423",
+        "title": "국정원에서 해고했으니 인맥은 전부 회수할게요",
+        "author": "로드케이",
+        "view_count": 442,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628901",
+        "title": "나만 받는 아포칼립스 예언으로 자원을 모두 쓸어담음",
+        "author": "지우연",
+        "view_count": 283,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627937",
+        "title": "특수교사 그만두니 재벌들이 줄을 선다",
+        "author": "향토문학",
+        "view_count": 145,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628021",
+        "title": "선협에서 나만 기연이 보임",
+        "author": "진백양",
+        "view_count": 116,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627764",
+        "title": "다 망했는데 한국만 강대국 됨",
+        "author": "마개조",
+        "view_count": 89,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627981",
+        "title": "무한 회귀해도 내 스탯은 초기화되지 않는다",
+        "author": "셀레포",
+        "view_count": 75,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627481",
+        "title": "NBA를 박살 낼 피지컬을 타고났다",
+        "author": "카스짱좋아",
+        "view_count": 64,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628259",
+        "title": "판타지 세계에 MSG를 풀었더니 귀족들이 줄을 섬",
+        "author": "르클레르",
+        "view_count": 51,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631709",
+        "title": "이혼당한 카이스트 천재를 건들면 안 되는 이유ㄷㄷㄷ",
+        "author": "갱준",
+        "view_count": 41,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
