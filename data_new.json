@@ -450142,5 +450142,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-14T00:30:39.538393+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631285",
+        "title": "알아서 지키라길래 그냥 은퇴합니다",
+        "author": "오천자",
+        "view_count": 594,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631526",
+        "title": "해고? 알았으니 경험치나 내놓으세요",
+        "author": "플로우77",
+        "view_count": 338,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626910",
+        "title": "FA대박 포수가 리그를 폭격함",
+        "author": "아카디아",
+        "view_count": 209,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627643",
+        "title": "제명당해서 미궁에 집 짓고 해외 탑을 깹니다",
+        "author": "백일동안",
+        "view_count": 122,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "630856",
+        "title": "해고하셨으니 빌려드린 소환수는 회수할게요",
+        "author": "쉽게써진글",
+        "view_count": 96,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630511",
+        "title": "선협에서 즉사기로 무한 성장",
+        "author": "장인o정신",
+        "view_count": 73,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626789",
+        "title": "은퇴한 S급 헌터가 회춘했다!",
+        "author": "황쿠",
+        "view_count": 63,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628867",
+        "title": "티라노 좀 키웠더니 탑 등반이 너무 쉬움",
+        "author": "하늘바다땅",
+        "view_count": 52,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631735",
+        "title": "선협에서 나만 공법을 개량할 수 있음",
+        "author": "풍류진인",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631250",
+        "title": "이혼 후 회귀하니 무서운 게 없음",
+        "author": "크로마농",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
