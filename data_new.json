@@ -448990,5 +448990,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-13T11:30:39.621239+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "625595",
+        "title": "33333년 산 드래곤의 유산을 얻었다!",
+        "author": "고독한아재",
+        "view_count": 687,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "627756",
+        "title": "인생 2회차니까 우리가족은 알아서 재벌 될게요",
+        "author": "우유식빵",
+        "view_count": 377,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628901",
+        "title": "나만 받는 아포칼립스 예언으로 자원을 모두 쓸어담음",
+        "author": "지우연",
+        "view_count": 205,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627937",
+        "title": "특수교사 그만두니 재벌들이 줄을 선다",
+        "author": "향토문학",
+        "view_count": 140,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627385",
+        "title": "핵전쟁 후 아공간 텃밭으로 살아남기",
+        "author": "limkun",
+        "view_count": 98,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631626",
+        "title": "회귀자가 아포칼립스가 오기전 기연을 독식하는 법",
+        "author": "포더엠",
+        "view_count": 78,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626169",
+        "title": "재벌 1980년으로 회귀하다",
+        "author": "시크릿K",
+        "view_count": 64,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631993",
+        "title": "퇴사하고 던전 앞에 정비소 차렸더니 매출이 이상하다",
+        "author": "봄살이",
+        "view_count": 53,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630585",
+        "title": "해고해놓고 쉘터에 들여달라뇨",
+        "author": "밭갈개",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630871",
+        "title": "지구를 침공했으면 그쪽 행성 멸망은 알아서 막으세요",
+        "author": "대상필",
+        "view_count": 39,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
