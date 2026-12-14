@@ -451198,5 +451198,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-14T09:30:43.015832+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629349",
+        "title": "해고 후 EX급 즉사기를 얻었으니 다들 알아서 기세요",
+        "author": "감다살이",
+        "view_count": 691,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "629742",
+        "title": "추방당한 북부 대공이 너무 강함",
+        "author": "가좌",
+        "view_count": 471,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624971",
+        "title": "인조가 되었는데 남한산성이 너무 쉬움",
+        "author": "브루마블",
+        "view_count": 281,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627643",
+        "title": "제명당해서 미궁에 집 짓고 해외 탑을 깹니다",
+        "author": "백일동안",
+        "view_count": 150,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "619830",
+        "title": "EX급 상태창 달린 양식장 상속받아 힐링합니다",
+        "author": "돌의미",
+        "view_count": 104,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 119,
+        "novel_id": "628214",
+        "title": "나를 무시하던 동네, 1,000억으로 통째로 샀다",
+        "author": "강그리니",
+        "view_count": 89,
+        "substituted": true
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628522",
+        "title": "퇴사각 매니저인데 회장 딸들이 매달림",
+        "author": "세담",
+        "view_count": 71,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630538",
+        "title": "인류 최강을 해고했으니 멸망쯤은 알아서 막으세요",
+        "author": "로얄블루",
+        "view_count": 59,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631502",
+        "title": "절세무공이 뭔데요? 이건 장작패기인데요.",
+        "author": "빵자아빠",
+        "view_count": 45,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631047",
+        "title": "파워볼 당첨된 블랙요원이 갑질을 잘함",
+        "author": "치킨순애보",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
