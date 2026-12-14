@@ -452830,5 +452830,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-14T22:00:54.650281+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628028",
+        "title": "해고했으니 약초는 알아서 기르세요",
+        "author": "초선택자",
+        "view_count": 654,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "627905",
+        "title": "해고당한 F급 차장이 1위 길드 버프 본체였다",
+        "author": "어둔밤",
+        "view_count": 344,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "631333",
+        "title": "버림받았으니 모든 걸 회수하겠습니다",
+        "author": "심연으로",
+        "view_count": 177,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630124",
+        "title": "삼국지 : 원소가 병권 뺏는다길래 유비한테 갑니다",
+        "author": "산타클라스",
+        "view_count": 119,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628259",
+        "title": "판타지 세계에 MSG를 풀었더니 귀족들이 줄을 섬",
+        "author": "르클레르",
+        "view_count": 97,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628652",
+        "title": "방출 통보받은 날 리그 최강 거포가 깨어났다",
+        "author": "ex마키나",
+        "view_count": 75,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630669",
+        "title": "해고된 단장에게 회장님이 어쩔 줄 몰라함",
+        "author": "시간순삭",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631079",
+        "title": "해고했으면 영약은 알아서 기르세요",
+        "author": "주르고엘",
+        "view_count": 53,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632147",
+        "title": "선협에서 폐품만 주워도 강해짐",
+        "author": "만점",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631947",
+        "title": "해고당한 날, 내가 묶어둔 던전 보스들이 풀려났다",
+        "author": "우파룸파",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
