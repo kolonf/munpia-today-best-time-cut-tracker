@@ -452446,5 +452446,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-14T18:30:52.360953+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627464",
+        "title": "내 소소한 취미가 돈이 됨",
+        "author": "후추발바닥",
+        "view_count": 848,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631987",
+        "title": "경험치 1000만배로 탑 등반하는 네크로맨서",
+        "author": "임부키",
+        "view_count": 365,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627347",
+        "title": "AI 안경 들고 회귀했더니 통역이 너무 쉽다",
+        "author": "염주",
+        "view_count": 188,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627019",
+        "title": "내 버프가 EX급인 줄 모르고 해고당함",
+        "author": "계란탁",
+        "view_count": 129,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626169",
+        "title": "팽당했으니 더 큰 재벌이 될게요",
+        "author": "시크릿K",
+        "view_count": 91,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630660",
+        "title": "추방하셨으면 헬 난이도는 도와드릴 수 없습니다",
+        "author": "글먹킹",
+        "view_count": 76,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629857",
+        "title": "힐링하려고 산 그리스 무인도가 세계적인 명소가 됨",
+        "author": "녹수(淥水)",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629068",
+        "title": "방출당한 매니저가 톱스타만 골라 키움",
+        "author": "TQX",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628213",
+        "title": "유비군의 그냥 책사임",
+        "author": "88진학",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629538",
+        "title": "현대 물건 팔러 1910년에 갑니다",
+        "author": "갈색쥐",
+        "view_count": 36,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
