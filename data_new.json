@@ -453694,5 +453694,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-15T06:00:49.814047+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627710",
+        "title": "해고당한 F급 짐꾼의 아공간이 아포칼립스와 연결됨",
+        "author": "더비트",
+        "view_count": 596,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628150",
+        "title": "해고하셨으니 제가 준 무기는 회수할게요",
+        "author": "한생한사",
+        "view_count": 394,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626776",
+        "title": "내 이기어검은 사거리가 무제한이다",
+        "author": "글글겔겔",
+        "view_count": 240,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630124",
+        "title": "삼국지 : 원소가 병권 뺏는다길래 유비한테 갑니다",
+        "author": "산타클라스",
+        "view_count": 144,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "630453",
+        "title": "협회 때려치우고 1타 강사로 꿀이나 빨게요",
+        "author": "신쌤",
+        "view_count": 106,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "629655",
+        "title": "해고당하고 고물 속 신화급장비 복원하니 대기줄이 안끝남",
+        "author": "사골수제비",
+        "view_count": 88,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628214",
+        "title": "나를 무시하던 동네, 1,000억으로 통째로 샀다",
+        "author": "강그리니",
+        "view_count": 69,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626828",
+        "title": "현대 NBA 탑 가드가 송태섭에 빙의함",
+        "author": "LUCA™",
+        "view_count": 57,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632321",
+        "title": "버림받은 짐꾼은 탑 밖에서 쉘터를 키운다",
+        "author": "언도",
+        "view_count": 51,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631779",
+        "title": "남부대공으로 전생했는데 북부대공이 너무 싫다",
+        "author": "글기린",
+        "view_count": 44,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
