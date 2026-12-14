@@ -451486,5 +451486,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-14T11:00:51.166174+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626874",
+        "title": "해고했으니 필살기는 하루에 한 번만 쓰세요",
+        "author": "만점",
+        "view_count": 706,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628150",
+        "title": "해고하셨으니 제가 준 무기는 회수할게요",
+        "author": "한생한사",
+        "view_count": 470,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628163",
+        "title": "해고당했더니 내 성좌님들이 개빡쳤다",
+        "author": "진소화",
+        "view_count": 285,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628574",
+        "title": "은퇴당하는 날 사법고시 붙었습니다",
+        "author": "주맛사탕",
+        "view_count": 145,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627764",
+        "title": "다 망했는데 한국만 강대국 됨",
+        "author": "마개조",
+        "view_count": 109,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630143",
+        "title": "웃기고 멋진 놈, 강자강이 돌아왔다.",
+        "author": "통조림9호",
+        "view_count": 90,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630453",
+        "title": "협회 때려치우고 1타 강사로 꿀이나 빨게요",
+        "author": "신쌤",
+        "view_count": 71,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631993",
+        "title": "퇴사 후 던전 앞 힐링 정비소 차렸더니 매출이 이상하다",
+        "author": "봄살이",
+        "view_count": 59,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628587",
+        "title": "저 버리셨으니 알아서 하세요, 난 폐기장에서 꿀 빰",
+        "author": "엘루아.",
+        "view_count": 46,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628173",
+        "title": "각성하자마자 경험치 100조를 상속받았다",
+        "author": "낭만꼬맹이",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
