@@ -702623,5 +702623,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-15T00:30:47.512136+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624226",
+        "title": "추방당한 서포터가 버프를 회수했다",
+        "author": "범미르",
+        "view_count": 2529,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "623006",
+        "title": "배신당한 천재 서전이 미국감",
+        "author": "실패전문가",
+        "view_count": 1450,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626398",
+        "title": "14조 졸부가 되었다.",
+        "author": "네레우스",
+        "view_count": 965,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628253",
+        "title": "해고했으면 성좌들은 알아서 달래세요",
+        "author": "호수담",
+        "view_count": 642,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "624128",
+        "title": "회귀 첫날 50억 계약서를 찢었다",
+        "author": "Guybrush",
+        "view_count": 508,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "614334",
+        "title": "회장님들이 줄 서는 신점 스트리밍",
+        "author": "벨노트",
+        "view_count": 416,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627207",
+        "title": "재벌집 막내 아들로 다시 태어났는데 축구 천재임",
+        "author": "싱숗",
+        "view_count": 339,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "624298",
+        "title": "국가 부도 365일 전, 재벌 회장이 회귀했다",
+        "author": "준강(俊剛)",
+        "view_count": 293,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628901",
+        "title": "나만 받는 아포칼립스 예언으로 자원을 모두 쓸어담음",
+        "author": "지우연",
+        "view_count": 222,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628312",
+        "title": "해고 당한 셰프가 미국에서 장사를 잘함",
+        "author": "건쇼",
+        "view_count": 173,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
