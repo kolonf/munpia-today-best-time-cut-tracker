@@ -453118,5 +453118,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-15T00:30:40.031550+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629349",
+        "title": "해고 후 EX급 즉사기를 얻었으니 다들 알아서 기세요",
+        "author": "감다살이",
+        "view_count": 505,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "627304",
+        "title": "해고당할 줄 알고 EX급 감정안을 숨김",
+        "author": "로또맥스",
+        "view_count": 322,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626105",
+        "title": "선협에서 영수로 수선함",
+        "author": "정육면체",
+        "view_count": 188,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631628",
+        "title": "전생을 각성한 북부 대공이 인벤토리를 숨김",
+        "author": "오브더",
+        "view_count": 118,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626871",
+        "title": "해고하셨으니 회장님 목숨은 알아서 지키세요",
+        "author": "기영수",
+        "view_count": 90,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "629655",
+        "title": "해고당하고 고물 속 신화급장비 복원하니 대기줄이 안끝남",
+        "author": "사골수제비",
+        "view_count": 71,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627934",
+        "title": "하위권 육상선수가 시합때마다 칼 든 강도한테 쫓김",
+        "author": "청유현",
+        "view_count": 60,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630292",
+        "title": "스탯 1포인트씩 과금해서 부활하며 탑공략",
+        "author": "단정한니트",
+        "view_count": 48,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628975",
+        "title": "탑 몬스터들이 집착할 줄 모르고 통역사가 해고당함",
+        "author": "비별",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631077",
+        "title": "실업급여 타러 가야 하는데 1조가 생겼다",
+        "author": "바람조율사",
+        "view_count": 36,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
