@@ -455230,5 +455230,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-15T18:00:49.805446+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629410",
+        "title": "퇴사 날 1.4나노 특허권도 같이 빠졌다",
+        "author": "민간인L",
+        "view_count": 796,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "616632",
+        "title": "재벌집 막내아들 비트코인으로 인생역전",
+        "author": "소수림",
+        "view_count": 373,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628312",
+        "title": "해고 당한 셰프가 미국에서 장사를 잘함",
+        "author": "건쇼",
+        "view_count": 192,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630244",
+        "title": "이혼 전 비트코인 5만개를 되찾았다",
+        "author": "아이스바인™",
+        "view_count": 135,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631230",
+        "title": "나를 해고한 회사의 차세대 기술을 독점함",
+        "author": "또녜",
+        "view_count": 96,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628131",
+        "title": "아포칼립스에 나 혼자 무한 파밍",
+        "author": "자하산장",
+        "view_count": 80,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630519",
+        "title": "선협 무한전생자, 전생 기연을 전부 회수함",
+        "author": "풀잎곰",
+        "view_count": 63,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631667",
+        "title": "해고했으니까 내가 막은 저주는 니들이 알아서해",
+        "author": "어제타락함",
+        "view_count": 52,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631787",
+        "title": "해고했으니 탑 귀환은 알아서 하세요",
+        "author": "동시",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632923",
+        "title": "방출했으니 알아서 할게요 신내림으로 빌보드 1위 갑니다",
+        "author": "기린샛별",
+        "view_count": 36,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
