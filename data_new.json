@@ -457534,5 +457534,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T08:30:41.296511+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629653",
+        "title": "해고했으니 제가 만든 토템은 전부 회수할게요",
+        "author": "바워",
+        "view_count": 696,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628163",
+        "title": "해고당했더니 내 성좌님들이 개빡쳤다",
+        "author": "진소화",
+        "view_count": 435,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628139",
+        "title": "해고당하고 시골 가서 1조 들고 힐링할테니 알아서하세요",
+        "author": "사랑사구",
+        "view_count": 279,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "620584",
+        "title": "내가 후원해서 키운 애들이 너무 거물이 되어버렸다",
+        "author": "그야재미",
+        "view_count": 132,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628474",
+        "title": "해고당한 가이드가 일을 너무 잘함",
+        "author": "은명인",
+        "view_count": 103,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630278",
+        "title": "해고 당한 서포터가 국가권력급 작물들을 독점함",
+        "author": "서담™",
+        "view_count": 88,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629985",
+        "title": "해고했으니 독재자의 비자금7000억은 제가 꿀꺽 할게요",
+        "author": "만슬라",
+        "view_count": 72,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630334",
+        "title": "내 원룸 옷장으로 미 연방교도소 VIP 비자금이 쏟아짐",
+        "author": "성공합시다",
+        "view_count": 60,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631975",
+        "title": "세금 피하러 장원급제",
+        "author": "담배맛동산",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632395",
+        "title": "회장님, 제가 해고당하니 무기들이 화가 많이 났어요",
+        "author": "써케이",
+        "view_count": 41,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
