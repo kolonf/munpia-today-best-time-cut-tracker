@@ -456766,5 +456766,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T03:30:41.488509+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627383",
+        "title": "길드에서 해고됐는데 얼마나 강한지 감도 안 옴",
+        "author": "연함™",
+        "view_count": 580,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "630660",
+        "title": "추방하셨으면 헬 난이도는 도와드릴 수 없습니다",
+        "author": "글먹킹",
+        "view_count": 386,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628139",
+        "title": "해고당하고 시골 가서 1조 들고 힐링할테니 알아서하세요",
+        "author": "사랑사구",
+        "view_count": 251,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "632066",
+        "title": "미국에서 추방당한 각성자가 너무 강함",
+        "author": "탈주병",
+        "view_count": 129,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "630018",
+        "title": "핵잠수함 결함이 보이는 용접 반장을 해고함",
+        "author": "가을여울",
+        "view_count": 99,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630373",
+        "title": "경찰 파면당하고 미국 갔더니 FBI가 집착함",
+        "author": "현판한우물",
+        "view_count": 80,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631993",
+        "title": "퇴사 후 던전 앞 힐링 정비소 차렸더니 매출이 이상하다",
+        "author": "봄살이",
+        "view_count": 70,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631079",
+        "title": "해고했으면 영약은 알아서 기르세요",
+        "author": "주르고엘",
+        "view_count": 56,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626764",
+        "title": "우리의 회귀를 이순신에게 알리지 마라",
+        "author": "이소파",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627532",
+        "title": "돌아온 사령관이 EX급 기지 소환으로 탑 씹어먹음",
+        "author": "서이랑",
+        "view_count": 39,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
