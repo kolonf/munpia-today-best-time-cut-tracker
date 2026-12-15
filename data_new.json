@@ -454174,5 +454174,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-15T10:30:42.126212+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626653",
+        "title": "해고했으니 제가 키운 연예인들 스탯은 몰수할게요",
+        "author": "버드와칭",
+        "view_count": 689,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626776",
+        "title": "내 이기어검은 사거리가 무제한이다",
+        "author": "글글겔겔",
+        "view_count": 439,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627905",
+        "title": "해고당한 F급 차장이 1위 길드 버프 본체였다",
+        "author": "어둔밤",
+        "view_count": 228,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627764",
+        "title": "다 망했는데 한국만 강대국 됨",
+        "author": "마개조",
+        "view_count": 137,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629824",
+        "title": "1920 미국에서 군수재벌로 독립운동함",
+        "author": "서부",
+        "view_count": 104,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627839",
+        "title": "변호사님, 해고당한 의사 출신이세요?",
+        "author": "부팅",
+        "view_count": 83,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627934",
+        "title": "하위권 육상선수가 시합때마다 칼 든 강도한테 쫓김",
+        "author": "청유현",
+        "view_count": 67,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628587",
+        "title": "저 버리셨으니 알아서 하세요, 난 폐기장에서 꿀 빰",
+        "author": "엘루아.",
+        "view_count": 55,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630947",
+        "title": "선협에서 영초 수확으로 장생한다",
+        "author": "크림소보로",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630646",
+        "title": "선협에서 버려진 선계를 주웠다",
+        "author": "풍류진인",
+        "view_count": 36,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
