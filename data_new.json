@@ -455614,5 +455614,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-15T20:30:39.522791+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626776",
+        "title": "내 이기어검은 사거리가 무제한이다",
+        "author": "글글겔겔",
+        "view_count": 740,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628832",
+        "title": "이혼한 전처가 버린 통장이 10조 비트코인임",
+        "author": "짝인",
+        "view_count": 373,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627937",
+        "title": "특수교사 그만두니 재벌들이 줄을 선다",
+        "author": "향토문학",
+        "view_count": 197,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631628",
+        "title": "전생을 각성한 북부 대공이 인벤토리를 숨김",
+        "author": "오브더",
+        "view_count": 132,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628131",
+        "title": "아포칼립스에 나 혼자 무한 파밍",
+        "author": "자하산장",
+        "view_count": 97,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628474",
+        "title": "해고당한 가이드가 일을 너무 잘함",
+        "author": "은명인",
+        "view_count": 73,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630272",
+        "title": "외계인에게 나무 하나 팔았더니 135조",
+        "author": "땅콩한줌",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631347",
+        "title": "위장 결혼한 아내가 10조 재벌 상속녀",
+        "author": "뒷자리",
+        "view_count": 50,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628975",
+        "title": "탑 몬스터들이 집착할 줄 모르고 통역사가 해고당함",
+        "author": "비별",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629685",
+        "title": "해고했으니 제가 만든 초월급 무기는 회수할게요",
+        "author": "진독자",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
