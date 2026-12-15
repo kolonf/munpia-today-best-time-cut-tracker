@@ -705311,5 +705311,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-15T14:10:00.644308+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "625413",
+        "title": "천재 셰프를 건드리면 벌어지는 일",
+        "author": "오태혁",
+        "view_count": 2699,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624988",
+        "title": "주식 대박날 줄 모르고 해고에 이혼당하고 버림받음",
+        "author": "늬파랑",
+        "view_count": 1387,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "622860",
+        "title": "회귀해서 가족만 챙겼는데 인생이 술술 풀림",
+        "author": "방탄커피",
+        "view_count": 971,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626795",
+        "title": "회귀한 대통령이 국방력에 집착한다",
+        "author": "브리쓰",
+        "view_count": 685,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627065",
+        "title": "나 혼자 스킬 현질로 초월급 헌터",
+        "author": "싱숗",
+        "view_count": 512,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "622898",
+        "title": "해고 후 1조로 힐링했더니 투자천재로 착각당했다",
+        "author": "원일더",
+        "view_count": 438,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 139,
+        "novel_id": "624298",
+        "title": "국가 부도 365일 전, 재벌 회장이 회귀했다",
+        "author": "준강(俊剛)",
+        "view_count": 373,
+        "substituted": true
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "623239",
+        "title": "스무살 애아빠가 돈이 너무 많음",
+        "author": "소수림",
+        "view_count": 302,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 179,
+        "novel_id": "619876",
+        "title": "기교파 투수가 방출 후 165km를 던짐",
+        "author": "지지플레이",
+        "view_count": 251,
+        "substituted": true
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630660",
+        "title": "추방하셨으면 헬 난이도는 도와드릴 수 없습니다",
+        "author": "글먹킹",
+        "view_count": 188,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
