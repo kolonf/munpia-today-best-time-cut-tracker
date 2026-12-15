@@ -708095,5 +708095,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T04:30:42.592863+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628142",
+        "title": "해고당했는데 내 성좌들이 너무 좋아함",
+        "author": "데프프픗",
+        "view_count": 2787,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624522",
+        "title": "삼국지, 나 혼자 무력 255로 시작한다!",
+        "author": "최선을다해",
+        "view_count": 1618,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624299",
+        "title": "블랙요원이 옥장판으로 미국을 정복함",
+        "author": "코락스",
+        "view_count": 997,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626598",
+        "title": "무림에 왔는데 아포칼립스가 시작됨",
+        "author": "금의행",
+        "view_count": 671,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "621429",
+        "title": "나 혼자만 사기급 스킬로 탑 S급 클리어",
+        "author": "백륜",
+        "view_count": 542,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631183",
+        "title": "핵무장한 한국이 세계를 제패한다.",
+        "author": "레테라투",
+        "view_count": 467,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 139,
+        "novel_id": "628150",
+        "title": "해고하셨으니 제가 준 무기는 회수할게요",
+        "author": "한생한사",
+        "view_count": 380,
+        "substituted": true
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628312",
+        "title": "해고 당한 셰프가 미국에서 장사를 잘함",
+        "author": "건쇼",
+        "view_count": 321,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "621245",
+        "title": "환생한 무사는 소드마스터의 꿈을 꾸는가?",
+        "author": "글로장생.",
+        "view_count": 265,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "622867",
+        "title": "아포칼립스에서 나 혼자 힐링 셸터를 운영합니다",
+        "author": "농어촌작가",
+        "view_count": 214,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
