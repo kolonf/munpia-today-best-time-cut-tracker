@@ -457246,5 +457246,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T07:00:50.217592+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627710",
+        "title": "해고당한 F급 짐꾼의 아공간이 아포칼립스와 연결됨",
+        "author": "더비트",
+        "view_count": 624,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628163",
+        "title": "해고당했더니 내 성좌님들이 개빡쳤다",
+        "author": "진소화",
+        "view_count": 409,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626105",
+        "title": "선협에서 영수로 수선함",
+        "author": "정육면체",
+        "view_count": 260,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "632066",
+        "title": "미국에서 추방당한 각성자가 너무 강함",
+        "author": "탈주병",
+        "view_count": 132,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631328",
+        "title": "누나는 걸그룹 남동생은 배우 나는 그냥 시민",
+        "author": "주맛사탕",
+        "view_count": 100,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627563",
+        "title": "나 유배 당했는데... 적성에 맞네?",
+        "author": "승룡(乘龍)",
+        "view_count": 85,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631947",
+        "title": "해고당한 날, 내가 묶어둔 던전 보스들이 풀려났다",
+        "author": "우파룸파",
+        "view_count": 74,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631079",
+        "title": "해고했으면 영약은 알아서 기르세요",
+        "author": "주르고엘",
+        "view_count": 59,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631502",
+        "title": "절세무공이 뭔데요? 이건 장작패기인데요.",
+        "author": "빵자아빠",
+        "view_count": 49,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "633057",
+        "title": "핵무장 하지말래서 메테오 각성합니다",
+        "author": "배추나무",
+        "view_count": 41,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
