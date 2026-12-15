@@ -454654,5 +454654,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-15T13:30:40.283849+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627757",
+        "title": "귀환하면 집이 가난해야 하는거 아니야!",
+        "author": "공학박사형",
+        "view_count": 689,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626805",
+        "title": "전투기 게임 속 미친 전함 함장이 되었다",
+        "author": "대형수상함",
+        "view_count": 387,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630660",
+        "title": "추방하셨으면 헬 난이도는 도와드릴 수 없습니다",
+        "author": "글먹킹",
+        "view_count": 188,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628763",
+        "title": "돈이 너무 많음!",
+        "author": "흑곰작가",
+        "view_count": 117,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627445",
+        "title": "스킬 9,999개인 줄 모르고 해고당함",
+        "author": "어른호박",
+        "view_count": 84,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632067",
+        "title": "잘린 날, 회사에 빌려준 운이 이자까지 붙어 돌아왔다",
+        "author": "권톨킨",
+        "view_count": 72,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629666",
+        "title": "천기가 보이니 수선이 너무 쉽다",
+        "author": "이립기필",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630669",
+        "title": "해고된 단장에게 회장님이 어쩔 줄 몰라함",
+        "author": "시간순삭",
+        "view_count": 47,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631709",
+        "title": "이혼당한 카이스트 천재를 건들면 안 되는 이유ㄷㄷㄷ",
+        "author": "갱준",
+        "view_count": 37,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629626",
+        "title": "마이클잭슨의 재능을 물려받으니 거물들이 집착함",
+        "author": "란장",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
