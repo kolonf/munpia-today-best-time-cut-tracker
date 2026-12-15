@@ -456478,5 +456478,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T01:30:42.975535+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626874",
+        "title": "해고했으니 필살기는 하루에 한 번만 쓰세요",
+        "author": "만점",
+        "view_count": 528,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626590",
+        "title": "K-진돗개가 미국을 씹어먹음",
+        "author": "제스키위",
+        "view_count": 348,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630249",
+        "title": "길드에서 쫓겨났는데 중력 조작을 각성함",
+        "author": "신시우",
+        "view_count": 236,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627905",
+        "title": "해고당한 F급 차장이 1위 길드 버프 본체였다",
+        "author": "어둔밤",
+        "view_count": 118,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631073",
+        "title": "나혼자 힐링 농부 방송하는데 초월자들이 환장함",
+        "author": "라쿤캣",
+        "view_count": 90,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632288",
+        "title": "실장님, 훔쳐 간 장거리 무선 전력 기술은 미완성입니다",
+        "author": "크로노크",
+        "view_count": 76,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628902",
+        "title": "버림받은 사령술사는 무당이 되기로 했다",
+        "author": "선하SunHa",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631499",
+        "title": "재벌들만 타는 멸망 방주, 30일 먼저 공짜로 털었다",
+        "author": "초록뚜껑",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626764",
+        "title": "우리의 회귀를 이순신에게 알리지 마라",
+        "author": "이소파",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631055",
+        "title": "나를 해고하더니 왕국이 알아서 무너진다",
+        "author": "나인제로",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
