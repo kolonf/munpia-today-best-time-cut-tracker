@@ -454558,5 +454558,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-15T13:00:48.807360+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "630197",
+        "title": "해고당했는데 새로운 탑이 나랑 뭔 상관인가요",
+        "author": "구장개",
+        "view_count": 713,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626871",
+        "title": "해고하셨으니 회장님 목숨은 알아서 지키세요",
+        "author": "기영수",
+        "view_count": 409,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627937",
+        "title": "특수교사 그만두니 재벌들이 줄을 선다",
+        "author": "향토문학",
+        "view_count": 202,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627955",
+        "title": "이혼당한 농사꾼 회귀 후 돈을 쓸어담음",
+        "author": "독산유리알",
+        "view_count": 128,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631052",
+        "title": "게임 특허가 전부 내 명의인 줄 모르고 해고함",
+        "author": "레디큐",
+        "view_count": 101,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626169",
+        "title": "가족이랑 힐링하려고 글로벌 재벌이 됨",
+        "author": "시크릿K",
+        "view_count": 76,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628628",
+        "title": "미국에서 범죄자만 죽이니 영웅으로 착각당했다",
+        "author": "도파민딜러",
+        "view_count": 65,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631055",
+        "title": "나를 해고하더니 왕국이 알아서 무너진다",
+        "author": "나인제로",
+        "view_count": 55,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630669",
+        "title": "해고된 단장에게 회장님이 어쩔 줄 몰라함",
+        "author": "시간순삭",
+        "view_count": 44,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "620584",
+        "title": "내가 후원해서 키운 애들이 너무 거물이 되어버렸다",
+        "author": "그야재미",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
