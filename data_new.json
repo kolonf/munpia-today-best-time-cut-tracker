@@ -458206,5 +458206,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T15:30:39.242782+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628150",
+        "title": "해고하셨으니 제가 준 무기는 회수할게요",
+        "author": "한생한사",
+        "view_count": 641,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626105",
+        "title": "선협에 나쁜 영수는 없다",
+        "author": "정육면체",
+        "view_count": 352,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630249",
+        "title": "길드에서 쫓겨났는데 중력 조작을 각성함",
+        "author": "신시우",
+        "view_count": 171,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "629162",
+        "title": "해고당하고 EX급 스킬 각성해 아포칼립스에서 나 혼자만",
+        "author": "불온서적",
+        "view_count": 126,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628902",
+        "title": "버림받은 사령술사는 무당이 되기로 했다",
+        "author": "선하SunHa",
+        "view_count": 99,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628727",
+        "title": "EX급 미래 예지로 신점 봐주니 거물들이 집착함",
+        "author": "진필.",
+        "view_count": 79,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "633443",
+        "title": "날 집으로 돌려보내지 않은 대가를 치르셈",
+        "author": ".로튼애플.",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628868",
+        "title": "파워볼 당첨금으로 10부리그 시골팀에서 구단주합니다",
+        "author": "웹소라디오",
+        "view_count": 50,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630453",
+        "title": "협회 때려치우고 1타 강사로 꿀이나 빨게요",
+        "author": "신쌤",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631806",
+        "title": "바닷가 찜질방 사장님은 300억 백수",
+        "author": "챠슈",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
