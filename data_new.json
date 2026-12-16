@@ -459454,5 +459454,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-17T00:00:50.642747+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628421",
+        "title": "해고 후 고졸백수가 1000억 재벌이 되어 힐링함",
+        "author": "나없고",
+        "view_count": 546,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628312",
+        "title": "해고 당한 셰프가 미국에서 장사를 잘함",
+        "author": "건쇼",
+        "view_count": 333,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "629162",
+        "title": "해고당하고 EX급 스킬 각성해 아포칼립스에서 나 혼자만",
+        "author": "불온서적",
+        "view_count": 163,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628064",
+        "title": "이혼했더니 사업이 잘된다",
+        "author": "리플래시",
+        "view_count": 106,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629979",
+        "title": "폐급, 복학하다",
+        "author": "불량집사",
+        "view_count": 84,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627509",
+        "title": "복학생이 너무 돈이 많다",
+        "author": "서사의정원",
+        "view_count": 67,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631220",
+        "title": "꿈은 네가 꿨는데, 재벌은 날 찾아온다",
+        "author": "상상너머",
+        "view_count": 54,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632763",
+        "title": "밀린 월급 3년 치, 길드장 스킬로 압류했다",
+        "author": "운서(雲書)",
+        "view_count": 48,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632912",
+        "title": "남부대공가의 서자는 대적불가",
+        "author": "김판",
+        "view_count": 40,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630283",
+        "title": "AI 핵심이 내 건 줄 모르고 해고당함",
+        "author": "버티컬",
+        "view_count": 32,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
