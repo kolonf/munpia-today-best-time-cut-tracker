@@ -458878,5 +458878,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T20:00:51.319268+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631987",
+        "title": "경험치 1000만배로 탑 등반하는 네크로맨서",
+        "author": "임부키",
+        "view_count": 638,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628832",
+        "title": "이혼한 전처가 버린 통장이 10조 비트코인임",
+        "author": "짝인",
+        "view_count": 384,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628763",
+        "title": "돈이 너무 많음!",
+        "author": "흑곰작가",
+        "view_count": 190,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630868",
+        "title": "해고당한 디렉터가 미국 게임판을 씹어먹음",
+        "author": "고스름도치",
+        "view_count": 130,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628474",
+        "title": "해고당한 가이드가 일을 너무 잘함",
+        "author": "은명인",
+        "view_count": 92,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632617",
+        "title": "탄핵했으면 나라는 알아서 지키세요",
+        "author": "나이와키",
+        "view_count": 72,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628868",
+        "title": "파워볼 당첨금으로 10부리그 시골팀에서 구단주합니다",
+        "author": "웹소라디오",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632863",
+        "title": "해고하셨으니 100억골드 회수해서 군단으로 만들게요",
+        "author": "김튀김",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631919",
+        "title": "랭킹 1위가 공략집을 숨김",
+        "author": "0질신인",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630947",
+        "title": "선협에서 영초 수확으로 장생한다",
+        "author": "크림소보로",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
