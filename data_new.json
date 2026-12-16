@@ -458014,5 +458014,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T14:30:41.865106+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "626622",
+        "title": "한국은 알아서 지키세요. 캐나다로 이민갑니다!",
+        "author": "와인조아",
+        "view_count": 667,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628652",
+        "title": "방출 통보받은 날 리그 최강 거포가 깨어났다",
+        "author": "ex마키나",
+        "view_count": 385,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628489",
+        "title": "천재 진법사를 파문했더니 종문이 망함",
+        "author": "신화필",
+        "view_count": 177,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "629985",
+        "title": "해고했으니 독재자의 비자금7000억은 제가 꿀꺽 할게요",
+        "author": "만슬라",
+        "view_count": 118,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629484",
+        "title": "EX급 성기사는 F급 힐러로 착각 당했다",
+        "author": "맨발의시인",
+        "view_count": 99,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632016",
+        "title": "이혼 숙려 중에 로또 1등 5개가 터졌다",
+        "author": "박석",
+        "view_count": 81,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "620584",
+        "title": "내가 후원해서 키운 애들이 너무 거물이 되어버렸다",
+        "author": "그야재미",
+        "view_count": 61,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632395",
+        "title": "회장님, 제가 해고당하니 무기들이 화가 많이 났어요",
+        "author": "써케이",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631250",
+        "title": "이혼 후 회귀하니 무서운 게 없음",
+        "author": "크로마농",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631919",
+        "title": "랭킹 1위가 공략집을 숨김",
+        "author": "0질신인",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
