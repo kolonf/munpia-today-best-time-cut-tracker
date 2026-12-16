@@ -711167,5 +711167,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T20:00:52.084419+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "622982",
+        "title": "고딩 색마가 연기를 잘함",
+        "author": "쏘하이",
+        "view_count": 2743,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "627464",
+        "title": "내 소소한 취미가 돈이 됨",
+        "author": "후추발바닥",
+        "view_count": 1674,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628351",
+        "title": "폐위 했으니까 제국은 알아서 살리세요",
+        "author": ".로튼애플.",
+        "view_count": 993,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "624963",
+        "title": "생방송 켰더니 놈들의 치부가 자막으로 뜬다",
+        "author": "무성(無聲)",
+        "view_count": 693,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "624522",
+        "title": "삼국지, 나 혼자 무력 255로 시작한다!",
+        "author": "최선을다해",
+        "view_count": 531,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628189",
+        "title": "갑자기 1조가 생겼다.",
+        "author": "말캉몰캉이",
+        "view_count": 443,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "618179",
+        "title": "귀환한 대마법사는 소소하게 산다",
+        "author": "천서경",
+        "view_count": 392,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "623269",
+        "title": "중세 영주님이 너무 유능함",
+        "author": "시인단테",
+        "view_count": 334,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "612360",
+        "title": "회귀한 금감원 에이스가 엄마 곗돈 300만원으로 재벌됨",
+        "author": "반지하창문",
+        "view_count": 266,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632067",
+        "title": "잘린 날, 회사에 빌려준 운이 이자까지 붙어 돌아왔다",
+        "author": "권톨킨",
+        "view_count": 203,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
