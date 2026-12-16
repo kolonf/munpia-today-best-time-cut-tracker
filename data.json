@@ -710495,5 +710495,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T16:30:52.814642+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "622982",
+        "title": "고딩 색마가 연기를 잘함",
+        "author": "쏘하이",
+        "view_count": 2542,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "625595",
+        "title": "EX급 드래곤 사체 패서 레벨업합니다",
+        "author": "고독한아재",
+        "view_count": 1508,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624824",
+        "title": "집주인을 연성하고 마신이 되었다",
+        "author": "토이카",
+        "view_count": 980,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626622",
+        "title": "한국은 알아서 지키세요. 캐나다로 이민갑니다!",
+        "author": "와인조아",
+        "view_count": 719,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "624080",
+        "title": "300억 벌고 무인도에서 힐링합니다",
+        "author": "야근중독",
+        "view_count": 560,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "622150",
+        "title": "해고 후 파워볼 당첨으로 인생 역전",
+        "author": "발렌타",
+        "view_count": 461,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "623629",
+        "title": "내 해골들이 노가다를 너무 잘함",
+        "author": "진강™",
+        "view_count": 374,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "624128",
+        "title": "회귀 첫날 50억 계약서를 찢었다",
+        "author": "Guybrush",
+        "view_count": 313,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 179,
+        "novel_id": "626442",
+        "title": "19세기 남미의 왕이 되었다",
+        "author": "운비양",
+        "view_count": 249,
+        "substituted": true
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 199,
+        "novel_id": "631285",
+        "title": "알아서 지키라길래 그냥 은퇴합니다",
+        "author": "오천자",
+        "view_count": 191,
+        "substituted": true
+      }
+    },
+    "ok": true
   }
 ]
