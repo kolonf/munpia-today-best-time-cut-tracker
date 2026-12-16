@@ -457822,5 +457822,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T13:00:48.536078+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628423",
+        "title": "국정원에서 해고했으니 인맥은 전부 회수할게요",
+        "author": "로드케이",
+        "view_count": 719,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628021",
+        "title": "선협에서 나만 기연이 보임",
+        "author": "진백양",
+        "view_count": 394,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627764",
+        "title": "다 망했는데 한국만 강대국 됨",
+        "author": "마개조",
+        "view_count": 205,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631328",
+        "title": "누나는 걸그룹 남동생은 배우 나는 그냥 시민",
+        "author": "주맛사탕",
+        "view_count": 128,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629540",
+        "title": "대홍수 D-30, 퇴역 군함을 해상 요새로 개조했다",
+        "author": "황금보리",
+        "view_count": 103,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632066",
+        "title": "미국에서 추방당한 각성자가 너무 강함",
+        "author": "탈주병",
+        "view_count": 83,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631294",
+        "title": "운석 떨어졌는데 나 혼자 풀옵션 쉘터",
+        "author": "김태평",
+        "view_count": 65,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633283",
+        "title": "법이 약하길래 범죄자들 조짐",
+        "author": "여연",
+        "view_count": 53,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632804",
+        "title": "EX급 헌터한테 S급들이 집착함",
+        "author": "바람빛",
+        "view_count": 44,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632361",
+        "title": "점검 중인 탑에 나 혼자 남았다",
+        "author": "숨기기",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
