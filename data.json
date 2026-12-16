@@ -709919,5 +709919,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T13:30:40.099416+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623850",
+        "title": "천재 포수인 줄 알고 선수들이 줄을 섬",
+        "author": "페디아",
+        "view_count": 2847,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624988",
+        "title": "주식 대박날 줄 모르고 해고에 이혼당하고 버림받음",
+        "author": "늬파랑",
+        "view_count": 1354,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "621679",
+        "title": "협회에서 쫓겨난 미국 빌보드 1위는 섬에서 힐링합니다",
+        "author": "햇살쨍",
+        "view_count": 949,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626232",
+        "title": "대한민국 대리가 무한 에너지로 전 세계를 줄 세우다",
+        "author": "한담고월",
+        "view_count": 655,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631987",
+        "title": "경험치 1000만배로 탑 등반하는 네크로맨서",
+        "author": "임부키",
+        "view_count": 508,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628021",
+        "title": "선협에서 나만 기연이 보임",
+        "author": "진백양",
+        "view_count": 430,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "619801",
+        "title": "월가의 전설은 동네 백수였다",
+        "author": "팥빵맨",
+        "view_count": 360,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626924",
+        "title": "경질당한 감독이 라이벌 구단을 인수함",
+        "author": "글로운",
+        "view_count": 297,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "619684",
+        "title": "선협에 환생한 당문 약사",
+        "author": "팔자소관",
+        "view_count": 250,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "620849",
+        "title": "아포칼립스에서 바다제국 건설기",
+        "author": "현진현우",
+        "view_count": 174,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
