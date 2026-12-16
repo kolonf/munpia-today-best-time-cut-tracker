@@ -457630,5 +457630,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T09:30:41.024729+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629653",
+        "title": "해고했으니 제가 만든 토템은 전부 회수할게요",
+        "author": "바워",
+        "view_count": 719,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "630249",
+        "title": "길드에서 쫓겨났는데 중력 조작을 각성함",
+        "author": "신시우",
+        "view_count": 397,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626924",
+        "title": "경질당한 감독이 라이벌 구단을 인수함",
+        "author": "글로운",
+        "view_count": 243,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "619830",
+        "title": "EX급 양식장 물려받아 힐링하려했더니 거물들이 몰려옴",
+        "author": "돌의미",
+        "view_count": 128,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629655",
+        "title": "해고당하고 고물 속 신화급장비 복원하니 대기줄이 안끝남",
+        "author": "사골수제비",
+        "view_count": 101,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631230",
+        "title": "나를 해고한 회사의 차세대 기술을 독점함",
+        "author": "또녜",
+        "view_count": 82,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626169",
+        "title": "가족이랑 힐링하려고 글로벌 재벌이 됨",
+        "author": "시크릿K",
+        "view_count": 67,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630947",
+        "title": "선협에서 영초 수확으로 장생한다",
+        "author": "크림소보로",
+        "view_count": 54,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "633283",
+        "title": "법이 약하길래 범죄자들 조짐",
+        "author": "여연",
+        "view_count": 44,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629914",
+        "title": "물리치료사가 의학지식 없는 이세계에서 살아남는 법",
+        "author": "황색콩",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
