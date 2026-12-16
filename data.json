@@ -709151,5 +709151,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T10:00:46.831868+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "620852",
+        "title": "히트곡 작곡가인 줄 모르고 매니저를 해고함",
+        "author": "무상킹",
+        "view_count": 3108,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622463",
+        "title": "재능 농사로 만든 스킬 팝니다",
+        "author": "곰산타",
+        "view_count": 1685,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623708",
+        "title": "최고 공헌자를 퇴출했으니 네 나라는 알아서 지키세요",
+        "author": "글로또",
+        "view_count": 954,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "624046",
+        "title": "이탈리아로 귀농했더니 거물들이 매달림",
+        "author": "뜨끈아이스",
+        "view_count": 680,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627347",
+        "title": "AI 안경 들고 회귀했더니 통역이 너무 쉽다",
+        "author": "염주",
+        "view_count": 560,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628163",
+        "title": "해고당했더니 내 성좌님들이 개빡쳤다",
+        "author": "진소화",
+        "view_count": 452,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626884",
+        "title": "방치형 헌터는 가만히 있어도 성장한다",
+        "author": "배소리",
+        "view_count": 372,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630244",
+        "title": "이혼 전 비트코인 5만개를 되찾았다",
+        "author": "아이스바인™",
+        "view_count": 314,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 179,
+        "novel_id": "625999",
+        "title": "댓글 보고 연기 고쳤더니 대배우됨",
+        "author": "32일",
+        "view_count": 269,
+        "substituted": true
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "626442",
+        "title": "19세기 남미의 왕이 되었다",
+        "author": "운비양",
+        "view_count": 198,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
