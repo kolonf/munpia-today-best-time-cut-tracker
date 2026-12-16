@@ -460414,5 +460414,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-17T08:30:50.571570+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628832",
+        "title": "이혼한 전처가 버린 통장이 10조 비트코인임",
+        "author": "짝인",
+        "view_count": 682,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "629855",
+        "title": "해고하셨으니 300조 재벌 만든 명당은 전부 회수할게요",
+        "author": "시공전사",
+        "view_count": 392,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628489",
+        "title": "천재 진법사를 파문했더니 종문이 망함",
+        "author": "신화필",
+        "view_count": 215,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628727",
+        "title": "EX급 미래 예지로 신점 봐주니 거물들이 집착함",
+        "author": "진필.",
+        "view_count": 128,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628522",
+        "title": "퇴사각 매니저가 물려받을 돈이 너무 많음",
+        "author": "세담",
+        "view_count": 100,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631243",
+        "title": "해고당하고 산 미국 농장이 만병통치약임",
+        "author": "베르나르베",
+        "view_count": 80,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630585",
+        "title": "해고해놓고 쉘터에 들여달라뇨",
+        "author": "밭갈개",
+        "view_count": 64,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629504",
+        "title": "무신 귀환 마법 위에 군림하다",
+        "author": "선비의붓",
+        "view_count": 53,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632821",
+        "title": "나를 잘라? 헬 난이도는 알아서 공략하세요",
+        "author": "준시최",
+        "view_count": 44,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "633055",
+        "title": "전생체험 했는데 천살성이었다",
+        "author": "모난돌.",
+        "view_count": 32,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
