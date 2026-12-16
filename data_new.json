@@ -459262,5 +459262,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-16T23:00:51.492039+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631285",
+        "title": "알아서 지키라길래 그냥 은퇴합니다",
+        "author": "오천자",
+        "view_count": 547,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "627062",
+        "title": "멸망에서 나만 예외라 동물들이랑 힐링 여행함",
+        "author": "마에스토소",
+        "view_count": 302,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "631626",
+        "title": "회귀자가 아포칼립스가 오기전 기연을 독식하는 법",
+        "author": "포더엠",
+        "view_count": 191,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "629824",
+        "title": "1920 미국에서 군수재벌로 독립운동함",
+        "author": "서부",
+        "view_count": 104,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627532",
+        "title": "돌아온 사령관이 EX급 기지 소환으로 탑 씹어먹음",
+        "author": "서이랑",
+        "view_count": 84,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626525",
+        "title": "나 혼자 100년씩 수련하는 줄 모르고 해고당함",
+        "author": "아라가야",
+        "view_count": 68,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "632676",
+        "title": "해고했으면 상태창은 알아서 고치세요",
+        "author": "둥기맨",
+        "view_count": 53,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632804",
+        "title": "EX급 헌터한테 S급들이 집착함",
+        "author": "바람빛",
+        "view_count": 48,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632912",
+        "title": "남부대공가의 서자는 대적불가",
+        "author": "김판",
+        "view_count": 40,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632027",
+        "title": "팔아먹었으면 알아서 살아남으세요",
+        "author": "맨발의시인",
+        "view_count": 30,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
