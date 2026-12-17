@@ -463486,5 +463486,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-18T07:00:45.873292+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628832",
+        "title": "해고당했는데 새로운 탑이 나랑 뭔 상관인가요",
+        "author": "구장개",
+        "view_count": 739,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628388",
+        "title": "해고하셨으니 빌려드린 소환수는 회수할게요",
+        "author": "쉽게써진글",
+        "view_count": 401,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633443",
+        "title": "나혼자 힐링 농부 방송하는데 초월자들이 환장함",
+        "author": "라쿤캣",
+        "view_count": 193,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630669",
+        "title": "내가 후원해서 키운 애들이 너무 거물이 되어버렸다",
+        "author": "그야재미",
+        "view_count": 137,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629979",
+        "title": "호구라 비웃던 동네, 1,000억으로 샀습니다",
+        "author": "강그리니",
+        "view_count": 105,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631079",
+        "title": "남부대공으로 전생했는데 북부대공이 너무 싫다",
+        "author": "글기린",
+        "view_count": 80,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "632912",
+        "title": "폐업한 날 초월문명을 상속받았다",
+        "author": "곰대리",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631919",
+        "title": "실업급여 타러 가야 하는데 1조가 생겼다",
+        "author": "바람조율사",
+        "view_count": 52,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628022",
+        "title": "방출당한 센터는 NBA 천재 슈터가 되었다",
+        "author": "LUCA™",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628028",
+        "title": "선협세계의 루팅능력자",
+        "author": "햇쌀밥",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
