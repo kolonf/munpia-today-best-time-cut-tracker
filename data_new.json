@@ -463006,5 +463006,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-18T03:30:42.472178+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "630197",
+        "title": "추방하셨으면 헬 난이도는 도와드릴 수 없습니다",
+        "author": "글먹킹",
+        "view_count": 654,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628388",
+        "title": "방출 통보받은 날 리그 최강 거포가 깨어났다",
+        "author": "ex마키나",
+        "view_count": 382,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628560",
+        "title": "종말 30일 전에 물질 생성으로 아포칼립스를 준비함",
+        "author": "길마",
+        "view_count": 158,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "629666",
+        "title": "회장님, 추운 건 알겠는데 좀 떨어지세요",
+        "author": "[이태화]",
+        "view_count": 125,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631975",
+        "title": "실장님, 훔쳐 간 장거리 무선 전력 기술은 미완성입니다",
+        "author": "크로노크",
+        "view_count": 99,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631230",
+        "title": "남부대공으로 전생했는데 북부대공이 너무 싫다",
+        "author": "글기린",
+        "view_count": 74,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "632912",
+        "title": "은퇴한 저격수는 탑 등반으로 애국합니다",
+        "author": "주파",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630077",
+        "title": "귀농해서 대충 심었는데 불로초가 자랍니다",
+        "author": "청농",
+        "view_count": 47,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632641",
+        "title": "정년퇴직 날, 해외 거래처가 전부 나를 따라왔다",
+        "author": "라봉이",
+        "view_count": 39,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "628028",
+        "title": "미국이 안지켜주길래 북한 핵 120기 모조리 탈취합니다",
+        "author": "이소파",
+        "view_count": 31,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
