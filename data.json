@@ -714335,5 +714335,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-17T11:26:33.980024+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "625413",
+        "title": "나를 제명한 의사협회가 내 신약이 필요해짐",
+        "author": "크로노크",
+        "view_count": 3139,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "619801",
+        "title": "1982",
+        "author": "팥고당",
+        "view_count": 1392,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "617903",
+        "title": "F급이라 이혼당했는데, 전처의 S급을 이자까지 회수함",
+        "author": "텐버드",
+        "view_count": 957,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626653",
+        "title": "선협에서 고아들 밥 좀 먹였더니 천하제일 종문이 됨",
+        "author": "빌라",
+        "view_count": 715,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627065",
+        "title": "퇴사하려던 김 과장, 바이오 재벌이 되다",
+        "author": "엽전한냥",
+        "view_count": 548,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "618519",
+        "title": "EX급 성좌님들이 나를 너무 좋아함",
+        "author": "진소화",
+        "view_count": 446,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626871",
+        "title": "전생을 각성한 북부 대공이 인벤토리를 숨김",
+        "author": "오브더",
+        "view_count": 393,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "623629",
+        "title": "비트코인 1조 찍고 퇴사 후 아내와 힐링합니다",
+        "author": "두부맛두유",
+        "view_count": 325,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "619420",
+        "title": "흙수저는 조용히 수선하고 싶다",
+        "author": "진세평",
+        "view_count": 273,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "623690",
+        "title": "돈벼락 맞고 퇴사했는데 망해가던 섬이 자꾸 잘됨",
+        "author": "닮은계란",
+        "view_count": 221,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
