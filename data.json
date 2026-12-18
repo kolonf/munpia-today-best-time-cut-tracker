@@ -719231,5 +719231,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-18T10:30:44.127994+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623671",
+        "title": "지구 멸망했는데 내 쉘터만 너무 쾌적함",
+        "author": "[쥬시]",
+        "view_count": 3185,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628351",
+        "title": "전생의 경험을 물려받았다.",
+        "author": "홍정태",
+        "view_count": 1630,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626398",
+        "title": "해고당했는데 새로운 탑이 나랑 뭔 상관인가요",
+        "author": "구장개",
+        "view_count": 962,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "617903",
+        "title": "AI 안경 들고 회귀했더니 통역이 너무 쉽다",
+        "author": "염주",
+        "view_count": 692,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626795",
+        "title": "전생을 각성한 북부 대공이 인벤토리를 숨김",
+        "author": "오브더",
+        "view_count": 524,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "624106",
+        "title": "중세 병사에게 상태창이 생김",
+        "author": "단킴",
+        "view_count": 419,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625424",
+        "title": "내 해골들이 노가다를 너무 잘함",
+        "author": "진강™",
+        "view_count": 349,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "623548",
+        "title": "경질당한 감독이 라이벌 구단을 인수함",
+        "author": "글로운",
+        "view_count": 290,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631183",
+        "title": "삼국지 : 원소가 병권 뺏는다길래 유비한테 갑니다",
+        "author": "산타클라스",
+        "view_count": 231,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "623690",
+        "title": "공약대로 했을 뿐인데 역대급 대통령이 됨",
+        "author": "연무(煙霧)",
+        "view_count": 173,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
