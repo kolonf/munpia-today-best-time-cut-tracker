@@ -463678,5 +463678,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-18T09:00:50.330549+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628832",
+        "title": "고졸백수가 돈을 너무 잘범",
+        "author": "나없고",
+        "view_count": 814,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626525",
+        "title": "전투기 게임 속 미친 전함 함장이 되었다",
+        "author": "대형수상함",
+        "view_count": 370,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628560",
+        "title": "해고당한 F급 차장이 1위 길드 버프 본체였다",
+        "author": "어둔밤",
+        "view_count": 190,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627220",
+        "title": "아포칼립스 국가 권력급 건물주",
+        "author": "불온서적",
+        "view_count": 136,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631230",
+        "title": "내 원룸 옷장으로 미 연방교도소 VIP 비자금이 쏟아짐",
+        "author": "성공합시다",
+        "view_count": 100,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628259",
+        "title": "무신 귀환 마법 위에 군림하다",
+        "author": "선비의붓",
+        "view_count": 76,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626764",
+        "title": "퇴사한 무당 대표는 연예계가 너무 쉬움",
+        "author": "쿰타타",
+        "view_count": 60,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628973",
+        "title": "절세무공이 뭔데요? 이건 장작패기인데요.",
+        "author": "빵자아빠",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631807",
+        "title": "고물상 사장인데 종말의 노래로 미래 기술을 독점함",
+        "author": "폰루겔",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627509",
+        "title": "법이 약하길래 범죄자들 조짐",
+        "author": "여연",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
