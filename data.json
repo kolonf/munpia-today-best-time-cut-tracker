@@ -723839,5 +723839,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-19T08:30:49.154724+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "620852",
+        "title": "지구 멸망했는데 내 쉘터만 너무 쾌적함",
+        "author": "[쥬시]",
+        "view_count": 2927,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626625",
+        "title": "망해가던 만화방이 너무 잘됨",
+        "author": "초고상승",
+        "view_count": 1538,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "629349",
+        "title": "아공간 들고 아포칼립스로 출근합니다",
+        "author": "더비트",
+        "view_count": 969,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "623845",
+        "title": "취미로 시작한 건데 방송 천재로 착각 당함",
+        "author": "인스톨",
+        "view_count": 705,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626874",
+        "title": "대한민국 대리가 무한 에너지로 전 세계를 줄 세우다",
+        "author": "한담고월",
+        "view_count": 509,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631347",
+        "title": "인조가 되었는데 남한산성이 너무 쉬움",
+        "author": "브루마블",
+        "view_count": 404,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627756",
+        "title": "위대한 대문호의 낙원",
+        "author": "임한백",
+        "view_count": 344,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "617000",
+        "title": "마계의 도파민 중독자",
+        "author": "박제후",
+        "view_count": 301,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "618863",
+        "title": "빙의 후 안부낙도했더니 불충인사",
+        "author": "Money뭐니",
+        "view_count": 254,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "623690",
+        "title": "회귀한 잡졸이 기연을 싹쓸이함",
+        "author": "신조™",
+        "view_count": 195,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
