@@ -722495,5 +722495,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-19T02:30:52.077267+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629637",
+        "title": "지구 멸망했는데 내 쉘터만 너무 쾌적함",
+        "author": "[쥬시]",
+        "view_count": 2727,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "629742",
+        "title": "1982",
+        "author": "팥고당",
+        "view_count": 1327,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627710",
+        "title": "남미 최빈국에 현질하는 독재자가 쌍둥이를 숨김",
+        "author": "참숯닭구이",
+        "view_count": 877,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "612123",
+        "title": "이혼한 전처가 버린 통장이 10조 비트코인임",
+        "author": "짝인",
+        "view_count": 625,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "623871",
+        "title": "방출당한 에이스는 우승 반지를 돌려받기로 했다",
+        "author": "한유림",
+        "view_count": 498,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "614334",
+        "title": "미국 김씨네 세탁소 아들이 천재라고?",
+        "author": "김리노",
+        "view_count": 408,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "612852",
+        "title": "해고 후, 자원 독점했더니 전세계가 집착함",
+        "author": "크림파이",
+        "view_count": 310,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "618519",
+        "title": "K-문화재 만들고 9999조를 벌었다",
+        "author": "묵묵히간다",
+        "view_count": 268,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 179,
+        "novel_id": "625999",
+        "title": "명예퇴직당한 전귀 (전투귀신.돈귀신)",
+        "author": "모모다",
+        "view_count": 230,
+        "substituted": true
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627417",
+        "title": "월가의 전설, 알고 보니 무능한 김대리였다",
+        "author": "로디로디",
+        "view_count": 178,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
