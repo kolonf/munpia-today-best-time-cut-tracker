@@ -464350,5 +464350,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-18T13:00:51.235065+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627757",
+        "title": "해고했으니 제가 만든 토템은 전부 회수할게요",
+        "author": "바워",
+        "view_count": 678,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626442",
+        "title": "천재 진법사를 파문했더니 종문이 망함",
+        "author": "신화필",
+        "view_count": 340,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630136",
+        "title": "이혼당한 농사꾼 회귀 후 돈을 쓸어담음",
+        "author": "독산유리알",
+        "view_count": 176,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631975",
+        "title": "선협에서 버려진 선계를 주웠다",
+        "author": "풍류진인",
+        "view_count": 130,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631993",
+        "title": "남부대공으로 전생했는데 북부대공이 너무 싫다",
+        "author": "글기린",
+        "view_count": 93,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631667",
+        "title": "이혼했더니 사업이 잘된다",
+        "author": "리플래시",
+        "view_count": 72,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "632368",
+        "title": "침대만 있으면 아포칼립스도 쉽다",
+        "author": "바바루",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633751",
+        "title": "고물상 사장인데 종말의 노래로 미래 기술을 독점함",
+        "author": "폰루겔",
+        "view_count": 47,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631978",
+        "title": "선협에서 시체를 주울수록 강해짐",
+        "author": "진백양",
+        "view_count": 39,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625595",
+        "title": "해고했으니 셸터는 통째로 회수합니다",
+        "author": "말랑제이",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
