@@ -719519,5 +719519,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-18T12:00:50.375033+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "625413",
+        "title": "히트곡 작곡가인 줄 모르고 매니저를 해고함",
+        "author": "무상킹",
+        "view_count": 3013,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "618409",
+        "title": "길드에서 쫓겨났는데 중력 조작을 각성함",
+        "author": "신시우",
+        "view_count": 1356,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624733",
+        "title": "선협에서 아내들이 임신할수록 강해짐",
+        "author": "뭉낑깡",
+        "view_count": 932,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626232",
+        "title": "한국은 알아서 지키세요. 캐나다로 이민갑니다!",
+        "author": "와인조아",
+        "view_count": 670,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "621121",
+        "title": "해고당해서 성장버프 회수 후 나 혼자 10000배 성장",
+        "author": "아스리",
+        "view_count": 505,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 119,
+        "novel_id": "624971",
+        "title": "월가의 전설, 알고 보니 무능한 김대리였다",
+        "author": "로디로디",
+        "view_count": 412,
+        "substituted": true
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "616632",
+        "title": "정보상님, 제발 의뢰를 받아주세요",
+        "author": "태대비",
+        "view_count": 343,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "625999",
+        "title": "비트코인 1조 찍고 퇴사 후 아내와 힐링합니다",
+        "author": "두부맛두유",
+        "view_count": 282,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627905",
+        "title": "경험치 1000만배로 탑 등반하는 네크로맨서",
+        "author": "임부키",
+        "view_count": 234,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "620785",
+        "title": "위장 결혼한 아내가 10조 재벌 상속녀",
+        "author": "뒷자리",
+        "view_count": 176,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
