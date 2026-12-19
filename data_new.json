@@ -466846,5 +466846,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-19T10:00:54.007797+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628253",
+        "title": "이혼한 전처가 버린 통장이 10조 비트코인임",
+        "author": "짝인",
+        "view_count": 731,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628388",
+        "title": "해고당한 가이드가 일을 너무 잘함",
+        "author": "은명인",
+        "view_count": 355,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630602",
+        "title": "나 혼자 우주 쉘터",
+        "author": "칼튼90",
+        "view_count": 201,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631975",
+        "title": "미국에서 추방당한 각성자가 너무 강함",
+        "author": "탈주병",
+        "view_count": 116,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631756",
+        "title": "해고해놓고 쉘터에 들여달라뇨",
+        "author": "밭갈개",
+        "view_count": 84,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632863",
+        "title": "선협 가문 폐급 공자 혼자만 레벨업한다",
+        "author": "골든라이언",
+        "view_count": 69,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630646",
+        "title": "해고 됐으니 게이트는 알아서 관리하세요.",
+        "author": "청월검™",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633511",
+        "title": "미국 출장에서 터진 파워볼 35억 달러",
+        "author": "설소정",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630394",
+        "title": "절세무공이 뭔데요? 이건 장작패기인데요.",
+        "author": "빵자아빠",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630249",
+        "title": "무림맹 비영각주는 국정원 블랙요원",
+        "author": "야진철",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
