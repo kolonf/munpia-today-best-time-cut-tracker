@@ -466942,5 +466942,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-19T11:30:44.781587+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627757",
+        "title": "고졸 백수 월가를 뒤집다",
+        "author": "서사의정원",
+        "view_count": 615,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "630680",
+        "title": "방출당한 매니저가 톱스타만 골라 키움",
+        "author": "TQX",
+        "view_count": 335,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "632066",
+        "title": "러시아 제국의 성자가 되었다",
+        "author": "빅타이거",
+        "view_count": 188,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631787",
+        "title": "선협에서 폐품만 주워도 강해짐",
+        "author": "만점",
+        "view_count": 121,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629504",
+        "title": "해고해놓고 쉘터에 들여달라뇨",
+        "author": "밭갈개",
+        "view_count": 86,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632015",
+        "title": "해고된 계약직이 각성 등급이 너무 높음",
+        "author": "익세온",
+        "view_count": 70,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628170",
+        "title": "방출당했더니 평행우주를 각성했다",
+        "author": "얼음커피",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632821",
+        "title": "침대만 있으면 아포칼립스도 쉽다",
+        "author": "바바루",
+        "view_count": 50,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632665",
+        "title": "현대 물건 팔러 1910년에 갑니다",
+        "author": "갈색쥐",
+        "view_count": 40,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629742",
+        "title": "전업주부 아빠에게 1조가 생겼다",
+        "author": "김동휘",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
