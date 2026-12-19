@@ -468094,5 +468094,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-19T23:30:44.079845+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629084",
+        "title": "고졸 백수 월가를 뒤집다",
+        "author": "서사의정원",
+        "view_count": 529,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628474",
+        "title": "협회 때려치우고 1타 강사로 꿀이나 빨게요",
+        "author": "신쌤",
+        "view_count": 318,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "632288",
+        "title": "나를 해고한 회사의 차세대 기술을 독점함",
+        "author": "또녜",
+        "view_count": 137,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628868",
+        "title": "퇴직금으로 받은 무인도가 최고 명당임",
+        "author": "힐링화원",
+        "view_count": 93,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632821",
+        "title": "은퇴한 저격수는 탑 등반으로 애국합니다",
+        "author": "주파",
+        "view_count": 74,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "633511",
+        "title": "스탯 팔아 부활하며 헬난이도 탑공략",
+        "author": "단정한니트",
+        "view_count": 58,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628170",
+        "title": "대한민국에 세계 최대 유전이 터졌다",
+        "author": "시르베르",
+        "view_count": 50,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632763",
+        "title": "해고된 날, 나에게만 열린 상태창",
+        "author": "잎새사이",
+        "view_count": 41,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631141",
+        "title": "선협 세계의 무한환생자",
+        "author": "최고재벌",
+        "view_count": 33,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630249",
+        "title": "재벌집 장남이 EX급 무지개 반사를 숨김",
+        "author": "나노씨",
+        "view_count": 27,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
