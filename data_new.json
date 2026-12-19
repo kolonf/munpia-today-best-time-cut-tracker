@@ -468862,5 +468862,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-20T08:00:54.140829+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632066",
+        "title": "고졸 백수 월가를 뒤집다",
+        "author": "서사의정원",
+        "view_count": 668,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631073",
+        "title": "해고당한 가이드가 일을 너무 잘함",
+        "author": "은명인",
+        "view_count": 368,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "629162",
+        "title": "멸망 D-1, 한국을 강대국으로 만들었다",
+        "author": "마개조",
+        "view_count": 182,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630511",
+        "title": "호구라 비웃던 동네, 1,000억으로 샀습니다",
+        "author": "강그리니",
+        "view_count": 126,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631560",
+        "title": "해고했으니까 내가 막은 저주는 니들이 알아서해",
+        "author": "어제타락함",
+        "view_count": 91,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632745",
+        "title": "로또 14억으로 호주 과수원 샀더니 놀기만 해도 대박남",
+        "author": "챠슈",
+        "view_count": 71,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630500",
+        "title": "귀농해서 대충 심었는데 불로초가 자랍니다",
+        "author": "청농",
+        "view_count": 61,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631424",
+        "title": "미친 재능의 용병이 살아가는 법",
+        "author": "검은소드",
+        "view_count": 54,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "633086",
+        "title": "할아버지가 남긴 땅문서가 전부 개발 예정지",
+        "author": "과치감사",
+        "view_count": 44,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "외과의사 잘랐으면 수술은 알아서 하세요",
+        "author": "칼만",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
