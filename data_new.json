@@ -468286,5 +468286,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-20T01:00:51.747554+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632066",
+        "title": "국정원에서 해고했으니 인맥은 전부 회수할게요",
+        "author": "로드케이",
+        "view_count": 555,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628388",
+        "title": "핵무장 하지말래서 메테오 각성합니다",
+        "author": "배추나무",
+        "view_count": 260,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "631488",
+        "title": "해고당한 디렉터가 미국 게임판을 씹어먹음",
+        "author": "고스름도치",
+        "view_count": 133,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628868",
+        "title": "호구라 비웃던 동네, 1,000억으로 샀습니다",
+        "author": "강그리니",
+        "view_count": 100,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631243",
+        "title": "나를 잘라? 헬 난이도는 알아서 공략하세요",
+        "author": "준시최",
+        "view_count": 78,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630675",
+        "title": "해고당한 백수 아빠가 인류 최강이라고?",
+        "author": "블루티풀",
+        "view_count": 60,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629367",
+        "title": "S급 길드에서 잘린 수리공, 시골 철물점이 너무 잘 됨",
+        "author": "라봉이",
+        "view_count": 51,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629914",
+        "title": "국정원 귀족 알바",
+        "author": "탄E",
+        "view_count": 41,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629089",
+        "title": "죽은 놈이 돈맛을 제대로 봤다",
+        "author": "다물랑",
+        "view_count": 34,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "핵폭탄 불발시켰더니 강대국들이 돈 싸 들고 줄 섬",
+        "author": "회계팀과장",
+        "view_count": 28,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
