@@ -467998,5 +467998,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-19T23:00:50.146736+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628318",
+        "title": "이혼한 전처가 버린 통장이 10조 비트코인임",
+        "author": "짝인",
+        "view_count": 534,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631704",
+        "title": "망한 수목원 주인이 돈이 너무 많음",
+        "author": "그랑메종",
+        "view_count": 333,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "631667",
+        "title": "해고된 단장에게 회장님이 어쩔 줄 몰라함",
+        "author": "시간순삭",
+        "view_count": 136,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631244",
+        "title": "세금 피하러 장원급제",
+        "author": "담배맛동산",
+        "view_count": 97,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628851",
+        "title": "호구라 비웃던 동네, 1,000억으로 샀습니다",
+        "author": "강그리니",
+        "view_count": 70,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632676",
+        "title": "해고당하고 귀농했더니 거물들이 집착한다",
+        "author": "주르고엘",
+        "view_count": 59,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631488",
+        "title": "대한민국에 세계 최대 유전이 터졌다",
+        "author": "시르베르",
+        "view_count": 49,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632763",
+        "title": "방출당했더니 평행우주를 각성했다",
+        "author": "얼음커피",
+        "view_count": 40,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629183",
+        "title": "죽은 놈이 돈맛을 제대로 봤다",
+        "author": "다물랑",
+        "view_count": 32,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630249",
+        "title": "초월자의 재능을 커스터마이징함",
+        "author": "두파치타파",
+        "view_count": 25,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
