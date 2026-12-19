@@ -468478,5 +468478,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-20T03:30:44.313137+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632066",
+        "title": "고졸 백수 월가를 뒤집다",
+        "author": "서사의정원",
+        "view_count": 627,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631626",
+        "title": "내 이기어검은 사거리가 무제한이다",
+        "author": "글글겔겔",
+        "view_count": 317,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630602",
+        "title": "실장님, 훔쳐 간 장거리 무선 전력 기술은 미완성입니다",
+        "author": "크로노크",
+        "view_count": 160,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630511",
+        "title": "정신 면역이라 외신의 마도서가 너무 쉽다",
+        "author": "진사육",
+        "view_count": 117,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "634279",
+        "title": "내 원룸 옷장으로 미 연방교도소 VIP 비자금이 쏟아짐",
+        "author": "성공합시다",
+        "view_count": 85,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630084",
+        "title": "악보 속 죽은 거장들이 나를 가르친다",
+        "author": "젤로미",
+        "view_count": 68,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630500",
+        "title": "대한민국에 세계 최대 유전이 터졌다",
+        "author": "시르베르",
+        "view_count": 56,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630603",
+        "title": "버림받은 투창 황제는 야구가 너무 쉽다",
+        "author": "종명",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627346",
+        "title": "삼촌들은 빚 12억이 1200억 채권인 줄 몰랐다",
+        "author": "권톨킨",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "탑 소유권 얻고 세금 걷었더니 나를 외신으로 착각함",
+        "author": "육개장.",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
