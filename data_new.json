@@ -467806,5 +467806,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-19T20:30:45.090765+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "630680",
+        "title": "해고했으면 성좌들은 알아서 달래세요",
+        "author": "호수담",
+        "view_count": 515,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "630897",
+        "title": "해고당해서 성장버프 회수 후 나 혼자 10000배 성장",
+        "author": "아스리",
+        "view_count": 338,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630646",
+        "title": "판타지 세계에 MSG를 풀었더니 귀족들이 줄을 섬",
+        "author": "르클레르",
+        "view_count": 151,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "629655",
+        "title": "회장님, 제가 해고당하니 성좌님들이 화가 많이 났어요",
+        "author": "써케이",
+        "view_count": 97,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "633619",
+        "title": "선협에서 만보낭을 숨김",
+        "author": "새벽문어",
+        "view_count": 80,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "633277",
+        "title": "퇴사한 무당 대표는 연예계가 너무 쉬움",
+        "author": "쿰타타",
+        "view_count": 60,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630868",
+        "title": "선협 가문 폐급 공자 혼자만 레벨업한다",
+        "author": "골든라이언",
+        "view_count": 53,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "634751",
+        "title": "선협에서 영수로 꿀 빠는 법",
+        "author": "정육면체",
+        "view_count": 43,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "633086",
+        "title": "절세무공이 뭔데요? 이건 장작패기인데요.",
+        "author": "빵자아빠",
+        "view_count": 34,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630197",
+        "title": "정년퇴직 날, 해외 거래처가 전부 나를 따라왔다",
+        "author": "라봉이",
+        "view_count": 28,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
