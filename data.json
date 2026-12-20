@@ -732959,5 +732959,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-21T03:57:03.584414+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623927",
+        "title": "지구 멸망했는데 내 쉘터만 너무 쾌적함",
+        "author": "[쥬시]",
+        "view_count": 2804,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "627509",
+        "title": "해고했으면 부작용은 알아서 감당하세요",
+        "author": "[플루토]",
+        "view_count": 1581,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624988",
+        "title": "해고 후 방구석 힐러가 됐으니까 병원은 알아서 하세요",
+        "author": "성공할",
+        "view_count": 994,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626398",
+        "title": "미국에서 추방당한 각성자가 너무 강함",
+        "author": "탈주병",
+        "view_count": 745,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "617066",
+        "title": "위장 결혼한 아내가 10조 재벌 상속녀",
+        "author": "뒷자리",
+        "view_count": 536,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631626",
+        "title": "천재 과학자의 수선은 특별하다",
+        "author": "최뚝",
+        "view_count": 447,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627756",
+        "title": "선협에서 버려진 선계를 주웠다",
+        "author": "풍류진인",
+        "view_count": 357,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628214",
+        "title": "좀비 아포칼립스에서 나혼자 마법사임",
+        "author": "서해강",
+        "view_count": 282,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630136",
+        "title": "F급도 아닌 내가 탑의 모든 기록을 갈아치운다",
+        "author": "만렙화살",
+        "view_count": 236,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629418",
+        "title": "중세 영주님이 너무 유능함",
+        "author": "시인단테",
+        "view_count": 210,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
