@@ -470398,5 +470398,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-21T01:30:48.586917+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631250",
+        "title": "해고당한 F급 헌터가 EX급 마나 회복 능력을 각성함",
+        "author": "독작사",
+        "view_count": 578,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "632505",
+        "title": "해고당하고 고물 속 신화급장비 복원하니 대기줄이 안끝남",
+        "author": "사골수제비",
+        "view_count": 273,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626353",
+        "title": "해고당한 디렉터가 미국 게임판을 씹어먹음",
+        "author": "고스름도치",
+        "view_count": 153,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628887",
+        "title": "선협에서 시체를 주울수록 강해짐",
+        "author": "진백양",
+        "view_count": 111,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631667",
+        "title": "로또 14억으로 호주 과수원 샀더니 놀기만 해도 대박남",
+        "author": "챠슈",
+        "view_count": 79,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631058",
+        "title": "해고된 날, 나에게만 열린 상태창",
+        "author": "잎새사이",
+        "view_count": 64,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631454",
+        "title": "작곡갤에 곡 올렸더니 러브콜이 쏟아짐",
+        "author": "[므네]",
+        "view_count": 52,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628748",
+        "title": "아포칼립스에서 드래곤과 무한 셸터를 키움",
+        "author": "반가사유",
+        "view_count": 43,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632973",
+        "title": "아포칼립스에서 옥탑방을 숨김",
+        "author": "마지막검사",
+        "view_count": 35,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "EX급 성기사된 줄 모르고 재계약 실패함",
+        "author": "대박터짐",
+        "view_count": 31,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
