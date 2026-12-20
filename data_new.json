@@ -470302,5 +470302,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-21T01:00:49.083117+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "633094",
+        "title": "탄핵했으면 나라는 알아서 지키세요",
+        "author": "나이와키",
+        "view_count": 589,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "629824",
+        "title": "회귀자가 아포칼립스가 오기전 기연을 독식하는 법",
+        "author": "포더엠",
+        "view_count": 291,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630373",
+        "title": "바닷가 찜질방 사장님은 300억 백수",
+        "author": "챠슈",
+        "view_count": 145,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "629979",
+        "title": "S급 탄환 쏴서 100층 깼더니 해고 당함",
+        "author": "박근",
+        "view_count": 107,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632685",
+        "title": "로또 14억으로 호주 과수원 샀더니 놀기만 해도 대박남",
+        "author": "챠슈",
+        "view_count": 78,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631220",
+        "title": "대한민국에 세계 최대 유전이 터졌다",
+        "author": "시르베르",
+        "view_count": 62,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "634947",
+        "title": "해고하셨잖아요 부적을 쓰려면 허락을 받으세요",
+        "author": "달놀이",
+        "view_count": 51,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632368",
+        "title": "추방했으면 지구는 알아서 하세요 내 마법은 핵폭탄급이니",
+        "author": "펜리힐드",
+        "view_count": 41,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631562",
+        "title": "해고당한 제약회사 연구원이 전생의 영약 제조법을 각성함",
+        "author": "레테라투",
+        "view_count": 34,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "삼국지: 눈을 떠 보니 아버지가 조조였다",
+        "author": "고불린",
+        "view_count": 29,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
