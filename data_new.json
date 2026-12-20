@@ -469918,5 +469918,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-20T21:00:50.483921+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "630660",
+        "title": "전생을 각성한 북부 대공이 인벤토리를 숨김",
+        "author": "오브더",
+        "view_count": 651,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "629162",
+        "title": "귀환병생활백서",
+        "author": "건드리고고",
+        "view_count": 355,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "634816",
+        "title": "해고했으니까 내가 막은 저주는 니들이 알아서해",
+        "author": "어제타락함",
+        "view_count": 166,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "632015",
+        "title": "퇴직금으로 받은 무인도가 최고 명당임",
+        "author": "힐링화원",
+        "view_count": 110,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629448",
+        "title": "경찰 파면당하고 미국 갔더니 FBI가 집착함",
+        "author": "현판한우물",
+        "view_count": 82,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631077",
+        "title": "무신 귀환 마법 위에 군림하다",
+        "author": "선비의붓",
+        "view_count": 68,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631243",
+        "title": "미국 1억 수술, 난 5만원 받음",
+        "author": "슬리입",
+        "view_count": 55,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629538",
+        "title": "방출당했더니 평행우주를 각성했다",
+        "author": "얼음커피",
+        "view_count": 42,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "633074",
+        "title": "방출당한 센터는 NBA 천재 슈터가 되었다",
+        "author": "LUCA™",
+        "view_count": 35,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629540",
+        "title": "퇴사했더니 국민 배우가 됐다",
+        "author": "도도한강동",
+        "view_count": 29,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
