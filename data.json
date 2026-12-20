@@ -730847,5 +730847,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-20T17:30:41.932941+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "622982",
+        "title": "해고하셨으니 제가 준 재능은 회수할게요",
+        "author": "재귀개선",
+        "view_count": 2836,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "618863",
+        "title": "협회에서 쫓겨난 미국 빌보드 1위는 섬에서 힐링합니다",
+        "author": "햇살쨍",
+        "view_count": 1466,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "620852",
+        "title": "내 이기어검은 사거리가 무제한이다",
+        "author": "글글겔겔",
+        "view_count": 870,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631987",
+        "title": "은퇴한 농구천재는 NBA로 가야 합니다",
+        "author": "트라이즈",
+        "view_count": 631,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "623269",
+        "title": "추방하셨으면 헬 난이도는 도와드릴 수 없습니다",
+        "author": "글먹킹",
+        "view_count": 500,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "623708",
+        "title": "아무것도 안 했는데 자기들끼리 자빠짐",
+        "author": "일단웃어",
+        "view_count": 405,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "633443",
+        "title": "장희빈의 오빠로 살아남기",
+        "author": "누텔라.",
+        "view_count": 348,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630244",
+        "title": "해고당했으니 S급은 다 데려갑니다",
+        "author": "고옹",
+        "view_count": 301,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "614334",
+        "title": "해고당한 디렉터가 미국 게임판을 씹어먹음",
+        "author": "고스름도치",
+        "view_count": 223,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "619524",
+        "title": "퇴사 메일 받은 날, 1조 5천억 터짐",
+        "author": "라봉이",
+        "view_count": 165,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
