@@ -471454,5 +471454,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-21T13:00:53.868684+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631744",
+        "title": "나혼자 힐링 농부 방송하는데 초월자들이 환장함",
+        "author": "라쿤캣",
+        "view_count": 591,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631987",
+        "title": "10년 버틴 짐꾼이 퇴사하고 떡상하니 이제 와서 후회함",
+        "author": "루리용",
+        "view_count": 344,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630453",
+        "title": "경찰 파면당하고 미국 갔더니 FBI가 집착함",
+        "author": "현판한우물",
+        "view_count": 203,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631058",
+        "title": "나를 추방하더니 왕국이 알아서 무너진다",
+        "author": "나인제로",
+        "view_count": 102,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "634898",
+        "title": "파워볼 당첨금으로 10부리그 시골팀에서 구단주합니다",
+        "author": "웹소라디오",
+        "view_count": 81,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631806",
+        "title": "선협에서 즉사기로 무한 성장",
+        "author": "장인o정신",
+        "view_count": 63,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "633086",
+        "title": "방벽 밖으로 추방하길래 궤도폭격 장사합니다",
+        "author": "초록뚜껑",
+        "view_count": 52,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633226",
+        "title": "F급 쓰레기 줍기가 S급 히든피스를 독식함",
+        "author": "eveeve",
+        "view_count": 46,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630560",
+        "title": "S급 헌터들이 나 없이는 공략을 못 함",
+        "author": "외길신사",
+        "view_count": 38,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631628",
+        "title": "아포칼립스에서 몬스터를 사육함",
+        "author": "갈색쥐",
+        "view_count": 32,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
