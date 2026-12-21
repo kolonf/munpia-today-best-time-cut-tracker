@@ -471262,5 +471262,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-21T10:00:51.846053+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631347",
+        "title": "날 집으로 돌려보내지 않은 대가를 치르셈",
+        "author": ".로튼애플.",
+        "view_count": 654,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "634751",
+        "title": "장인어른이 여포인 줄 몰랐다",
+        "author": "도파민약국",
+        "view_count": 341,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630373",
+        "title": "해고당한 디렉터가 미국 게임판을 씹어먹음",
+        "author": "고스름도치",
+        "view_count": 197,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "632676",
+        "title": "저주받을수록 탑 등반이 쉬워짐",
+        "author": "20도",
+        "view_count": 110,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "630675",
+        "title": "해고당한 EX급 통역관의 탑 공략법",
+        "author": "비별",
+        "view_count": 83,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "633657",
+        "title": "회장님, 1억 주시려면 줄부터 서세요",
+        "author": "상상너머",
+        "view_count": 66,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "634110",
+        "title": "탑 소유권 얻고 세금 걷었더니 나를 외신으로 착각함",
+        "author": "육개장.",
+        "view_count": 52,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631082",
+        "title": "외과의사 잘랐으면 수술은 알아서 하세요",
+        "author": "칼만",
+        "view_count": 43,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634279",
+        "title": "할아버지가 남긴 땅문서가 전부 개발 예정지",
+        "author": "과치감사",
+        "view_count": 39,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "인류최강 서포터를 해고했으니 공략 보상 전부 회수합니다",
+        "author": "로얄블루",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
