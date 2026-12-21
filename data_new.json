@@ -471358,5 +471358,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-21T12:00:54.474569+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631073",
+        "title": "폐가를 샀더니 도사의 유산을 물려받았다",
+        "author": "흑막손",
+        "view_count": 608,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631975",
+        "title": "10년 버틴 짐꾼이 퇴사하고 떡상하니 이제 와서 후회함",
+        "author": "루리용",
+        "view_count": 329,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630907",
+        "title": "정신 면역이라 외신의 마도서가 너무 쉽다",
+        "author": "진사육",
+        "view_count": 164,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631569",
+        "title": "해고당하고 귀농했더니 거물들이 집착한다",
+        "author": "주르고엘",
+        "view_count": 111,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632027",
+        "title": "선협에서 전생 계승 시스템을 얻었다",
+        "author": "킹슬레이",
+        "view_count": 82,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630092",
+        "title": "방출당했더니 평행우주를 각성했다",
+        "author": "얼음커피",
+        "view_count": 67,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629191",
+        "title": "침대만 있으면 아포칼립스도 쉽다",
+        "author": "바바루",
+        "view_count": 52,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633165",
+        "title": "발렛파킹으로 S급 스킬을 얻는다",
+        "author": "오월어느날",
+        "view_count": 46,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631593",
+        "title": "국가 몰래 폐광에서 1000조 기지 돌립니다",
+        "author": "고당",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631628",
+        "title": "무림맹주 막내아들의 회귀",
+        "author": "신두형",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
