@@ -736511,5 +736511,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-21T21:00:57.956348+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "622327",
+        "title": "특수요원이 미국 깡촌에 집 샀더니 대박남",
+        "author": "글빚",
+        "view_count": 3153,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "618863",
+        "title": "FA대박 포수가 리그를 폭격함",
+        "author": "아카디아",
+        "view_count": 1804,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "616346",
+        "title": "폐위 했으니까 제국은 알아서 살리세요",
+        "author": ".로튼애플.",
+        "view_count": 986,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "632066",
+        "title": "해고된 힐러가 딜러로 대박남",
+        "author": "구채",
+        "view_count": 737,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631250",
+        "title": "월가의 전설, 알고 보니 무능한 김대리였다",
+        "author": "로디로디",
+        "view_count": 553,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "622523",
+        "title": "회장님, 추운 건 알겠는데 좀 떨어지세요",
+        "author": "[이태화]",
+        "view_count": 444,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629162",
+        "title": "아포칼립스인데 한국이 너무 강함",
+        "author": "마개조",
+        "view_count": 377,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "625150",
+        "title": "선협에서 버려진 선계를 주웠다",
+        "author": "풍류진인",
+        "view_count": 290,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630856",
+        "title": "멸망에서 나만 예외라 동물들이랑 힐링 여행함",
+        "author": "마에스토소",
+        "view_count": 239,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "619702",
+        "title": "해고 후, 자원 독점했더니 전세계가 집착함",
+        "author": "크림파이",
+        "view_count": 182,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
