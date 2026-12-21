@@ -471646,5 +471646,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-21T17:00:50.612704+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631628",
+        "title": "망한 신의 권능을 경매로 1000원에 샀다",
+        "author": "24시수면중",
+        "view_count": 496,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "628131",
+        "title": "나 혼자 우주 쉘터",
+        "author": "칼튼90",
+        "view_count": 354,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "616632",
+        "title": "이혼 다음 날 파워볼 당첨됨",
+        "author": "필봉팔",
+        "view_count": 160,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628868",
+        "title": "퇴사 후 던전 앞 힐링 정비소 차렸더니 매출이 이상하다",
+        "author": "봄살이",
+        "view_count": 99,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "630907",
+        "title": "해고하셨잖아요 부적을 쓰려면 허락을 받으세요",
+        "author": "달놀이",
+        "view_count": 78,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631779",
+        "title": "삼국지 망국 황제로 살아남기",
+        "author": "도파민약국",
+        "view_count": 64,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "635259",
+        "title": "고등학교 중퇴가 돈이 너무 많음",
+        "author": "Ashmor",
+        "view_count": 55,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630603",
+        "title": "무신 귀환 마법 위에 군림하다",
+        "author": "선비의붓",
+        "view_count": 46,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "633365",
+        "title": "퇴사 후 EX급 스킬로 게이트 보스를 빼옴",
+        "author": "아포크",
+        "view_count": 38,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629540",
+        "title": "기신 사관학교의 에이스",
+        "author": "아모리아",
+        "view_count": 31,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
