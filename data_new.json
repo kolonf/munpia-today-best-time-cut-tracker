@@ -472414,5 +472414,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-21T23:00:50.787046+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631250",
+        "title": "추방하셨으면 헬 난이도는 도와드릴 수 없습니다",
+        "author": "글먹킹",
+        "view_count": 672,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "634816",
+        "title": "해고했으니까 내가 막은 저주는 니들이 알아서해",
+        "author": "어제타락함",
+        "view_count": 272,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630143",
+        "title": "EX급 성기사는 F급 힐러로 착각 당했다",
+        "author": "맨발의시인",
+        "view_count": 135,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634279",
+        "title": "남부대공으로 전생했는데 북부대공이 너무 싫다",
+        "author": "글기린",
+        "view_count": 96,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "630603",
+        "title": "해고했으니 999성급 쉘터는 회수할게요",
+        "author": "심흔",
+        "view_count": 71,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630594",
+        "title": "해고해놓고 쉘터에 들여달라뇨",
+        "author": "밭갈개",
+        "view_count": 57,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629367",
+        "title": "탑 밖에 버려졌는데 쉘터가 너무 잘 큰다",
+        "author": "언도",
+        "view_count": 48,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633815",
+        "title": "선협에서 나 혼자 수명 무한이라 금술만 수집합니다",
+        "author": "맛소금타로",
+        "view_count": 40,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632748",
+        "title": "악마의 주술을 훔친 외과의사",
+        "author": "담하이데",
+        "view_count": 34,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "K리그에서 발롱도르까지",
+        "author": "타생",
+        "view_count": 29,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
