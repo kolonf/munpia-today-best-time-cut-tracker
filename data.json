@@ -737087,5 +737087,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-22T00:00:58.458536+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628142",
+        "title": "선협에서 AI 상태창을 숨김",
+        "author": "친별",
+        "view_count": 2748,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "621407",
+        "title": "알아서 지키라길래 그냥 은퇴합니다",
+        "author": "오천자",
+        "view_count": 1417,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627710",
+        "title": "경험치 1000만배로 탑 등반하는 네크로맨서",
+        "author": "임부키",
+        "view_count": 921,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "629084",
+        "title": "이탈리아로 귀농했더니 거물들이 매달림",
+        "author": "뜨끈아이스",
+        "view_count": 641,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "630197",
+        "title": "아버지가 남긴 주식 만주가 엔비디아였다.",
+        "author": "안과장",
+        "view_count": 485,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "623687",
+        "title": "장인어른이 여포인 줄 몰랐다",
+        "author": "도파민약국",
+        "view_count": 387,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627757",
+        "title": "죽인 무인의 기억을 읽는다",
+        "author": "핑크거북이",
+        "view_count": 305,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631183",
+        "title": "흙수저는 조용히 수선하고 싶다",
+        "author": "진세평",
+        "view_count": 249,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "620285",
+        "title": "땅만 20년 본 밥집 사장에게 대기업이 몰려옴",
+        "author": "강그리니",
+        "view_count": 207,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629418",
+        "title": "지구 안전보장 슈퍼히어로 연합",
+        "author": "편곤",
+        "view_count": 167,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
