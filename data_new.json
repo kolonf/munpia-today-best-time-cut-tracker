@@ -474430,5 +474430,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-22T17:30:46.565289+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632617",
+        "title": "경험치 1000만배로 탑 등반하는 네크로맨서",
+        "author": "임부키",
+        "view_count": 689,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631704",
+        "title": "이혼 후 회귀하니 무서운 게 없음",
+        "author": "크로마농",
+        "view_count": 392,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "634553",
+        "title": "운석 떨어졌는데 나 혼자 풀옵션 쉘터",
+        "author": "김태평",
+        "view_count": 166,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631562",
+        "title": "국정원 귀족 알바",
+        "author": "탄E",
+        "view_count": 102,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632804",
+        "title": "추방하길래 궤도폭격 장사합니다",
+        "author": "초록뚜껑",
+        "view_count": 82,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635804",
+        "title": "SSS급 은신 스킬로 아무도 모르게 범죄자 처단",
+        "author": "웹소툰",
+        "view_count": 68,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "632027",
+        "title": "K리그에서 발롱도르까지",
+        "author": "타생",
+        "view_count": 57,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630585",
+        "title": "회장님, 1억 주시려면 줄부터 서세요",
+        "author": "상상너머",
+        "view_count": 46,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "633695",
+        "title": "정치에 올인했더니 미국이 벌벌 떨고 중국이 무릎 꿇음",
+        "author": "도파민딜러",
+        "view_count": 39,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "630249",
+        "title": "아부지, 낙양 좀 그만 태우세요",
+        "author": "bomin",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
