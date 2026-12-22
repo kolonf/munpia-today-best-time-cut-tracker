@@ -741311,5 +741311,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-22T20:30:43.496845+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "616714",
+        "title": "EX급 드래곤 사체 패서 레벨업합니다",
+        "author": "고독한아재",
+        "view_count": 2875,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "630197",
+        "title": "해고 후 1조로 힐링했더니 투자천재로 착각당했다",
+        "author": "원일더",
+        "view_count": 1566,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "632066",
+        "title": "해고했으니 약초는 알아서 기르세요",
+        "author": "초선택자",
+        "view_count": 983,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "632505",
+        "title": "선협에서 AI 상태창을 숨김",
+        "author": "친별",
+        "view_count": 640,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631333",
+        "title": "폐가를 샀더니 도사의 유산을 물려받았다",
+        "author": "흑막손",
+        "view_count": 526,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "622523",
+        "title": "협회 때려치우고 1타 강사로 꿀이나 빨게요",
+        "author": "신쌤",
+        "view_count": 445,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "621121",
+        "title": "로또 171억 당첨되고 퇴사했더니 미국주식이 돈 복사함",
+        "author": "진단서",
+        "view_count": 367,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "624300",
+        "title": "천재 과학자의 수선은 특별하다",
+        "author": "최뚝",
+        "view_count": 286,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "607234",
+        "title": "방치형 헌터는 가만히 있어도 성장한다",
+        "author": "배소리",
+        "view_count": 236,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629418",
+        "title": "무공 쓰는 블랙요원을 잘못 건드렸다",
+        "author": "난방고양이",
+        "view_count": 180,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
