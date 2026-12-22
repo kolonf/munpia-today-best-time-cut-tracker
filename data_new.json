@@ -473758,5 +473758,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-22T10:30:46.411282+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628887",
+        "title": "폐가를 샀더니 도사의 유산을 물려받았다",
+        "author": "흑막손",
+        "view_count": 712,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631975",
+        "title": "선협에서 폐품만 주워도 강해짐",
+        "author": "만점",
+        "view_count": 347,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633987",
+        "title": "미국 1억 수술, 난 5만원 받음",
+        "author": "슬리입",
+        "view_count": 144,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631351",
+        "title": "무림맹 비영각주는 국정원 블랙요원",
+        "author": "야진철",
+        "view_count": 104,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631196",
+        "title": "세계수 관리인을 해고했으면 광합성은 알아서 하세요",
+        "author": "간식용활자",
+        "view_count": 81,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632870",
+        "title": "해고당한 후 전능의 감정안을 얻었다",
+        "author": "긍정적마음",
+        "view_count": 62,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "633165",
+        "title": "물리치료사가 이세계에서 살아남는 법",
+        "author": "황색콩",
+        "view_count": 53,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628868",
+        "title": "총대 메줬는데 해고했으니, 그냥 다 죽일게요",
+        "author": "뭉낑깡",
+        "view_count": 45,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634719",
+        "title": "중고차 딜러인데 사고 이력이 상태창으로 보임",
+        "author": "핀셋",
+        "view_count": 38,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625056",
+        "title": "스탯 팔아 부활하며 헬난이도 탑공략",
+        "author": "단정한니트",
+        "view_count": 31,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
