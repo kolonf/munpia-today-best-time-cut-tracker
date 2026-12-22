@@ -474814,5 +474814,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-23T05:30:47.811062+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631704",
+        "title": "장인어른이 여포인 줄 몰랐다",
+        "author": "도파민약국",
+        "view_count": 756,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "629655",
+        "title": "세금 피하러 장원급제",
+        "author": "담배맛동산",
+        "view_count": 385,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630143",
+        "title": "해고했으니 경험치 100,000,000 회수하겠습니다",
+        "author": "진독자",
+        "view_count": 175,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "632765",
+        "title": "이혼했더니 사업이 잘된다",
+        "author": "리플래시",
+        "view_count": 124,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "630283",
+        "title": "음대 망나니가 돈이 너무 많음",
+        "author": "[므네]",
+        "view_count": 96,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630585",
+        "title": "아포칼립스 나 혼자만 5성급 쉘터",
+        "author": "86호",
+        "view_count": 76,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "635662",
+        "title": "구륜의 재앙",
+        "author": "연승중",
+        "view_count": 58,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "635451",
+        "title": "아포칼립스에 내 무인도만 대박났다",
+        "author": "르블랑",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632665",
+        "title": "EX급 성기사된 줄 모르고 재계약 실패함",
+        "author": "대박터짐",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629830",
+        "title": "해고했으면 서버 터지는 건 알아서 막으세요",
+        "author": "요한89",
+        "view_count": 36,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
