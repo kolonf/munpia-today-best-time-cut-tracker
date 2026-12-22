@@ -739199,5 +739199,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-22T10:27:06.174197+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629540",
+        "title": "배신당한 천재 서전이 미국감",
+        "author": "실패전문가",
+        "view_count": 3130,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622982",
+        "title": "EX급 드래곤 사체 패서 레벨업합니다",
+        "author": "고독한아재",
+        "view_count": 1886,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "629349",
+        "title": "이혼한 전처가 버린 통장이 10조 비트코인임",
+        "author": "짝인",
+        "view_count": 1039,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "617903",
+        "title": "폐가를 샀더니 도사의 유산을 물려받았다",
+        "author": "흑막손",
+        "view_count": 715,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626795",
+        "title": "이혼 전 비트코인 5만개를 되찾았다",
+        "author": "아이스바인™",
+        "view_count": 507,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "625635",
+        "title": "해고 후 방구석 힐러가 됐으니까 병원은 알아서 하세요",
+        "author": "성공할",
+        "view_count": 391,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628275",
+        "title": "기교파 투수가 방출 후 165km를 던짐",
+        "author": "지지플레이",
+        "view_count": 336,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626625",
+        "title": "회장님, 추운 건 알겠는데 좀 떨어지세요",
+        "author": "[이태화]",
+        "view_count": 304,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630868",
+        "title": "경찰 파면당하고 미국 갔더니 FBI가 집착함",
+        "author": "현판한우물",
+        "view_count": 236,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "620785",
+        "title": "무능했던 재벌가 삼남이 회귀해 모두 집어삼킨다",
+        "author": "창조소설러",
+        "view_count": 182,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
