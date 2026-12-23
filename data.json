@@ -745631,5 +745631,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-23T17:30:47.316703+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623595",
+        "title": "나 혼자만 빠른무한으로 마석 캡니다",
+        "author": "후양煦揚",
+        "view_count": 2926,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "621679",
+        "title": "길드에서 쫓겨났는데 중력 조작을 각성함",
+        "author": "신시우",
+        "view_count": 1550,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624824",
+        "title": "미국에서 추방당한 각성자가 너무 강함",
+        "author": "탈주병",
+        "view_count": 1078,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "633443",
+        "title": "월가의 전설은 동네 백수였다",
+        "author": "팥빵맨",
+        "view_count": 732,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "624971",
+        "title": "월가의 전설, 알고 보니 무능한 김대리였다",
+        "author": "로디로디",
+        "view_count": 544,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628189",
+        "title": "천재 진법사를 파문했더니 종문이 망함",
+        "author": "신화필",
+        "view_count": 473,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625424",
+        "title": "러시아 제국의 성자가 되었다",
+        "author": "빅타이거",
+        "view_count": 396,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627955",
+        "title": "장희빈의 오빠로 살아남기",
+        "author": "누텔라.",
+        "view_count": 332,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 179,
+        "novel_id": "624937",
+        "title": "아, 회장님 저 애들이랑 놀고 있잖아요",
+        "author": "향토문학",
+        "view_count": 258,
+        "substituted": true
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "609865",
+        "title": "선협에서 시체를 주울수록 강해짐",
+        "author": "진백양",
+        "view_count": 189,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
