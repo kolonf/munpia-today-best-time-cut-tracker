@@ -475198,5 +475198,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-23T09:00:56.406865+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632505",
+        "title": "회귀자가 아포칼립스가 오기전 기연을 독식하는 법",
+        "author": "포더엠",
+        "view_count": 790,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "634833",
+        "title": "해고된 단장에게 회장님이 어쩔 줄 몰라함",
+        "author": "시간순삭",
+        "view_count": 371,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633987",
+        "title": "미국에서 추방당한 각성자가 너무 강함",
+        "author": "탈주병",
+        "view_count": 176,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630990",
+        "title": "폐업한 날 초월문명을 상속받았다",
+        "author": "곰대리",
+        "view_count": 116,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "634947",
+        "title": "비주류 수선백예로 승천",
+        "author": "귤왕출현",
+        "view_count": 90,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631196",
+        "title": "핵폭탄 불발시켰더니 강대국들이 돈 싸 들고 줄 섬",
+        "author": "회계팀과장",
+        "view_count": 69,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "633086",
+        "title": "내 통장에 500억이 찍혀서 하고 싶은 거 다 합니다.",
+        "author": "특별한우주",
+        "view_count": 57,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "635451",
+        "title": "해고당했는데 돈이 안 줄어듦",
+        "author": "숨기기",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634780",
+        "title": "회귀한 짐꾼이 기연을 싹쓸이",
+        "author": "독산유리알",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "해고했으면 게이트 공략은 허락받고 하세요. 제 소유니까",
+        "author": "한꽃",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
