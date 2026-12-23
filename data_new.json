@@ -475582,5 +475582,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-23T19:00:59.740362+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627757",
+        "title": "나를 해고한 회사의 차세대 기술을 독점함",
+        "author": "또녜",
+        "view_count": 720,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "632912",
+        "title": "해고당한 게임 개발자가 미국에 미래식 도파민을 풀었다",
+        "author": "고스름도치",
+        "view_count": 388,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "634279",
+        "title": "해고당하고 고물 속 신화급장비 복원하니 대기줄이 안끝남",
+        "author": "사골수제비",
+        "view_count": 179,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "633907",
+        "title": "국정원 귀족 알바",
+        "author": "탄E",
+        "view_count": 119,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "633947",
+        "title": "해고하셨잖아요 부적을 쓰려면 허락을 받으세요",
+        "author": "달놀이",
+        "view_count": 89,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "634362",
+        "title": "해고당한 백수 아빠가 인류 최강이라고?",
+        "author": "블루티풀",
+        "view_count": 71,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "635177",
+        "title": "삼국지: 눈을 떠 보니 아버지가 조조였다",
+        "author": "고불린",
+        "view_count": 61,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "636483",
+        "title": "S급 헌터들이 나 없이는 공략을 못 함",
+        "author": "외길신사",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "633797",
+        "title": "해고했으면 대홍수는 알아서하세요",
+        "author": "나없고",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631626",
+        "title": "방출당한 내야수의 피지컬이 미쳤다",
+        "author": "온필수",
+        "view_count": 36,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
