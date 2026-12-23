@@ -748223,5 +748223,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-24T06:00:52.724908+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628142",
+        "title": "회장님, 결혼하시려면 줄부터 서세요",
+        "author": "스이베라트콘",
+        "view_count": 3004,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631285",
+        "title": "천재 셰프를 건드리면 벌어지는 일",
+        "author": "오태혁",
+        "view_count": 1713,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624988",
+        "title": "이혼한 전처가 버린 통장이 10조 비트코인임",
+        "author": "짝인",
+        "view_count": 986,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 79,
+        "novel_id": "634898",
+        "title": "취미로 시작한 건데 방송 천재로 착각 당함",
+        "author": "인스톨",
+        "view_count": 711,
+        "substituted": true
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628474",
+        "title": "선협에서 폐품만 주워도 강해짐",
+        "author": "만점",
+        "view_count": 502,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632601",
+        "title": "국가 부도 365일 전, 재벌 회장이 회귀했다",
+        "author": "준강(俊剛)",
+        "view_count": 399,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631294",
+        "title": "선협에서 시체를 주울수록 강해짐",
+        "author": "진백양",
+        "view_count": 358,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "624971",
+        "title": "괴이회전",
+        "author": "다원.",
+        "view_count": 299,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631333",
+        "title": "중세 영주님이 너무 유능함",
+        "author": "시인단테",
+        "view_count": 254,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627417",
+        "title": "월가의 전설, 알고 보니 무능한 김대리였다",
+        "author": "로디로디",
+        "view_count": 204,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
