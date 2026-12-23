@@ -475678,5 +475678,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-23T21:00:54.194443+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632601",
+        "title": "폐가를 샀더니 도사의 유산을 물려받았다",
+        "author": "흑막손",
+        "view_count": 619,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "632147",
+        "title": "이혼 다음 날 파워볼 당첨됨",
+        "author": "필봉팔",
+        "view_count": 362,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "632685",
+        "title": "폐업한 날 초월문명을 상속받았다",
+        "author": "곰대리",
+        "view_count": 172,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630373",
+        "title": "국가 몰래 1000조 폐광을 돌림",
+        "author": "고당",
+        "view_count": 123,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "633947",
+        "title": "잘린 날 로또 1등, 시골 할머니 점방부터 살립니다",
+        "author": "브루주아",
+        "view_count": 90,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "634613",
+        "title": "삼국지, 서량 기병을 이끄는 비장이 되었다.",
+        "author": "디자이너J",
+        "view_count": 74,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "632958",
+        "title": "죽은 놈이 돈맛을 제대로 봤다",
+        "author": "다물랑",
+        "view_count": 60,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "634752",
+        "title": "쫓겨난 셰프가 힐링했더니 손님들이 줄을 섬",
+        "author": "포춘",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634691",
+        "title": "이혼 후 주식 대박 나서 딸과 힐링합니다",
+        "author": "서찬",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631626",
+        "title": "EX급 성기사된 줄 모르고 재계약 실패함",
+        "author": "대박터짐",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
