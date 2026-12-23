@@ -475390,5 +475390,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-23T17:30:47.740141+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631230",
+        "title": "이혼 다음 날 파워볼 당첨됨",
+        "author": "필봉팔",
+        "view_count": 710,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "630868",
+        "title": "헌터님들, 탑 오르려면 수강신청부터 하세요",
+        "author": "신쌤",
+        "view_count": 388,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "631328",
+        "title": "버림받은 사령술사는 무당이 되기로 했다",
+        "author": "선하SunHa",
+        "view_count": 178,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "635259",
+        "title": "방출투수는 구종을 수집한다",
+        "author": "완쨔",
+        "view_count": 120,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "630990",
+        "title": "부정선거 하셨으니 대한민국은 알아서 지키세요",
+        "author": "단군하부지",
+        "view_count": 88,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635570",
+        "title": "음대 망나니가 돈이 너무 많음",
+        "author": "[므네]",
+        "view_count": 68,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631237",
+        "title": "S급 또라이들이 내 말만 듣는 줄 모르고 해고당함",
+        "author": "짙은",
+        "view_count": 61,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630101",
+        "title": "연 이자 90억 쓰려고 산 7부 축구단이 자꾸 승격함",
+        "author": "Freekick",
+        "view_count": 52,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "635278",
+        "title": "아부지, 낙양 좀 그만 태우세요",
+        "author": "bomin",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631626",
+        "title": "중고차 딜러인데 사고 이력이 상태창으로 보임",
+        "author": "핀셋",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
