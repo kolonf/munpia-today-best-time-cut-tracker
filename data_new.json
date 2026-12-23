@@ -475294,5 +475294,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-23T10:00:55.834603+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632505",
+        "title": "폐가를 샀더니 도사의 유산을 물려받았다",
+        "author": "흑막손",
+        "view_count": 810,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "634833",
+        "title": "해고된 단장에게 회장님이 어쩔 줄 몰라함",
+        "author": "시간순삭",
+        "view_count": 385,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633987",
+        "title": "협회 때려치우고 1타 강사로 꿀이나 빨게요",
+        "author": "신쌤",
+        "view_count": 174,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "629191",
+        "title": "해고된 계약직이 각성 등급이 너무 높음",
+        "author": "익세온",
+        "view_count": 107,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635570",
+        "title": "쉘터 건설 치트로 아포칼립스를 날로 먹음",
+        "author": "밭갈개",
+        "view_count": 87,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631071",
+        "title": "S급 또라이들이 내 말만 듣는 줄 모르고 해고당함",
+        "author": "짙은",
+        "view_count": 68,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631082",
+        "title": "인류최강 서포터를 해고했으니 공략 보상 전부 회수합니다",
+        "author": "로얄블루",
+        "view_count": 55,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "635662",
+        "title": "삼국지: 눈을 떠 보니 아버지가 조조였다",
+        "author": "고불린",
+        "view_count": 47,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "635729",
+        "title": "S급 헌터들이 나 없이는 공략을 못 함",
+        "author": "외길신사",
+        "view_count": 39,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "물린 주식에 물타다가 과반주주가 되었으니 알아서 할게요",
+        "author": "황색콩",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
