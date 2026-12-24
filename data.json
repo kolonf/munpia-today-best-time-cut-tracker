@@ -749087,5 +749087,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-24T10:00:49.854040+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "630249",
+        "title": "해고당했는데 내 성좌들이 너무 좋아함",
+        "author": "데프프픗",
+        "view_count": 3088,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "632617",
+        "title": "재능 농사로 만든 스킬 팝니다",
+        "author": "곰산타",
+        "view_count": 1685,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626653",
+        "title": "일본 연예계에 한국계 중졸을 풀었다",
+        "author": "빨간Bull",
+        "view_count": 1018,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630897",
+        "title": "돈되는 특전이 쏟아져 선협이 너무 쉬움",
+        "author": "음음123",
+        "view_count": 707,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631744",
+        "title": "1802, 미합중국의 군수재벌이 되었다",
+        "author": "I알자스I",
+        "view_count": 490,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627062",
+        "title": "나를 해고한 회사의 차세대 기술을 독점함",
+        "author": "또녜",
+        "view_count": 408,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "615458",
+        "title": "이혼 후 모든 행운이 찾아왔다",
+        "author": "레테라투",
+        "view_count": 370,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633235",
+        "title": "아포칼립스에 나 혼자 무한 파밍",
+        "author": "자하산장",
+        "view_count": 293,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "623641",
+        "title": "망한 수목원 주인이 돈이 너무 많음",
+        "author": "그랑메종",
+        "view_count": 253,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "623690",
+        "title": "버림받은 E급 짐꾼, 회귀해 최초(EX)를 독식함",
+        "author": "기세(氣勢)",
+        "view_count": 189,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
