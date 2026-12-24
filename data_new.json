@@ -477598,5 +477598,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-25T02:30:54.731631+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632147",
+        "title": "토사구팽했으면 알아서들 하세요 전 6천억으로 힐링합니다",
+        "author": "오징어금값",
+        "view_count": 652,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631328",
+        "title": "이혼 전 비트코인 5만개를 되찾았다",
+        "author": "아이스바인™",
+        "view_count": 345,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "632870",
+        "title": "방출투수는 구종을 수집한다",
+        "author": "완쨔",
+        "view_count": 167,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631560",
+        "title": "할아버지가 남긴 땅문서가 전부 개발 예정지",
+        "author": "과치감사",
+        "view_count": 109,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632676",
+        "title": "삼국지 : 여포의 외동딸을 임신시켰다",
+        "author": "히캣",
+        "view_count": 85,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635682",
+        "title": "내 통장에 500억이 찍혀서 하고 싶은 거 다 합니다.",
+        "author": "특별한우주",
+        "view_count": 63,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "635451",
+        "title": "쓰레기 스킬인 줄 알고 해고당함",
+        "author": "사초™",
+        "view_count": 51,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "634951",
+        "title": "선협에서 요리수선 시스템을 각성함",
+        "author": "태영(太影)",
+        "view_count": 42,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634362",
+        "title": "마나통이 10인데 마나가 안 닳음",
+        "author": "카문조",
+        "view_count": 36,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632773",
+        "title": "결계가 내 것인 줄 모르고 마탑이 날 파문함",
+        "author": "태양비TYB",
+        "view_count": 30,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
