@@ -477406,5 +477406,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-25T01:30:45.795426+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632147",
+        "title": "토사구팽했으면 알아서들 하세요 전 6천억으로 힐링합니다",
+        "author": "오징어금값",
+        "view_count": 622,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "630669",
+        "title": "이혼 후 모든 행운이 찾아왔다",
+        "author": "레테라투",
+        "view_count": 333,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "634080",
+        "title": "로또 14억으로 호주 과수원 샀더니 놀기만 해도 대박남",
+        "author": "챠슈",
+        "view_count": 175,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "633277",
+        "title": "나 빼고 서명하라길래 12조 수출은 알아서 하랬다",
+        "author": "권톨킨",
+        "view_count": 107,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635662",
+        "title": "울며 빌며 매달리셔도 퇴마사는 이미 미국갔습니다",
+        "author": "진소화",
+        "view_count": 89,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635737",
+        "title": "해고 했으면 정화는 알아서 하세요",
+        "author": "커피시러러",
+        "view_count": 61,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "634791",
+        "title": "뭐? 내 게임머니가 달러로 출금이 된다고?",
+        "author": "감다살이",
+        "view_count": 50,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "634904",
+        "title": "내가 탈퇴하자 길드 랭킹이 1위에서 387위로 떨어졌다",
+        "author": "어른호박",
+        "view_count": 41,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "636427",
+        "title": "가족 몰래 배달하다 차원을 넘었다",
+        "author": "얕은",
+        "view_count": 35,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632773",
+        "title": "이혼 후 주식 대박 나서 딸과 힐링합니다",
+        "author": "서찬",
+        "view_count": 29,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
