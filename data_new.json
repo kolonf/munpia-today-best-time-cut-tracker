@@ -476350,5 +476350,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-24T10:30:47.047796+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "630660",
+        "title": "미국 1억 수술, 난 5만원 받음",
+        "author": "슬리입",
+        "view_count": 791,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626353",
+        "title": "이혼 후 모든 행운이 찾아왔다",
+        "author": "레테라투",
+        "view_count": 391,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "632765",
+        "title": "정신 면역이라 외신의 마도서가 너무 쉽다",
+        "author": "진사육",
+        "view_count": 167,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630272",
+        "title": "할아버지가 남긴 땅문서가 전부 개발 예정지",
+        "author": "과치감사",
+        "view_count": 114,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632910",
+        "title": "세계수 관리인을 해고했으면 광합성은 알아서 하세요",
+        "author": "간식용활자",
+        "view_count": 86,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632721",
+        "title": "헌터 아닌데 999강화 무기가 생겼다",
+        "author": "팟장",
+        "view_count": 68,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "634951",
+        "title": "먹고살려다 우주함대를 만들었다",
+        "author": "코이네",
+        "view_count": 53,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633365",
+        "title": "내가 탈퇴하자 길드 랭킹이 1위에서 387위로 떨어졌다",
+        "author": "어른호박",
+        "view_count": 46,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631237",
+        "title": "고물상 사장인데 종말의 노래로 미래 기술을 독점함",
+        "author": "폰루겔",
+        "view_count": 40,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629749",
+        "title": "해고했으니 로봇당 1달러!",
+        "author": "레드초콜릿",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
