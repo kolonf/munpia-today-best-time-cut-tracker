@@ -477310,5 +477310,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-25T00:00:55.274802+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "630897",
+        "title": "해고당한 천재 코디가 무공을 각성함",
+        "author": "과탄산수다",
+        "view_count": 590,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "634553",
+        "title": "이혼 후 모든 행운이 찾아왔다",
+        "author": "레테라투",
+        "view_count": 287,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "634080",
+        "title": "남부대공으로 전생했는데 북부대공이 너무 싫다",
+        "author": "글기린",
+        "view_count": 154,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634833",
+        "title": "세계수 관리인을 해고했으면 광합성은 알아서 하세요",
+        "author": "간식용활자",
+        "view_count": 100,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "636589",
+        "title": "아포칼립스 나 혼자만 5성급 쉘터",
+        "author": "86호",
+        "view_count": 78,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "633732",
+        "title": "배신했으면 생존은 알아서 하세요 나는 공중 요새 있으니",
+        "author": "계란탁",
+        "view_count": 62,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "633590",
+        "title": "해고당하고 원종 챙겨서 미국 사막 재벌됨",
+        "author": "메르헤",
+        "view_count": 48,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "634243",
+        "title": "Ex급 정령으로 하루만에 3000억을 벌었다",
+        "author": "초코파인트",
+        "view_count": 38,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "636406",
+        "title": "해고하든 말든 무인도에서는 내가 왕이다",
+        "author": "가을마을",
+        "view_count": 34,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632773",
+        "title": "힐링무림",
+        "author": "글럼프",
+        "view_count": 28,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
