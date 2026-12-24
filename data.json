@@ -753311,5 +753311,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-25T06:30:43.932784+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "617903",
+        "title": "핵무장 하지말래서 메테오 각성합니다",
+        "author": "배추나무",
+        "view_count": 2662,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "629742",
+        "title": "천재 셰프를 건드리면 벌어지는 일",
+        "author": "오태혁",
+        "view_count": 1822,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "618409",
+        "title": "피라미드 팔아서 미국 발명왕",
+        "author": "코락스",
+        "view_count": 1036,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628187",
+        "title": "협회에서 쫓겨난 미국 빌보드 1위는 섬에서 힐링합니다",
+        "author": "햇살쨍",
+        "view_count": 745,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "634816",
+        "title": "날 집으로 돌려보내지 않은 대가를 치르셈",
+        "author": ".로튼애플.",
+        "view_count": 515,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627756",
+        "title": "바닷가 찜질방 사장님은 300억 백수",
+        "author": "챠슈",
+        "view_count": 436,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630244",
+        "title": "좀비 아포칼립스에서 나혼자 마법사임",
+        "author": "서해강",
+        "view_count": 368,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630136",
+        "title": "해고했으니 탑 귀환은 알아서 하세요",
+        "author": "동시",
+        "view_count": 310,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "633207",
+        "title": "해고당한 부장판사는 속마음이 들림",
+        "author": "서리문",
+        "view_count": 257,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627417",
+        "title": "장비창을 각성한 헌터는 모든 게 아이템이다",
+        "author": "은퇴생활",
+        "view_count": 195,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
