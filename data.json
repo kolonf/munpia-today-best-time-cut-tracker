@@ -755615,5 +755615,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-25T17:30:45.133020+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624226",
+        "title": "특수요원이 미국 깡촌에 집 샀더니 대박남",
+        "author": "글빚",
+        "view_count": 2779,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "632773",
+        "title": "협회에서 쫓겨난 미국 빌보드 1위는 섬에서 힐링합니다",
+        "author": "햇살쨍",
+        "view_count": 1395,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "622225",
+        "title": "탄핵했으면 나라는 알아서 지키세요",
+        "author": "나이와키",
+        "view_count": 1045,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628351",
+        "title": "19세기 남미의 왕이 되었다",
+        "author": "운비양",
+        "view_count": 705,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627757",
+        "title": "월가의 전설, 알고 보니 무능한 김대리였다",
+        "author": "로디로디",
+        "view_count": 538,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632912",
+        "title": "해고당한 게임 개발자가 미국에 미래식 도파민을 풀었다",
+        "author": "고스름도치",
+        "view_count": 425,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628560",
+        "title": "나를 무시하던 동네 전체를 1000억으로 통째로 샀다",
+        "author": "강그리니",
+        "view_count": 358,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631806",
+        "title": "번개맞은 김대리 월가의 전설이 됨",
+        "author": "로디로디",
+        "view_count": 289,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "628868",
+        "title": "웃기고 멋진 놈, 강자강이 돌아왔다.",
+        "author": "통조림9호",
+        "view_count": 225,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "623927",
+        "title": "경신대기근인데 고구마가 너무 잘 자람",
+        "author": "브루마블",
+        "view_count": 169,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
