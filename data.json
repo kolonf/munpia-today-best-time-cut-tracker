@@ -754559,5 +754559,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-25T12:08:20.818904+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623006",
+        "title": "해고당했는데 내 성좌들이 너무 좋아함",
+        "author": "데프프픗",
+        "view_count": 3037,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626910",
+        "title": "재능 농사로 만든 스킬 팝니다",
+        "author": "곰산타",
+        "view_count": 1554,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "622225",
+        "title": "해고당한 F급 헌터가 EX급 마나 회복 능력을 각성함",
+        "author": "독작사",
+        "view_count": 972,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626525",
+        "title": "퇴사한 PD한테 스타들이 몰려옴",
+        "author": "윤준모",
+        "view_count": 620,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627937",
+        "title": "해고당해서 성장 버프 회수했더니 나 혼자 EX급 버프",
+        "author": "아스리",
+        "view_count": 494,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "633235",
+        "title": "멸망에서 나만 예외라 동물들이랑 힐링 여행함",
+        "author": "마에스토소",
+        "view_count": 402,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "633207",
+        "title": "F급도 아닌 내가 탑의 모든 기록을 갈아치운다",
+        "author": "만렙화살",
+        "view_count": 330,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "616346",
+        "title": "정보상님, 제발 의뢰를 받아주세요",
+        "author": "태대비",
+        "view_count": 281,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630646",
+        "title": "헌터님들, 탑 오르려면 수강신청부터 하세요",
+        "author": "신쌤",
+        "view_count": 213,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "609865",
+        "title": "해고당한 백수 아빠가 인류 최강이라고?",
+        "author": "블루티풀",
+        "view_count": 170,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
