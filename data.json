@@ -756863,5 +756863,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-25T23:30:44.672574+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "622463",
+        "title": "망한 신의 권능을 경매로 1000원에 샀다",
+        "author": "24시수면중",
+        "view_count": 2219,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626598",
+        "title": "1982",
+        "author": "팥고당",
+        "view_count": 1457,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "631704",
+        "title": "아공간 들고 아포칼립스로 출근합니다",
+        "author": "더비트",
+        "view_count": 959,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630680",
+        "title": "고졸 백수 월가를 뒤집다",
+        "author": "서사의정원",
+        "view_count": 625,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635907",
+        "title": "번개맞은 김대리 월가의 전설이 됨",
+        "author": "로디로디",
+        "view_count": 445,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632821",
+        "title": "인생 2회차니까 우리가족은 알아서 재벌 될게요",
+        "author": "우유식빵",
+        "view_count": 365,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628868",
+        "title": "신점을 너무 잘 봄",
+        "author": "벨노트",
+        "view_count": 297,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632073",
+        "title": "방치형 헌터는 가만히 있어도 성장한다",
+        "author": "배소리",
+        "view_count": 255,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "622808",
+        "title": "괴이회전",
+        "author": "다원.",
+        "view_count": 201,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627464",
+        "title": "신의 창고를 열었더니 사업 제안이 쏟아진다",
+        "author": "헬뮤티",
+        "view_count": 151,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
