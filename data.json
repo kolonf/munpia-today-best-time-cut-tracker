@@ -757247,5 +757247,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-26T01:30:43.047841+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "633057",
+        "title": "미국에서 추방당한 각성자가 너무 강함",
+        "author": "탈주병",
+        "view_count": 2362,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626625",
+        "title": "미니홈피 만들었더니 전세계가 중독됨",
+        "author": "Guybrush",
+        "view_count": 1550,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "619801",
+        "title": "폐가를 샀더니 도사의 유산을 물려받았다",
+        "author": "흑막손",
+        "view_count": 999,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "632147",
+        "title": "돈이 많은데 회사를 안 관둠",
+        "author": "뚜껑84",
+        "view_count": 669,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625150",
+        "title": "방출 통보받은 날 리그 최강 거포가 깨어났다",
+        "author": "ex마키나",
+        "view_count": 477,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "621121",
+        "title": "헌터님들, 탑 오르려면 수강신청부터 하세요",
+        "author": "신쌤",
+        "view_count": 397,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "610745",
+        "title": "신점을 너무 잘 봄",
+        "author": "벨노트",
+        "view_count": 318,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626843",
+        "title": "하와이에서 보물 찾으니 거물들이 집착함",
+        "author": "지나83",
+        "view_count": 275,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "623105",
+        "title": "F급도 아닌 내가 탑의 모든 기록을 갈아치운다",
+        "author": "만렙화살",
+        "view_count": 225,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627464",
+        "title": "경찰 파면당하고 미국 갔더니 FBI가 집착함",
+        "author": "현판한우물",
+        "view_count": 185,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
