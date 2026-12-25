@@ -478078,5 +478078,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-25T22:00:56.295334+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631333",
+        "title": "필요없다길래 퇴사하고 재각성했더니 다시 출근하라 난리임",
+        "author": "루리용",
+        "view_count": 562,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "632944",
+        "title": "해고했으니 999성급 쉘터는 회수할게요",
+        "author": "심흔",
+        "view_count": 310,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "632184",
+        "title": "미국이 안지켜주길래 북한 핵 120기 모조리 탈취합니다",
+        "author": "이소파",
+        "view_count": 154,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "632910",
+        "title": "나 빼고 서명하라길래 12조 수출은 알아서 하랬다",
+        "author": "권톨킨",
+        "view_count": 101,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "633751",
+        "title": "선협에서 남의 수명을 다 뺏음",
+        "author": "맛소금타로",
+        "view_count": 80,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635535",
+        "title": "아포칼립스 나 혼자만 5성급 쉘터",
+        "author": "86호",
+        "view_count": 62,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "636267",
+        "title": "미국에서 헐값에 산 사막에 물이 터졌다",
+        "author": "글토닉",
+        "view_count": 51,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "635451",
+        "title": "은퇴한 2000억 재벌의 7부 축구단이 자꾸 승격함",
+        "author": "Freekick",
+        "view_count": 40,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "635629",
+        "title": "해고하든 말든 무인도에서는 내가 왕이다",
+        "author": "가을마을",
+        "view_count": 34,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632773",
+        "title": "아포칼립스에 해고당했지만 무한마력으로 힐링합니다",
+        "author": "비별",
+        "view_count": 29,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
