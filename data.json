@@ -758399,5 +758399,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-26T07:00:49.486937+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632066",
+        "title": "추방당한 기사가 귀환을 거부함",
+        "author": "글택",
+        "view_count": 2831,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "629742",
+        "title": "해고당한 천하제일 의선, 미국에서 힐링합니다",
+        "author": "오늘은거",
+        "view_count": 1785,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627710",
+        "title": "폐위 했으니까 제국은 알아서 살리세요",
+        "author": ".로튼애플.",
+        "view_count": 1109,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630680",
+        "title": "14조 졸부가 되었다.",
+        "author": "네레우스",
+        "view_count": 753,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 99,
+        "novel_id": "620781",
+        "title": "이혼 후 회귀하니 무서운 게 없음",
+        "author": "크로마농",
+        "view_count": 547,
+        "substituted": true
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626525",
+        "title": "해고당한 가이드가 일을 너무 잘함",
+        "author": "은명인",
+        "view_count": 469,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629655",
+        "title": "K-대통령이 전 세계를 다 씹어먹음",
+        "author": "느린손",
+        "view_count": 369,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630907",
+        "title": "3조 파워볼 당첨! 구단주로 신분상승",
+        "author": "웹소라디오",
+        "view_count": 320,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629068",
+        "title": "선협에서 시체를 주울수록 강해짐",
+        "author": "진백양",
+        "view_count": 268,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627464",
+        "title": "버림받았으니 모든 걸 회수하겠습니다",
+        "author": "심연으로",
+        "view_count": 230,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
