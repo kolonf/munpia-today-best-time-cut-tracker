@@ -477886,5 +477886,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-25T12:30:46.565664+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "630680",
+        "title": "망한 신의 권능을 경매로 1000원에 샀다",
+        "author": "24시수면중",
+        "view_count": 647,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "632912",
+        "title": "미국이 안지켜주길래 북한 핵 120기 모조리 탈취합니다",
+        "author": "이소파",
+        "view_count": 331,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633224",
+        "title": "핵무장은 나중에, 일단 드론으로 조집니다",
+        "author": "더프리",
+        "view_count": 164,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631157",
+        "title": "오해 받은 유튜버는 무인도에서 살기로 했다",
+        "author": "일청",
+        "view_count": 106,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "634236",
+        "title": "팔아먹었으면 알아서 살아남으세요",
+        "author": "맨발의시인",
+        "view_count": 72,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "629979",
+        "title": "항우와 여포를 합쳤더니 무공이 너무 쉬움",
+        "author": "두파치타파",
+        "view_count": 59,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "634799",
+        "title": "분해 스킬이 쓰레기라 해고당했는데 치트급 즉사기였다",
+        "author": "N입니다",
+        "view_count": 48,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "636992",
+        "title": "이혼 후 주식 대박 나서 딸과 힐링합니다",
+        "author": "서찬",
+        "view_count": 40,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "633327",
+        "title": "해고당한 천재 외과의사, 남해에서 전설이 되다",
+        "author": "달달꿀벌",
+        "view_count": 33,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "결계가 내 것인 줄 모르고 마탑이 날 파문함",
+        "author": "태양비TYB",
+        "view_count": 29,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
