@@ -478366,5 +478366,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-26T05:30:47.244715+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "633987",
+        "title": "해고당한 F급 헌터가 EX급 마나 회복 능력을 각성함",
+        "author": "독작사",
+        "view_count": 689,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "633235",
+        "title": "남부대공으로 전생했는데 북부대공이 너무 싫다",
+        "author": "글기린",
+        "view_count": 366,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "631569",
+        "title": "버림받았으니 모든 걸 회수하겠습니다",
+        "author": "심연으로",
+        "view_count": 214,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631141",
+        "title": "저주받을수록 탑 등반이 쉬워짐",
+        "author": "20도",
+        "view_count": 135,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635610",
+        "title": "해고당한 제약회사 연구원이 전생의 영약 제조법을 각성함",
+        "author": "레테라투",
+        "view_count": 102,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630092",
+        "title": "EX급 대장장이는 탑도 혼자 털어먹음",
+        "author": "조잘조잘",
+        "view_count": 74,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "636373",
+        "title": "퇴사 후 나만의 EX급 스킬로 돈이 복사됨",
+        "author": "아포크",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633218",
+        "title": "F급 점술사인데 S급 헌터 팀장이 왜 쫓아다니죠?",
+        "author": "솔레스",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "633699",
+        "title": "나 빼고 서명하라길래 12조 수출은 알아서 하랬다",
+        "author": "권톨킨",
+        "view_count": 42,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631628",
+        "title": "고물상에 미래의 쓰레기가 들어온다",
+        "author": "착둥",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
