@@ -758111,5 +758111,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-26T05:30:49.613332+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632066",
+        "title": "추방당한 기사가 귀환을 거부함",
+        "author": "글택",
+        "view_count": 2790,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "629742",
+        "title": "해고당한 천하제일 의선, 미국에서 힐링합니다",
+        "author": "오늘은거",
+        "view_count": 1759,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627710",
+        "title": "폐가를 샀더니 도사의 유산을 물려받았다",
+        "author": "흑막손",
+        "view_count": 1098,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628318",
+        "title": "돈이 많은데 회사를 안 관둠",
+        "author": "뚜껑84",
+        "view_count": 737,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "625150",
+        "title": "무능했던 재벌가 삼남이 회귀해 모두 집어삼킨다",
+        "author": "창조소설러",
+        "view_count": 521,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626525",
+        "title": "돈되는 특전이 쏟아져 선협이 너무 쉬움",
+        "author": "음음123",
+        "view_count": 446,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "633235",
+        "title": "러시아 제국의 성자가 되었다",
+        "author": "빅타이거",
+        "view_count": 365,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630907",
+        "title": "3조 파워볼 당첨! 구단주로 신분상승",
+        "author": "웹소라디오",
+        "view_count": 316,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629068",
+        "title": "해고당한 부장판사는 속마음이 들림",
+        "author": "서리문",
+        "view_count": 262,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627464",
+        "title": "무공 쓰는 블랙요원을 잘못 건드렸다",
+        "author": "난방고양이",
+        "view_count": 225,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
