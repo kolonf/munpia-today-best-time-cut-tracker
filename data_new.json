@@ -477790,5 +477790,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-25T11:30:48.211076+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "630680",
+        "title": "아포칼립스에서 나 혼자만 돈을 쓴다",
+        "author": "아아연하게",
+        "view_count": 648,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "630907",
+        "title": "회귀하고 부자아빠가 되었다",
+        "author": "예성",
+        "view_count": 320,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "632944",
+        "title": "막장 재벌 드라마의 데릴사위로 빙의했다",
+        "author": "연함™",
+        "view_count": 163,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630675",
+        "title": "버림받은 짐꾼에겐 아포칼립스가 노다지다",
+        "author": "언도",
+        "view_count": 112,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "634752",
+        "title": "해고당했더니 직업이 또 생겼다",
+        "author": "설파雪波",
+        "view_count": 75,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "634362",
+        "title": "추방당했으니 버프는 이자까지 쳐서 회수할게요",
+        "author": "타인증",
+        "view_count": 59,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "634951",
+        "title": "EX급 인력사무소로 탑을 오른다",
+        "author": "빨뚜",
+        "view_count": 48,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "635244",
+        "title": "무림맹주 막내아들의 회귀",
+        "author": "신두형",
+        "view_count": 41,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "636355",
+        "title": "NBA에서 쿠데타 시작합니다",
+        "author": "미에크",
+        "view_count": 34,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "장인회사 다 키워놨더니 해고당함",
+        "author": "흑푸우",
+        "view_count": 28,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
