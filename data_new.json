@@ -478270,5 +478270,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-26T03:01:02.503502+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "634816",
+        "title": "이혼 후 모든 행운이 찾아왔다",
+        "author": "레테라투",
+        "view_count": 622,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "633235",
+        "title": "세계수 관리인을 해고했으면 광합성은 알아서 하세요",
+        "author": "간식용활자",
+        "view_count": 339,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "631333",
+        "title": "선협에서 시체를 주울수록 강해짐",
+        "author": "진백양",
+        "view_count": 193,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "633226",
+        "title": "아포칼립스 나 혼자만 5성급 쉘터",
+        "author": "86호",
+        "view_count": 124,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "633327",
+        "title": "쉘터 건설 치트로 아포칼립스를 날로 먹음",
+        "author": "밭갈개",
+        "view_count": 90,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632321",
+        "title": "EX급 성기사된 줄 모르고 재계약 실패함",
+        "author": "대박터짐",
+        "view_count": 66,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "634613",
+        "title": "시골 개차반의 초감각적 요원생활",
+        "author": "탄E",
+        "view_count": 53,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "635477",
+        "title": "선협에서 요리수선 시스템을 각성함",
+        "author": "태영(太影)",
+        "view_count": 45,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634942",
+        "title": "나를 잘라? 헬 난이도는 알아서 공략하세요",
+        "author": "준시최",
+        "view_count": 38,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631628",
+        "title": "해고당한 동물 사육사에게 거물들이 집착함",
+        "author": "이스트우드",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
