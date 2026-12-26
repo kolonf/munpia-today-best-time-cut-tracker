@@ -763679,5 +763679,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-27T08:30:58.213428+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "630249",
+        "title": "천재 셰프를 건드리면 벌어지는 일",
+        "author": "오태혁",
+        "view_count": 2659,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631626",
+        "title": "토사구팽했으면 알아서들 하세요 전 6천억으로 힐링합니다",
+        "author": "오징어금값",
+        "view_count": 1939,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "627710",
+        "title": "재능 농사로 만든 스킬 팝니다",
+        "author": "곰산타",
+        "view_count": 1149,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628318",
+        "title": "취미로 시작한 건데 방송 천재로 착각 당함",
+        "author": "인스톨",
+        "view_count": 789,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626590",
+        "title": "천재 과학자의 수선은 특별하다",
+        "author": "최뚝",
+        "view_count": 550,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628021",
+        "title": "아포칼립스에서 나만 답이 보임",
+        "author": "강철민",
+        "view_count": 442,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "620773",
+        "title": "퇴직금으로 받은 무인도가 최고 명당임",
+        "author": "힐링화원",
+        "view_count": 362,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "624106",
+        "title": "선협의 과금전사가 되었다",
+        "author": "글호떡",
+        "view_count": 321,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632944",
+        "title": "방출당한 매니저가 톱스타만 골라 키움",
+        "author": "TQX",
+        "view_count": 250,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625893",
+        "title": "미친 재벌 소리 들으며 종말에 1,000조를 꼬라박았다",
+        "author": "강바기",
+        "view_count": 197,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
