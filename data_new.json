@@ -479230,5 +479230,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-27T03:30:50.104342+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631782",
+        "title": "이혼 후 회귀하니 무서운 게 없음",
+        "author": "크로마농",
+        "view_count": 561,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "632745",
+        "title": "퇴직금으로 받은 무인도가 최고 명당임",
+        "author": "힐링화원",
+        "view_count": 334,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633226",
+        "title": "핵무장은 나중에, 일단 드론으로 조집니다",
+        "author": "더프리",
+        "view_count": 188,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "635610",
+        "title": "추방당했으니 버프는 이자까지 쳐서 회수할게요",
+        "author": "타인증",
+        "view_count": 123,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632521",
+        "title": "아포칼립스에 내 무인도만 대박났다",
+        "author": "르블랑",
+        "view_count": 92,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631170",
+        "title": "은퇴 후 야구 아카데미를 차렸다",
+        "author": "비상물약",
+        "view_count": 72,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "635817",
+        "title": "고등학교 중퇴가 돈이 너무 많음",
+        "author": "Ashmor",
+        "view_count": 54,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "636272",
+        "title": "대출 3억 남기고 잘린 가장이 15년 전으로 돌아갔다",
+        "author": "강그리니",
+        "view_count": 47,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "637347",
+        "title": "영수수선전",
+        "author": "정육면체",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631628",
+        "title": "해고했으면 탑 100층은 알아서 깨세요",
+        "author": "원동",
+        "view_count": 36,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
