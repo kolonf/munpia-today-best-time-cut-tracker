@@ -761183,5 +761183,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-26T20:30:43.245677+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624226",
+        "title": "살인자 , 비트코인 대재벌",
+        "author": "팥빵맨",
+        "view_count": 3037,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "618644",
+        "title": "선협에서 분신이 매일 늘어남",
+        "author": "골드별",
+        "view_count": 1628,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "617148",
+        "title": "알아서 지키라길래 그냥 은퇴합니다",
+        "author": "오천자",
+        "view_count": 1138,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "619801",
+        "title": "미국에서 추방당해서 자원을 회수했다",
+        "author": "돼지의기행",
+        "view_count": 815,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "628312",
+        "title": "미국 버클리 음대에 히트곡을 풀었다",
+        "author": "말로굿",
+        "view_count": 554,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "626353",
+        "title": "귀환한 삼촌은 내가 소환한 재앙급 마왕",
+        "author": "카라닥",
+        "view_count": 455,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "625150",
+        "title": "삼국지 : 원소가 병권 뺏는다길래 유비한테 갑니다",
+        "author": "산타클라스",
+        "view_count": 339,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631424",
+        "title": "멸망에서 나만 예외라 동물들이랑 힐링 여행함",
+        "author": "마에스토소",
+        "view_count": 280,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632073",
+        "title": "회귀하고 부자아빠가 되었다",
+        "author": "예성",
+        "view_count": 223,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625413",
+        "title": "방출된 투수가 160km를 던짐",
+        "author": "검은은하",
+        "view_count": 171,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
