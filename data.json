@@ -762623,5 +762623,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-27T03:30:59.923543+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "617903",
+        "title": "추방당한 기사가 귀환을 거부함",
+        "author": "글택",
+        "view_count": 2820,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "627509",
+        "title": "미니홈피 만들었더니 전세계가 중독됨",
+        "author": "Guybrush",
+        "view_count": 1671,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624963",
+        "title": "한국은 알아서 지키세요. 캐나다로 이민갑니다!",
+        "author": "와인조아",
+        "view_count": 1097,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "633094",
+        "title": "원룸에 부적 공방을 숨김",
+        "author": "하우트",
+        "view_count": 704,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626590",
+        "title": "천재 과학자의 수선은 특별하다",
+        "author": "최뚝",
+        "view_count": 508,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "623269",
+        "title": "회귀하고 부자아빠가 되었다",
+        "author": "예성",
+        "view_count": 402,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "612852",
+        "title": "대한민국 대리가 무한 에너지로 전 세계를 줄 세우다",
+        "author": "한담고월",
+        "view_count": 347,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628021",
+        "title": "날 버린 톱스타들의 재능을 회수했다",
+        "author": "버드와칭",
+        "view_count": 287,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "623105",
+        "title": "퇴사하려던 김 과장, 바이오 재벌이 되다",
+        "author": "엽전한냥",
+        "view_count": 244,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627417",
+        "title": "필요없다길래 퇴사하고 재각성했더니 다시 출근하라 난리임",
+        "author": "루리용",
+        "view_count": 201,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
