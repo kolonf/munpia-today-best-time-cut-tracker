@@ -758975,5 +758975,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-26T09:30:44.239944+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632773",
+        "title": "추방당한 기사가 귀환을 거부함",
+        "author": "글택",
+        "view_count": 3011,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624128",
+        "title": "회귀한 A급 헌터가 기연을 독식함",
+        "author": "포더엠",
+        "view_count": 1715,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624299",
+        "title": "한국은 알아서 지키세요. 캐나다로 이민갑니다!",
+        "author": "와인조아",
+        "view_count": 1050,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631250",
+        "title": "이혼 후 모든 행운이 찾아왔다",
+        "author": "레테라투",
+        "view_count": 765,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "634553",
+        "title": "K-진돗개가 미국을 씹어먹음",
+        "author": "제스키위",
+        "view_count": 532,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "633207",
+        "title": "평양 증발시킨 외계함선의 주인이 되었다!",
+        "author": "LunStellar",
+        "view_count": 407,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "634138",
+        "title": "경질당한 감독이 라이벌 구단을 인수함",
+        "author": "글로운",
+        "view_count": 360,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631569",
+        "title": "하와이에서 보물 찾으니 거물들이 집착함",
+        "author": "지나83",
+        "view_count": 299,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "607234",
+        "title": "회귀한 대통령이 압도적 군사력으로 전 세계를 압도함",
+        "author": "레테라투",
+        "view_count": 257,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625893",
+        "title": "늙어서 해고당한 헌터들을 회춘시켰다",
+        "author": "귀농재벌",
+        "view_count": 179,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
