@@ -478846,5 +478846,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-26T19:00:52.023991+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631285",
+        "title": "해고했으면 부작용은 알아서 감당하세요",
+        "author": "[플루토]",
+        "view_count": 873,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "633224",
+        "title": "핵무장은 나중에, 일단 드론으로 조집니다",
+        "author": "더프리",
+        "view_count": 375,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "636230",
+        "title": "해고당하고 F급 포식자로 재각성 했으니 다들 뒤졌어요",
+        "author": "원마운트힐",
+        "view_count": 201,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634339",
+        "title": "해고당했더니 직업이 또 생겼다",
+        "author": "설파雪波",
+        "view_count": 126,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "633327",
+        "title": "삼국지 : 여포의 외동딸을 임신시켰다",
+        "author": "히캣",
+        "view_count": 94,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "634752",
+        "title": "우리 회사 막내가 UFC 챔피언이라고?",
+        "author": "쉬림프피자",
+        "view_count": 66,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "635142",
+        "title": "나 빼고 서명하라길래 12조 수출은 알아서 하랬다",
+        "author": "권톨킨",
+        "view_count": 54,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "635422",
+        "title": "해고했으면 대홍수는 알아서하세요",
+        "author": "나없고",
+        "view_count": 44,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634355",
+        "title": "아포칼립스에서 나 혼자 한강뷰 셸터",
+        "author": "쓰고또쓰고",
+        "view_count": 39,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632773",
+        "title": "배신한 제자들의 S급 성장을 회수하니 천마가 되었다",
+        "author": "뉴에이지",
+        "view_count": 30,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
