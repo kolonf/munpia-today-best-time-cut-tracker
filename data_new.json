@@ -478558,5 +478558,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-26T11:30:46.124108+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "633443",
+        "title": "해고당했는데 새로운 탑이 나랑 뭔 상관인가요",
+        "author": "구장개",
+        "view_count": 695,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "636722",
+        "title": "S급 탄환 쏴서 100층 깼더니 해고 당함",
+        "author": "박근",
+        "view_count": 405,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "636590",
+        "title": "전업주부 아빠에게 1조가 생겼다",
+        "author": "김동휘",
+        "view_count": 215,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630675",
+        "title": "삼국지 망국 황제로 살아남기",
+        "author": "도파민약국",
+        "view_count": 126,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635745",
+        "title": "해고당하고 이혼했는데 비트코인 발견해서 농사로 힐링함",
+        "author": "해고힐링맨",
+        "view_count": 91,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635204",
+        "title": "아포칼립스에 해고당했지만 무한마력으로 힐링합니다",
+        "author": "비별",
+        "view_count": 68,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "634833",
+        "title": "선협에서 나만 대박 뽑기로 수선",
+        "author": "달토끼13호",
+        "view_count": 53,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "636406",
+        "title": "무림맹주 막내아들의 회귀",
+        "author": "신두형",
+        "view_count": 45,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631502",
+        "title": "해고당한 서포터가 버프를 회수했다",
+        "author": "범미르",
+        "view_count": 39,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "동물도 고치고 사람 팔자도 고치는 시골 수의사",
+        "author": "하얀낮달",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
