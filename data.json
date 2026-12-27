@@ -765215,5 +765215,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-27T16:00:49.044325+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623595",
+        "title": "추방당한 북부 대공이 너무 강함",
+        "author": "가좌",
+        "view_count": 2674,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "632505",
+        "title": "협회에서 쫓겨난 미국 빌보드 1위는 섬에서 힐링합니다",
+        "author": "햇살쨍",
+        "view_count": 1368,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633094",
+        "title": "전직 국정원 요원이 사건 해결을 너무 잘함",
+        "author": "로드케이",
+        "view_count": 987,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627710",
+        "title": "생방송 켰더니 놈들의 치부가 자막으로 뜬다",
+        "author": "무성(無聲)",
+        "view_count": 687,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "617148",
+        "title": "판타지 세계에 MSG를 풀었더니 귀족들이 줄을 섬",
+        "author": "르클레르",
+        "view_count": 517,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630868",
+        "title": "좀비 아포칼립스에서 나혼자 마법사임",
+        "author": "서해강",
+        "view_count": 437,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "627347",
+        "title": "미국이 안지켜주길래 북한 핵 120기 모조리 탈취합니다",
+        "author": "이소파",
+        "view_count": 357,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628214",
+        "title": "경찰 파면당하고 미국 갔더니 FBI가 집착함",
+        "author": "현판한우물",
+        "view_count": 300,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "635975",
+        "title": "3조 파워볼 당첨! 구단주로 신분상승",
+        "author": "웹소라디오",
+        "view_count": 228,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "623927",
+        "title": "해고 후 재앙급 흡혈 광역기로 탑 등반",
+        "author": "고각",
+        "view_count": 179,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
