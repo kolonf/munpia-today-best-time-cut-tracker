@@ -480382,5 +480382,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-28T01:30:45.242056+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "633235",
+        "title": "절대자들에게 쉘터 임대하니 탑 공략이 쉬움",
+        "author": "글리세롤",
+        "view_count": 533,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "633443",
+        "title": "세계수 관리인을 해고했으면 광합성은 알아서 하세요",
+        "author": "간식용활자",
+        "view_count": 370,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630360",
+        "title": "헌터 아닌데 999강화 무기가 생겼다",
+        "author": "팟장",
+        "view_count": 205,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "635745",
+        "title": "퇴사 후 나만의 EX급 스킬로 돈이 복사됨",
+        "author": "아포크",
+        "view_count": 135,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632676",
+        "title": "부정선거 하셨으니 대한민국은 알아서 지키세요",
+        "author": "단군하부지",
+        "view_count": 89,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632504",
+        "title": "내 통장에 500억이 찍혀서 하고 싶은 거 다 합니다.",
+        "author": "특별한우주",
+        "view_count": 72,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "634109",
+        "title": "해고했으면 외계 침공은 알아서 막으세요",
+        "author": "르블랑",
+        "view_count": 56,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "634730",
+        "title": "선협에서 요리수선 시스템을 각성함",
+        "author": "태영(太影)",
+        "view_count": 48,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "637347",
+        "title": "핵심 기획 훔치고 해고했으니, 흥행은 제가 독식할게요",
+        "author": "풀leaf",
+        "view_count": 40,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632617",
+        "title": "선협에서 나만 대박 뽑기로 수선",
+        "author": "달토끼13호",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
