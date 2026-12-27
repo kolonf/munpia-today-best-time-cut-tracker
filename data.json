@@ -766847,5 +766847,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-27T23:36:54.053599+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629637",
+        "title": "퇴사한 PD한테 스타들이 몰려옴",
+        "author": "윤준모",
+        "view_count": 2849,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631285",
+        "title": "무림에 왔는데 아포칼립스가 시작됨",
+        "author": "금의행",
+        "view_count": 1522,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624824",
+        "title": "생방송 켰더니 놈들의 치부가 자막으로 뜬다",
+        "author": "무성(無聲)",
+        "view_count": 1011,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628312",
+        "title": "14조 졸부가 되었다.",
+        "author": "네레우스",
+        "view_count": 659,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635975",
+        "title": "미국 출장에서 터진 파워볼 35억 달러",
+        "author": "설소정",
+        "view_count": 477,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "623687",
+        "title": "해고하셨으니 아포칼립스는 알아서 막으세요",
+        "author": "아몬드리치",
+        "view_count": 392,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "629824",
+        "title": "K-대통령이 전 세계를 다 씹어먹음",
+        "author": "느린손",
+        "view_count": 322,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626843",
+        "title": "미래의 중고마켓으로 종말 요새 짓습니다",
+        "author": "검은작약",
+        "view_count": 243,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634926",
+        "title": "대한제국 황태자가 도쿄의 주인이 되었다",
+        "author": "Merkava",
+        "view_count": 200,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 199,
+        "novel_id": "625413",
+        "title": "잘린 날 로또 1등, 시골 할머니 점방부터 살립니다",
+        "author": "브루주아",
+        "view_count": 162,
+        "substituted": true
+      }
+    },
+    "ok": true
   }
 ]
