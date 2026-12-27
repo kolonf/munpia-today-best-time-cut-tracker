@@ -479998,5 +479998,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-27T12:30:46.351692+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631294",
+        "title": "미국 출장에서 터진 파워볼 35억 달러",
+        "author": "설소정",
+        "view_count": 566,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631328",
+        "title": "배신했으면 생존은 알아서 하세요 나는 공중 요새 있으니",
+        "author": "계란탁",
+        "view_count": 362,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "635975",
+        "title": "폐업한 날 초월문명을 상속받았다",
+        "author": "곰대리",
+        "view_count": 201,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "637696",
+        "title": "부정선거 하셨으니 대한민국은 알아서 지키세요",
+        "author": "단군하부지",
+        "view_count": 122,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "633732",
+        "title": "S급 헌터들이 나 없이는 공략을 못 함",
+        "author": "외길신사",
+        "view_count": 85,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "633165",
+        "title": "추방당했으니 버프는 이자까지 쳐서 회수할게요",
+        "author": "타인증",
+        "view_count": 69,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "635477",
+        "title": "선협에서 주식으로 수련을 날먹함",
+        "author": "도파미인",
+        "view_count": 57,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633327",
+        "title": "법무팀 대리를 해고하자 3000억 계약이 날아감",
+        "author": "산호먹는나",
+        "view_count": 48,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634833",
+        "title": "절대자들의 식탁에 불닭 라면을 올렸다",
+        "author": "모라칸",
+        "view_count": 37,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "아포칼립스 1년 뒤 로드뷰로 독식함",
+        "author": "초록뚜껑",
+        "view_count": 31,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
