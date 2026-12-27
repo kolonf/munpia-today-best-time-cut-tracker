@@ -767615,5 +767615,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-28T03:30:46.537503+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629637",
+        "title": "핵무장 하지말래서 메테오 각성합니다",
+        "author": "배추나무",
+        "view_count": 2979,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631285",
+        "title": "1982",
+        "author": "팥고당",
+        "view_count": 1768,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624824",
+        "title": "일본 연예계에 한국계 중졸을 풀었다",
+        "author": "빨간Bull",
+        "view_count": 1089,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "628312",
+        "title": "인조가 되었는데 남한산성이 너무 쉬움",
+        "author": "브루마블",
+        "view_count": 708,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631779",
+        "title": "해고된 단장에게 회장님이 어쩔 줄 몰라함",
+        "author": "시간순삭",
+        "view_count": 520,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "636783",
+        "title": "이혼 후 소꿉친구인 국민 여배우와 동거합니다",
+        "author": "신윤",
+        "view_count": 428,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631230",
+        "title": "K-대통령이 전 세계를 다 씹어먹음",
+        "author": "느린손",
+        "view_count": 351,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629191",
+        "title": "해고당한 백수 아빠가 인류 최강이라고?",
+        "author": "블루티풀",
+        "view_count": 297,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630092",
+        "title": "회귀한 아공간 능력자 밀수 금괴 얻어 재벌됨",
+        "author": "야바위꾼",
+        "view_count": 249,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "627417",
+        "title": "나를 무시하던 동네 전체를 1000억으로 통째로 샀다",
+        "author": "강그리니",
+        "view_count": 206,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
