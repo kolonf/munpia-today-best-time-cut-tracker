@@ -765503,5 +765503,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-27T17:01:07.992856+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623595",
+        "title": "해고당하고 EX급 무공서 제작 각성함",
+        "author": "자까떼껄룩",
+        "view_count": 2737,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "625605",
+        "title": "나태한 국선변호사의 분신술",
+        "author": "서칸더브이",
+        "view_count": 1468,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626278",
+        "title": "무림에 왔는데 아포칼립스가 시작됨",
+        "author": "금의행",
+        "view_count": 1102,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634553",
+        "title": "생방송 켰더니 놈들의 치부가 자막으로 뜬다",
+        "author": "무성(無聲)",
+        "view_count": 739,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "612852",
+        "title": "판타지 세계에 MSG를 풀었더니 귀족들이 줄을 섬",
+        "author": "르클레르",
+        "view_count": 539,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635907",
+        "title": "고졸 백수 월가를 뒤집다",
+        "author": "서사의정원",
+        "view_count": 431,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631756",
+        "title": "나를 잘라? 헬 난이도는 알아서 공략하세요",
+        "author": "준시최",
+        "view_count": 362,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "634138",
+        "title": "늙어서 해고당한 헌터들을 회춘시켰다",
+        "author": "귀농재벌",
+        "view_count": 306,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "625626",
+        "title": "3조 파워볼 당첨! 구단주로 신분상승",
+        "author": "웹소라디오",
+        "view_count": 240,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "619524",
+        "title": "신점을 너무 잘 봄",
+        "author": "벨노트",
+        "view_count": 182,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
