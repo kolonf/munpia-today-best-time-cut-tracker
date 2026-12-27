@@ -767999,5 +767999,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-28T05:00:48.909880+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629637",
+        "title": "퇴사한 PD한테 스타들이 몰려옴",
+        "author": "윤준모",
+        "view_count": 3079,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631285",
+        "title": "1982",
+        "author": "팥고당",
+        "view_count": 1794,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624824",
+        "title": "일본 연예계에 한국계 중졸을 풀었다",
+        "author": "빨간Bull",
+        "view_count": 1103,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "621679",
+        "title": "인조가 되었는데 남한산성이 너무 쉬움",
+        "author": "브루마블",
+        "view_count": 709,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631779",
+        "title": "운석 떨어졌는데 나 혼자 풀옵션 쉘터",
+        "author": "김태평",
+        "view_count": 538,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "617066",
+        "title": "배신했으면 생존은 알아서 하세요 나는 공중 요새 있으니",
+        "author": "계란탁",
+        "view_count": 439,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628868",
+        "title": "괴이회전",
+        "author": "다원.",
+        "view_count": 358,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633511",
+        "title": "누나는 걸그룹 남동생은 배우 나는 그냥 시민",
+        "author": "주맛사탕",
+        "view_count": 306,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "623641",
+        "title": "F급도 아닌 내가 탑의 모든 기록을 갈아치운다",
+        "author": "만렙화살",
+        "view_count": 258,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "622049",
+        "title": "회귀한 금감원 에이스가 엄마 곗돈 300만원으로 재벌됨",
+        "author": "반지하창문",
+        "view_count": 213,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
