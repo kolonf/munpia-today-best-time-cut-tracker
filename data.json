@@ -772511,5 +772511,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T03:00:50.955397+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623279",
+        "title": "추방당한 기사가 귀환을 거부함",
+        "author": "글택",
+        "view_count": 3193,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624128",
+        "title": "1982",
+        "author": "팥고당",
+        "view_count": 1721,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "631073",
+        "title": "아공간 들고 아포칼립스로 출근합니다",
+        "author": "더비트",
+        "view_count": 1060,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "624971",
+        "title": "마계의 도파민 중독자",
+        "author": "박제후",
+        "view_count": 736,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "633732",
+        "title": "FA대박 포수가 리그를 폭격함",
+        "author": "아카디아",
+        "view_count": 539,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630124",
+        "title": "선협의 과금전사가 되었다",
+        "author": "글호떡",
+        "view_count": 431,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "623364",
+        "title": "좀비 아포칼립스에서 나혼자 마법사임",
+        "author": "서해강",
+        "view_count": 361,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627757",
+        "title": "하루 알바하면 30년 경력이 생긴다",
+        "author": "BlackSwan.",
+        "view_count": 301,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634752",
+        "title": "뭐? 내 게임머니가 달러로 출금이 된다고?",
+        "author": "감다살이",
+        "view_count": 263,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "609865",
+        "title": "선협에서 전생 계승 시스템을 얻었다",
+        "author": "킹슬레이",
+        "view_count": 209,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
