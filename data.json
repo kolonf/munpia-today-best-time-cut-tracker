@@ -770207,5 +770207,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-28T15:37:12.564696+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "624793",
+        "title": "대홍수 D-30, 퇴역 군함을 해상 요새로 개조했다",
+        "author": "황금보리",
+        "view_count": 2441,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "630194",
+        "title": "선협에서 분신이 매일 늘어남",
+        "author": "골드별",
+        "view_count": 1406,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "628187",
+        "title": "회귀자 전용 억만장자 지침서",
+        "author": "HBF",
+        "view_count": 964,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634553",
+        "title": "경질당한 감독이 라이벌 구단을 인수함",
+        "author": "글로운",
+        "view_count": 731,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "619139",
+        "title": "월가의 전설, 알고 보니 무능한 김대리였다",
+        "author": "로디로디",
+        "view_count": 537,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "634236",
+        "title": "공약대로 했을 뿐인데 역대급 대통령이 됨",
+        "author": "연무(煙霧)",
+        "view_count": 457,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "623641",
+        "title": "아포칼립스에 나 혼자 무한 파밍",
+        "author": "자하산장",
+        "view_count": 381,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "609095",
+        "title": "갑자기 1조가 생겼다.",
+        "author": "말캉몰캉이",
+        "view_count": 323,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632184",
+        "title": "이혼 후 소꿉친구인 국민 여배우와 동거합니다",
+        "author": "신윤",
+        "view_count": 246,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "619524",
+        "title": "삼국지 : 여포의 외동딸을 임신시켰다",
+        "author": "히캣",
+        "view_count": 183,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
