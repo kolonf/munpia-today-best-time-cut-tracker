@@ -481822,5 +481822,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T05:30:49.314400+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "636722",
+        "title": "절대자들에게 쉘터 임대하니 탑 공략이 쉬움",
+        "author": "글리세롤",
+        "view_count": 691,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631787",
+        "title": "해고하셨잖아요 부적을 쓰려면 허락을 받으세요",
+        "author": "달놀이",
+        "view_count": 424,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633511",
+        "title": "로또 171억 당첨되고 퇴사했더니 미국주식이 돈 복사함",
+        "author": "진단서",
+        "view_count": 285,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "637696",
+        "title": "고등학교 중퇴가 돈이 너무 많음",
+        "author": "Ashmor",
+        "view_count": 132,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635737",
+        "title": "대출 3억 남기고 잘린 가장이 15년 전으로 돌아갔다",
+        "author": "강그리니",
+        "view_count": 103,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635193",
+        "title": "아포칼립스에서 1000조 지하철 쉘터를 얻었다",
+        "author": "기시감이",
+        "view_count": 76,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "637638",
+        "title": "귀환한 아빠가 너무 세다",
+        "author": "사바희",
+        "view_count": 64,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "635244",
+        "title": "해고하셨으니 제가 봉인하던 마왕은 풀어드릴게요",
+        "author": "까레",
+        "view_count": 57,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "637080",
+        "title": "무림맹주 막내아들의 회귀",
+        "author": "신두형",
+        "view_count": 51,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631628",
+        "title": "NBA에서 쿠데타 시작합니다",
+        "author": "미에크",
+        "view_count": 41,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
