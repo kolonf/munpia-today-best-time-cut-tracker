@@ -481726,5 +481726,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T05:00:51.831231+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "635975",
+        "title": "절대자들에게 쉘터 임대하니 탑 공략이 쉬움",
+        "author": "글리세롤",
+        "view_count": 679,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631787",
+        "title": "해고하셨잖아요 부적을 쓰려면 허락을 받으세요",
+        "author": "달놀이",
+        "view_count": 420,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "631569",
+        "title": "해고당한 백수 아빠가 인류 최강이라고?",
+        "author": "블루티풀",
+        "view_count": 271,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "637696",
+        "title": "폐업한 날 초월문명을 상속받았다",
+        "author": "곰대리",
+        "view_count": 128,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635737",
+        "title": "대출 3억 남기고 잘린 가장이 15년 전으로 돌아갔다",
+        "author": "강그리니",
+        "view_count": 100,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "636680",
+        "title": "물바다 아포칼립스의 잠수부",
+        "author": "슬리버",
+        "view_count": 74,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "636699",
+        "title": "절대 영역 캠핑카",
+        "author": "소리소",
+        "view_count": 63,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633445",
+        "title": "만년과장, SS급 검성이 되다",
+        "author": "흑호(黑虎)",
+        "view_count": 56,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "636537",
+        "title": "영수수선전",
+        "author": "정육면체",
+        "view_count": 49,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631628",
+        "title": "선협에서 내가 만든 영단 한 알에 수선자들이 줄을 선다",
+        "author": "휘융",
+        "view_count": 41,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
