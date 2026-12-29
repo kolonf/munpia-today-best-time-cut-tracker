@@ -482782,5 +482782,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T16:31:00.752747+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632944",
+        "title": "선협의 과금전사가 되었다",
+        "author": "글호떡",
+        "view_count": 603,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "635975",
+        "title": "놀고먹는 이사 해고하셨으면 EX급 스킬 반납하세요",
+        "author": "영리치",
+        "view_count": 350,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "635745",
+        "title": "아포칼립스에 내 무인도만 대박났다",
+        "author": "르블랑",
+        "view_count": 178,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "636373",
+        "title": "해고당한 F급 사령술사가 좀비 행성을 주움",
+        "author": "버터맛팝콘",
+        "view_count": 123,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632409",
+        "title": "선협에서 나만 대박 뽑기로 수선",
+        "author": "달토끼13호",
+        "view_count": 95,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635629",
+        "title": "추방하길래 궤도폭격 장사합니다",
+        "author": "초록뚜껑",
+        "view_count": 76,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "635736",
+        "title": "아기 용이랑 놀기만 했는데 헌터계가 벌벌 떰",
+        "author": "바바루",
+        "view_count": 65,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "635752",
+        "title": "죽은 놈이 돈맛을 제대로 봤다",
+        "author": "다물랑",
+        "view_count": 50,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "631938",
+        "title": "9조재벌가 여성CEO와 옥탑방에서 동거합니다",
+        "author": "탄마",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "636722",
+        "title": "텍사스 깡촌 마을을 통째로 상속 받았다",
+        "author": "애플비니거",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
