@@ -775871,5 +775871,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T19:31:07.239724+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632617",
+        "title": "추방당한 북부 대공이 너무 강함",
+        "author": "가좌",
+        "view_count": 3119,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "612586",
+        "title": "장인어른이 여포인 줄 몰랐다",
+        "author": "도파민약국",
+        "view_count": 1602,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "617148",
+        "title": "방구석 전능의 힐러가 되었다",
+        "author": "성공할",
+        "view_count": 1092,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "619801",
+        "title": "1802, 미합중국의 군수재벌이 되었다",
+        "author": "I알자스I",
+        "view_count": 735,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632870",
+        "title": "괴이회전",
+        "author": "다원.",
+        "view_count": 579,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "636783",
+        "title": "해고 후 재앙급 흡혈 광역기로 탑 등반",
+        "author": "고각",
+        "view_count": 493,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630124",
+        "title": "해고하셨으니 영물들은 독점할게요.",
+        "author": "제로필터",
+        "view_count": 382,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628868",
+        "title": "아무것도 안 했는데 자기들끼리 자빠짐",
+        "author": "일단웃어",
+        "view_count": 292,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629655",
+        "title": "로또 14억으로 호주 과수원 샀더니 놀기만 해도 대박남",
+        "author": "챠슈",
+        "view_count": 245,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629418",
+        "title": "핵잠수함 결함이 보이는 용접 반장을 해고함",
+        "author": "가을여울",
+        "view_count": 189,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
