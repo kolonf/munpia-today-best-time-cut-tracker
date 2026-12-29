@@ -483646,5 +483646,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-30T06:30:47.160816+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "636722",
+        "title": "절대자들에게 쉘터 임대하니 탑 공략이 쉬움",
+        "author": "글리세롤",
+        "view_count": 743,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "632765",
+        "title": "주둔비 내라길래 스켈레톤 10만마리 철수 시킵니다.",
+        "author": "기영수",
+        "view_count": 386,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "632870",
+        "title": "로또 171억 당첨되고 퇴사했더니 미국주식이 돈 복사함",
+        "author": "진단서",
+        "view_count": 298,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "635629",
+        "title": "고등학교 중퇴가 돈이 너무 많음",
+        "author": "Ashmor",
+        "view_count": 130,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635218",
+        "title": "총대 메줬는데 해고했으니, 그냥 다 죽일게요",
+        "author": "뭉낑깡",
+        "view_count": 101,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635729",
+        "title": "폐공장 떠안았더니 순금과 희귀금속이 쏟아진다",
+        "author": "말랑제이",
+        "view_count": 83,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "637019",
+        "title": "물바다 아포칼립스의 잠수부",
+        "author": "슬리버",
+        "view_count": 71,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632409",
+        "title": "핵우산 치우길래 북핵 120기 압수합니다",
+        "author": "이소파",
+        "view_count": 59,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634010",
+        "title": "절세무공이 뭔데요? 이건 장작패기인데요.",
+        "author": "빵자아빠",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "633619",
+        "title": "권고사직 시켰으면 심연은 알아서 막으세요",
+        "author": "엘루아.",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
