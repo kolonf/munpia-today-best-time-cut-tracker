@@ -483166,5 +483166,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T23:00:58.887287+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632870",
+        "title": "국가에 버림받은 S급 헌터는 포탑으로 나라를 세움",
+        "author": "시공전사",
+        "view_count": 620,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "632745",
+        "title": "폐업한 날 초월문명을 상속받았다",
+        "author": "곰대리",
+        "view_count": 338,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633226",
+        "title": "내가 탈퇴하자 길드 랭킹이 1위에서 387위로 떨어졌다",
+        "author": "어른호박",
+        "view_count": 193,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "635629",
+        "title": "고등학교 중퇴가 돈이 너무 많음",
+        "author": "Ashmor",
+        "view_count": 108,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "636283",
+        "title": "암을 정복한 천재의사가 회귀했다",
+        "author": "홈스탠바이",
+        "view_count": 80,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "637080",
+        "title": "아포칼립스에서 1000조 지하철 쉘터를 얻었다",
+        "author": "기시감이",
+        "view_count": 65,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "637924",
+        "title": "티 안나게 고쳐드렸는데 무능이라길래 고향에 내려왔습니다",
+        "author": "콩프스키",
+        "view_count": 57,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631502",
+        "title": "핵우산 치우길래 북핵 120기 압수합니다",
+        "author": "이소파",
+        "view_count": 46,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634887",
+        "title": "동생들의 재능이 애매하지 않음",
+        "author": "민땡",
+        "view_count": 40,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632066",
+        "title": "국가 몰래 1000조 폐광을 돌림",
+        "author": "고당",
+        "view_count": 32,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
