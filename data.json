@@ -774719,5 +774719,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T14:00:54.403629+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "623595",
+        "title": "추방당한 북부 대공이 너무 강함",
+        "author": "가좌",
+        "view_count": 2624,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622860",
+        "title": "퇴사한 PD한테 스타들이 몰려옴",
+        "author": "윤준모",
+        "view_count": 1234,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "635975",
+        "title": "해고된 단장에게 회장님이 어쩔 줄 몰라함",
+        "author": "시간순삭",
+        "view_count": 898,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "631294",
+        "title": "회귀하고 부자아빠가 되었다",
+        "author": "예성",
+        "view_count": 700,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632973",
+        "title": "나를 해고한 회사의 4조짜리 기술을 독점함",
+        "author": "또녜",
+        "view_count": 555,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630197",
+        "title": "생방송 켰더니 놈들의 치부가 자막으로 뜬다",
+        "author": "무성(無聲)",
+        "view_count": 480,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "634752",
+        "title": "아포칼립스에 나 혼자 무한 파밍",
+        "author": "자하산장",
+        "view_count": 389,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627439",
+        "title": "버림받았으니 모든 걸 회수하겠습니다",
+        "author": "심연으로",
+        "view_count": 322,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630124",
+        "title": "아무것도 안 했는데 자기들끼리 자빠짐",
+        "author": "일단웃어",
+        "view_count": 246,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "623927",
+        "title": "전생을 각성한 북부 대공이 인벤토리를 숨김",
+        "author": "오브더",
+        "view_count": 202,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
