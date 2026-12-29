@@ -774815,5 +774815,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T14:30:45.717292+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629540",
+        "title": "특수요원이 미국 깡촌에 집 샀더니 대박남",
+        "author": "글빚",
+        "view_count": 2570,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "632617",
+        "title": "가족과 힐링했더니 돈이 쌓인다",
+        "author": "방탄커피",
+        "view_count": 1289,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633443",
+        "title": "길드에서 쫓겨났는데 중력 조작을 각성함",
+        "author": "신시우",
+        "view_count": 966,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "624128",
+        "title": "나 혼자만 특이점",
+        "author": "율담",
+        "view_count": 739,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632973",
+        "title": "선협의 과금전사가 되었다",
+        "author": "글호떡",
+        "view_count": 582,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628189",
+        "title": "울며 빌며 매달리셔도 퇴마사는 이미 미국 갔습니다",
+        "author": "진소화",
+        "view_count": 476,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "633511",
+        "title": "탑의 공략 대상이 너무 강함",
+        "author": "주창범",
+        "view_count": 392,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632184",
+        "title": "이혼당한 농사꾼 회귀 후 돈을 쓸어담음",
+        "author": "독산유리알",
+        "view_count": 324,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 179,
+        "novel_id": "624937",
+        "title": "S급 또라이들이 내 말만 듣는 줄 모르고 해고당함",
+        "author": "짙은",
+        "view_count": 269,
+        "substituted": true
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 199,
+        "novel_id": "623927",
+        "title": "회귀자 전용 억만장자 지침서",
+        "author": "HBF",
+        "view_count": 199,
+        "substituted": true
+      }
+    },
+    "ok": true
   }
 ]
