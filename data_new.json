@@ -482590,5 +482590,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T13:30:46.026473+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632617",
+        "title": "지구로 귀환했는데 제국이 딸려왔다",
+        "author": "착둥",
+        "view_count": 671,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "634719",
+        "title": "울며 빌며 매달리셔도 퇴마사는 이미 미국 갔습니다",
+        "author": "진소화",
+        "view_count": 432,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633341",
+        "title": "이혼 후 소꿉친구인 국민 여배우와 동거합니다",
+        "author": "신윤",
+        "view_count": 207,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634951",
+        "title": "해고당한 제약회사 연구원이 전생의 영약 제조법을 각성함",
+        "author": "레테라투",
+        "view_count": 122,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "636373",
+        "title": "득점왕이 04-05 EPL부터 다시 시작함",
+        "author": "숨셧",
+        "view_count": 89,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "637638",
+        "title": "회귀한 4번타자가 리그를 다 해먹음",
+        "author": "검은은하",
+        "view_count": 75,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "632732",
+        "title": "해고당한 후 전능의 감정안을 얻었다",
+        "author": "긍정적마음",
+        "view_count": 63,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630092",
+        "title": "절대자들의 식탁에 불닭 라면을 올렸더니 탑 등반이 쉽다",
+        "author": "모라칸",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "635287",
+        "title": "9조재벌가 여성CEO와 옥탑방에서 동거합니다",
+        "author": "탄마",
+        "view_count": 40,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632773",
+        "title": "알아서 하라길래 대통령이 독재를 안 숨김!",
+        "author": "번민",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
