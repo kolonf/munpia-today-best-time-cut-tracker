@@ -482206,5 +482206,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T09:00:59.099115+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "633987",
+        "title": "국가에 버림받은 S급 헌터는 포탑으로 나라를 세움",
+        "author": "시공전사",
+        "view_count": 687,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "632745",
+        "title": "남부대공의 서자는 재앙급 무신이었다",
+        "author": "김판",
+        "view_count": 414,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "635289",
+        "title": "방출당한 센터는 NBA 천재 슈터가 되었다",
+        "author": "LUCA™",
+        "view_count": 295,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "635106",
+        "title": "S급 헌터들이 나 없이는 공략을 못 함",
+        "author": "외길신사",
+        "view_count": 129,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635204",
+        "title": "해고당한 F급 사령술사가 좀비 행성을 주움",
+        "author": "버터맛팝콘",
+        "view_count": 98,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "636034",
+        "title": "빙하기 아포칼립스인데 나만 반팔 입음",
+        "author": "육개장.",
+        "view_count": 76,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "637638",
+        "title": "치트키 12개 들고 선협에서 거대종문 만듭니다",
+        "author": "탈각수선자",
+        "view_count": 66,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633357",
+        "title": "해고당한 날 파워볼에 당첨됐다",
+        "author": "이구공",
+        "view_count": 60,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "632874",
+        "title": "국가 몰래 1000조 폐광을 돌림",
+        "author": "고당",
+        "view_count": 51,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631285",
+        "title": "좌천된 사무관이 5조로 미국 범죄도시를 갈아엎음",
+        "author": "덴마크장인",
+        "view_count": 40,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
