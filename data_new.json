@@ -482494,5 +482494,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T11:31:00.029710+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "636783",
+        "title": "해고 후 재앙급 흡혈 광역기로 탑 등반",
+        "author": "고각",
+        "view_count": 730,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626353",
+        "title": "로또 171억 당첨되고 퇴사했더니 미국주식이 돈 복사함",
+        "author": "진단서",
+        "view_count": 430,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "635662",
+        "title": "해고하셨으니 영물들은 독점할게요.",
+        "author": "제로필터",
+        "view_count": 247,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "635422",
+        "title": "해고당하고 F급 포식자로 재각성 했으니 다들 뒤졌어요",
+        "author": "원마운트힐",
+        "view_count": 134,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635511",
+        "title": "이혼 후 소꿉친구인 국민 여배우와 동거합니다",
+        "author": "신윤",
+        "view_count": 99,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "636662",
+        "title": "귀환한 아빠가 너무 세다",
+        "author": "사바희",
+        "view_count": 77,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "636757",
+        "title": "파면당한 장교가 전쟁을 잘함.",
+        "author": "뿌링틀",
+        "view_count": 67,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632732",
+        "title": "동생들의 재능이 애매하지 않음",
+        "author": "민땡",
+        "view_count": 59,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634010",
+        "title": "F급 점술사인데 S급 헌터 팀장이 왜 쫓아다니죠?",
+        "author": "솔레스",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631250",
+        "title": "해고된 날, S급 스킬부터 압류했다",
+        "author": "고당",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
