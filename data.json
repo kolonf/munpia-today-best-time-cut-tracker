@@ -776639,5 +776639,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T23:30:47.105722+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "630249",
+        "title": "추방당한 기사가 귀환을 거부함",
+        "author": "글택",
+        "view_count": 2754,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624128",
+        "title": "앞마당에 세계수를 심었다",
+        "author": "초선택자",
+        "view_count": 1610,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624963",
+        "title": "선협에서 전생 계승 시스템을 얻었다",
+        "author": "킹슬레이",
+        "view_count": 860,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626398",
+        "title": "아포칼립스에서 나 혼자만 돈을 쓴다",
+        "author": "아아연하게",
+        "view_count": 660,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "627955",
+        "title": "지구로 귀환했는데 제국이 딸려왔다",
+        "author": "착둥",
+        "view_count": 486,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631562",
+        "title": "시골에서 돈 걱정 없이 소소하게 힐링합니다",
+        "author": "95스피릿",
+        "view_count": 395,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "623364",
+        "title": "신점을 너무 잘 봄",
+        "author": "벨노트",
+        "view_count": 315,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630244",
+        "title": "인조가 되었는데 남한산성이 너무 쉬움",
+        "author": "브루마블",
+        "view_count": 246,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "630373",
+        "title": "평양 증발시킨 외계함선의 주인이 되었다!",
+        "author": "LunStellar",
+        "view_count": 205,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625413",
+        "title": "해고당한 PD가 힐링하려고 산 세트장이 자꾸 잘 됨",
+        "author": "전능원",
+        "view_count": 163,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
