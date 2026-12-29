@@ -775391,5 +775391,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T17:30:50.782109+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629742",
+        "title": "내 소소한 취미가 돈이 됨",
+        "author": "후추발바닥",
+        "view_count": 3099,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "625605",
+        "title": "날 버린 톱스타들의 재능을 회수했다",
+        "author": "버드와칭",
+        "view_count": 1604,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "623269",
+        "title": "내가 탈퇴하자 길드 랭킹이 1위에서 387위로 떨어졌다",
+        "author": "어른호박",
+        "view_count": 1100,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627710",
+        "title": "미국 1억 수술, 난 5만원 받음",
+        "author": "슬리입",
+        "view_count": 751,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "630197",
+        "title": "무림맹 군사, 첩보 요원이 되다",
+        "author": "예린채린",
+        "view_count": 594,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "634719",
+        "title": "해고 당한 셰프가 미국에서 장사를 잘함",
+        "author": "건쇼",
+        "view_count": 507,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "632147",
+        "title": "주식 대박날 줄 모르고 해고에 이혼당하고 버림받음",
+        "author": "늬파랑",
+        "view_count": 397,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633235",
+        "title": "해고당한 날 이혼통보 받았으니 회사는 알아서 키우세요",
+        "author": "동화구연가",
+        "view_count": 319,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "635422",
+        "title": "아포칼립스에서 나만 답이 보임",
+        "author": "강철민",
+        "view_count": 257,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "622049",
+        "title": "할아버지가 남긴 땅문서가 전부 개발 예정지",
+        "author": "과치감사",
+        "view_count": 203,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
