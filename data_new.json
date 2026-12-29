@@ -483454,5 +483454,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-30T02:00:57.300735+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "633732",
+        "title": "해고 후 재앙급 흡혈 광역기로 탑 등반",
+        "author": "고각",
+        "view_count": 643,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "636373",
+        "title": "할아버지가 남긴 땅문서가 전부 개발 예정지",
+        "author": "과치감사",
+        "view_count": 333,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633327",
+        "title": "선협에서 전생 계승 시스템을 얻었다",
+        "author": "킹슬레이",
+        "view_count": 215,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634809",
+        "title": "1조 파워볼 두 번 당첨되니 인생이 너무 쉬움",
+        "author": "그레이c",
+        "view_count": 115,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "633699",
+        "title": "은퇴 후 야구 아카데미를 차렸다",
+        "author": "비상물약",
+        "view_count": 89,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "634475",
+        "title": "해고당한 짐꾼은 100층 공략의 핵심입니다",
+        "author": "원동",
+        "view_count": 73,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "637924",
+        "title": "이혼했으니 선거는 알아서 치르세요.",
+        "author": "아레직",
+        "view_count": 61,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632874",
+        "title": "먹고살려다 우주함대를 만들었다",
+        "author": "코이네",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634010",
+        "title": "NBA 스타들의 악몽이 되었다",
+        "author": "미에크",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "633619",
+        "title": "해고당한 게임디렉터가, 업계 최고 거물이 된다고?",
+        "author": "풀leaf",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
