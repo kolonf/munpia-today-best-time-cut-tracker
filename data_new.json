@@ -483358,5 +483358,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-30T01:00:55.033155+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "633732",
+        "title": "운석 떨어졌는데 나 혼자 풀옵션 쉘터",
+        "author": "김태평",
+        "view_count": 563,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "635575",
+        "title": "할아버지가 남긴 땅문서가 전부 개발 예정지",
+        "author": "과치감사",
+        "view_count": 319,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633341",
+        "title": "정치를 하랬더니 중국을 너무 잘팸",
+        "author": "도파민딜러",
+        "view_count": 183,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634809",
+        "title": "알바비 못 준대서 비트코인 캤습니다",
+        "author": "쓰리캣",
+        "view_count": 103,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "633699",
+        "title": "추방당했으니 버프는 이자까지 쳐서 회수할게요",
+        "author": "타인증",
+        "view_count": 81,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "634475",
+        "title": "1910 트윈한국",
+        "author": "적운창",
+        "view_count": 67,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "637650",
+        "title": "귀환한 아빠가 너무 세다",
+        "author": "사바희",
+        "view_count": 56,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631502",
+        "title": "선협에서 도파민 중독자가 천기를 조작함",
+        "author": "도파미인",
+        "view_count": 45,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634265",
+        "title": "해고당했는데 아내가 너무 좋아함",
+        "author": "최강이",
+        "view_count": 39,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "633619",
+        "title": "아포칼립스에서 네크로맨서가 집을 살림",
+        "author": "멍멍킴",
+        "view_count": 32,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
