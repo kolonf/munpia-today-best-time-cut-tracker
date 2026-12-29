@@ -775103,5 +775103,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-29T16:01:15.088375+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629540",
+        "title": "특수요원이 미국 깡촌에 집 샀더니 대박남",
+        "author": "글빚",
+        "view_count": 2616,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "622860",
+        "title": "위장 결혼한 아내가 10조 재벌 상속녀",
+        "author": "뒷자리",
+        "view_count": 1371,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "630897",
+        "title": "전생을 각성한 북부 대공이 인벤토리를 숨김",
+        "author": "오브더",
+        "view_count": 969,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "633207",
+        "title": "막장 재벌 드라마의 데릴사위로 빙의했다",
+        "author": "연함™",
+        "view_count": 748,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "630602",
+        "title": "뭐? 내 게임머니가 달러로 출금이 된다고?",
+        "author": "감다살이",
+        "view_count": 570,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "624106",
+        "title": "빙의 후 안부낙도했더니 불충인사",
+        "author": "Money뭐니",
+        "view_count": 475,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 139,
+        "novel_id": "623835",
+        "title": "고졸 백수 월가를 뒤집다",
+        "author": "서사의정원",
+        "view_count": 394,
+        "substituted": true
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "635575",
+        "title": "삼국지 : 원소가 병권 뺏는다길래 유비한테 갑니다",
+        "author": "산타클라스",
+        "view_count": 304,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "621323",
+        "title": "해고했으니 EX급 쉘터는 회수합니다",
+        "author": "말랑제이",
+        "view_count": 250,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "623927",
+        "title": "대한제국 황태자가 도쿄의 주인이 되었다",
+        "author": "Merkava",
+        "view_count": 185,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
