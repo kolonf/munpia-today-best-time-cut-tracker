@@ -778847,5 +778847,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-30T10:01:04.360709+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627509",
+        "title": "삼국지, 나 혼자 무력 255로 시작한다!",
+        "author": "최선을다해",
+        "view_count": 3147,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "618409",
+        "title": "아포칼립스에서 나 혼자만 돈을 쓴다",
+        "author": "아아연하게",
+        "view_count": 1729,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "619139",
+        "title": "생방송 켰더니 놈들의 치부가 자막으로 뜬다",
+        "author": "무성(無聲)",
+        "view_count": 984,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626442",
+        "title": "지구로 귀환했는데 제국이 딸려왔다",
+        "author": "착둥",
+        "view_count": 739,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "626590",
+        "title": "진주만 하루 전, 태평양함대 사령관이 되었다",
+        "author": "햄버그",
+        "view_count": 527,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628021",
+        "title": "이게 왜 고물임? 신화급 헌터 장비인데",
+        "author": "사골수제비",
+        "view_count": 434,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "624106",
+        "title": "러시아 제국의 성자가 되었다",
+        "author": "빅타이거",
+        "view_count": 379,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "626598",
+        "title": "웃기고 멋진 놈, 강자강이 돌아왔다.",
+        "author": "통조림9호",
+        "view_count": 319,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "635682",
+        "title": "방출당한 매니저가 톱스타만 골라 키움",
+        "author": "TQX",
+        "view_count": 258,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629540",
+        "title": "버림받은 E급 짐꾼, 회귀해 최초를 독식함",
+        "author": "기세(氣勢)",
+        "view_count": 193,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
