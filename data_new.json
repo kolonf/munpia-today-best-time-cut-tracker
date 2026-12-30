@@ -484030,5 +484030,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-30T14:30:45.858546+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "634933",
+        "title": "막장 재벌 드라마의 데릴사위로 빙의했다",
+        "author": "연함™",
+        "view_count": 814,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "631782",
+        "title": "전업주부 아빠에게 1조가 생겼다",
+        "author": "김동휘",
+        "view_count": 414,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633136",
+        "title": "해고당하고 F급 포식자로 재각성 했으니 다들 뒤졌어요",
+        "author": "원마운트힐",
+        "view_count": 197,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "633751",
+        "title": "총대 메줬는데 해고했으니, 그냥 다 죽일게요",
+        "author": "뭉낑깡",
+        "view_count": 130,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635729",
+        "title": "회귀한 4번타자가 리그를 다 해먹음",
+        "author": "검은은하",
+        "view_count": 97,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "637910",
+        "title": "필요없다길래 퇴사하고 재각성했더니 다시 출근하라 난리임",
+        "author": "루리용",
+        "view_count": 75,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "637201",
+        "title": "폐공장 떠안았더니 순금과 희귀금속이 쏟아진다",
+        "author": "말랑제이",
+        "view_count": 60,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "636664",
+        "title": "해고했으니 음원차트 1위는 알아서 지키세요",
+        "author": "나다인",
+        "view_count": 49,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627904",
+        "title": "해고됐는데 내 건물만 아포칼립스에서 안전함",
+        "author": "쿤페",
+        "view_count": 41,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "636722",
+        "title": "재벌집 막내손자가 돈이 많음",
+        "author": "페르세르크",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
