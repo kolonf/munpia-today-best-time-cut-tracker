@@ -484606,5 +484606,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-31T05:30:44.845067+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631782",
+        "title": "지구로 귀환했는데 제국이 딸려왔다",
+        "author": "착둥",
+        "view_count": 717,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "634719",
+        "title": "S급 또라이들이 내 말만 듣는 줄 모르고 해고당함",
+        "author": "짙은",
+        "view_count": 397,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "636230",
+        "title": "해고하셨으니 영물들은 독점할게요.",
+        "author": "제로필터",
+        "view_count": 215,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "637590",
+        "title": "1조 파워볼 두 번 당첨되니 인생이 너무 쉬움",
+        "author": "그레이c",
+        "view_count": 135,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635535",
+        "title": "삼국지 : 미방인데 관우가 안 죽여 준다",
+        "author": "갈색쥐",
+        "view_count": 102,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "636376",
+        "title": "추방했으니 지구는 알아서 지키세요",
+        "author": "노란안경",
+        "view_count": 88,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "636662",
+        "title": "해고당한 동물 사육사에게 거물들이 집착함",
+        "author": "이스트우드",
+        "view_count": 70,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "634858",
+        "title": "해고했으니 명품은 알아서 구하세요",
+        "author": "정맛도리",
+        "view_count": 57,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "637477",
+        "title": "치명타 데미지 1,000,000배인데 해고당함",
+        "author": "글쓰는벌레",
+        "view_count": 47,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "633619",
+        "title": "해고됐는데 내 건물만 아포칼립스에서 안전함",
+        "author": "쿤페",
+        "view_count": 38,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
