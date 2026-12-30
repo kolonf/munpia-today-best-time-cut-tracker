@@ -783167,5 +783167,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-31T07:00:50.969381+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632505",
+        "title": "이혼 다음 날 파워볼 당첨됨",
+        "author": "필봉팔",
+        "view_count": 2594,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "630897",
+        "title": "막장 재벌 드라마의 데릴사위로 빙의했다",
+        "author": "연함™",
+        "view_count": 1704,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "635975",
+        "title": "경질당한 감독이 라이벌 구단을 인수함",
+        "author": "글로운",
+        "view_count": 985,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626398",
+        "title": "한국 S급 헌터 다 빼돌려놓고 지원 요청이요?",
+        "author": "제로조아",
+        "view_count": 718,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632420",
+        "title": "남부대공으로 전생했는데 북부대공이 너무 싫다",
+        "author": "글기린",
+        "view_count": 564,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "629824",
+        "title": "남부대공의 서자는 재앙급 무신이었다",
+        "author": "김판",
+        "view_count": 431,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "630907",
+        "title": "해고했으니 탑 귀환은 알아서 하세요",
+        "author": "동시",
+        "view_count": 376,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "623105",
+        "title": "웃기고 멋진 놈, 강자강이 돌아왔다.",
+        "author": "통조림9호",
+        "view_count": 315,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629068",
+        "title": "회귀한 아공간 능력자 밀수 금괴 얻어 재벌됨",
+        "author": "야바위꾼",
+        "view_count": 263,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 199,
+        "novel_id": "624793",
+        "title": "해고하셨잖아요 부적을 쓰려면 허락을 받으세요",
+        "author": "달놀이",
+        "view_count": 203,
+        "substituted": true
+      }
+    },
+    "ok": true
   }
 ]
