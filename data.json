@@ -782783,5 +782783,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-31T05:30:45.004729+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632505",
+        "title": "이혼 다음 날 파워볼 당첨됨",
+        "author": "필봉팔",
+        "view_count": 2548,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "634816",
+        "title": "미니홈피 만들었더니 전세계가 중독됨",
+        "author": "Guybrush",
+        "view_count": 1761,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "634898",
+        "title": "국가에 버림받은 S급 헌터는 포탑으로 나라를 세움",
+        "author": "시공전사",
+        "view_count": 966,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "636373",
+        "title": "해고된 단장에게 회장님이 어쩔 줄 몰라함",
+        "author": "시간순삭",
+        "view_count": 696,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632420",
+        "title": "남부대공으로 전생했는데 북부대공이 너무 싫다",
+        "author": "글기린",
+        "view_count": 556,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "629824",
+        "title": "해고당한 날 이혼통보 받았으니 회사는 알아서 키우세요",
+        "author": "동화구연가",
+        "view_count": 424,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626232",
+        "title": "천재 진법사를 파문했더니 종문이 망함",
+        "author": "신화필",
+        "view_count": 368,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "629191",
+        "title": "해고당하고 이혼했는데 비트코인 발견해서 농사로 힐링함",
+        "author": "해고힐링맨",
+        "view_count": 317,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "629068",
+        "title": "회귀한 아공간 능력자 밀수 금괴 얻어 재벌됨",
+        "author": "야바위꾼",
+        "view_count": 258,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "624793",
+        "title": "탑의 공략 대상이 너무 강함",
+        "author": "주창범",
+        "view_count": 198,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
