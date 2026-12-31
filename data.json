@@ -783935,5 +783935,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-31T11:00:50.075574+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "625595",
+        "title": "이혼 다음 날 파워볼 당첨됨",
+        "author": "필봉팔",
+        "view_count": 2923,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626910",
+        "title": "일본 연예계에 한국계 중졸을 풀었다",
+        "author": "빨간Bull",
+        "view_count": 1454,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "624988",
+        "title": "해고하셨으니 제가 준 재능은 회수할게요",
+        "author": "재귀개선",
+        "view_count": 879,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634553",
+        "title": "진주만 하루 전, 태평양함대 사령관이 되었다",
+        "author": "햄버그",
+        "view_count": 658,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631744",
+        "title": "쫓아냈으니 쉘터는 알아서 지키세요",
+        "author": "[이태화]",
+        "view_count": 504,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "634613",
+        "title": "로또 171억 당첨되고 퇴사했더니 미국주식이 돈 복사함",
+        "author": "진단서",
+        "view_count": 411,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "634752",
+        "title": "멸망에서 나만 예외라 동물들이랑 힐링 여행함",
+        "author": "마에스토소",
+        "view_count": 351,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630244",
+        "title": "아공간 들고 아포칼립스로 출근합니다",
+        "author": "더비트",
+        "view_count": 286,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 179,
+        "novel_id": "620781",
+        "title": "해고당하고 탑 싹쓸이",
+        "author": "설파雪波",
+        "view_count": 226,
+        "substituted": true
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "624793",
+        "title": "비트코인 1조 찍고 퇴사 후 아내와 힐링합니다",
+        "author": "두유맛커피",
+        "view_count": 180,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
