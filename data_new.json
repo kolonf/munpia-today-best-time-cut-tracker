@@ -484798,5 +484798,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-31T10:00:57.518086+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "637565",
+        "title": "지구로 귀환했는데 제국이 딸려왔다",
+        "author": "착둥",
+        "view_count": 815,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "636230",
+        "title": "퇴사 후 나만의 EX급 스킬로 돈이 복사됨",
+        "author": "아포크",
+        "view_count": 394,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "635161",
+        "title": "폐업한 날 초월문명을 상속받았다",
+        "author": "곰대리",
+        "view_count": 186,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "636940",
+        "title": "해고했으니 로봇당 4달러!",
+        "author": "레드초콜릿",
+        "view_count": 125,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "636549",
+        "title": "회귀한 4번타자가 리그를 다 해먹음",
+        "author": "검은은하",
+        "view_count": 99,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635445",
+        "title": "백수가 취미로 돈을 너무 잘범",
+        "author": "나비와벌",
+        "view_count": 81,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "638545",
+        "title": "재벌집 막내손자가 돈이 많음",
+        "author": "페르세르크",
+        "view_count": 64,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "635610",
+        "title": "해고당하고 F급 포식자로 재각성 했으니 다들 뒤졌어요",
+        "author": "원마운트힐",
+        "view_count": 54,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "636798",
+        "title": "해고당했는데 아내가 너무 좋아함",
+        "author": "최강이",
+        "view_count": 44,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631250",
+        "title": "돌싱특집 나갔더니 인생이 터졌다",
+        "author": "혜인태",
+        "view_count": 37,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
