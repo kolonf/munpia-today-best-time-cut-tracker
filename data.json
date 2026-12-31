@@ -784223,5 +784223,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-31T12:01:07.941479+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627347",
+        "title": "알아서 지키라길래 그냥 은퇴합니다",
+        "author": "오천자",
+        "view_count": 2647,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626924",
+        "title": "이탈리아로 귀농했더니 거물들이 매달림",
+        "author": "뜨끈아이스",
+        "view_count": 1318,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "631756",
+        "title": "이혼 후 잭팟이 멈추지 않는다",
+        "author": "레테라투",
+        "view_count": 854,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634553",
+        "title": "인조가 되었는데 남한산성이 너무 쉬움",
+        "author": "브루마블",
+        "view_count": 677,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631744",
+        "title": "선협에서 나만 기연이 보임",
+        "author": "진백양",
+        "view_count": 518,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628474",
+        "title": "미국 1억 수술, 난 5만원 받음",
+        "author": "슬리입",
+        "view_count": 431,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 139,
+        "novel_id": "627062",
+        "title": "해고했으니 999성급 쉘터는 회수할게요",
+        "author": "심흔",
+        "view_count": 364,
+        "substituted": true
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631424",
+        "title": "나 혼자만 특이점",
+        "author": "율담",
+        "view_count": 299,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "618179",
+        "title": "이혼당한 농사꾼 회귀 후 돈을 쓸어담음",
+        "author": "독산유리알",
+        "view_count": 234,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "623927",
+        "title": "딸만 키웠는데 천하제일인이 되었다",
+        "author": "글럼프",
+        "view_count": 181,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
