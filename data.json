@@ -786623,5 +786623,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-01T00:00:50.901948+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632505",
+        "title": "이혼 다음 날 파워볼 당첨됨",
+        "author": "필봉팔",
+        "view_count": 2406,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "630897",
+        "title": "EX급 드래곤의 유산을 얻었다",
+        "author": "고독한아재",
+        "view_count": 1396,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "634898",
+        "title": "재능 농사로 만든 스킬 팝니다",
+        "author": "곰산타",
+        "view_count": 896,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626398",
+        "title": "지구로 귀환했는데 제국이 딸려왔다",
+        "author": "착둥",
+        "view_count": 651,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632641",
+        "title": "남부대공으로 전생했는데 북부대공이 너무 싫다",
+        "author": "글기린",
+        "view_count": 464,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "629655",
+        "title": "해고당한 날 이혼통보 받았으니 회사는 알아서 키우세요",
+        "author": "동화구연가",
+        "view_count": 383,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "634719",
+        "title": "해고했으니 탑 귀환은 알아서 하세요",
+        "author": "동시",
+        "view_count": 313,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "628275",
+        "title": "아포칼립스 나 혼자만 5성급 쉘터",
+        "author": "86호",
+        "view_count": 261,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626353",
+        "title": "비트코인 1조 찍고 퇴사 후 아내와 힐링합니다",
+        "author": "두유맛커피",
+        "view_count": 207,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "624793",
+        "title": "대한민국을 해고하겠습니다",
+        "author": "마지막검사",
+        "view_count": 160,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
