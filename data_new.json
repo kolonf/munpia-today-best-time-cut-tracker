@@ -485566,5 +485566,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-31T20:31:01.971558+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "637565",
+        "title": "국가에 버림받은 S급 헌터는 포탑으로 나라를 세움",
+        "author": "시공전사",
+        "view_count": 756,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "635610",
+        "title": "해고당하고 탑 싹쓸이",
+        "author": "설파雪波",
+        "view_count": 357,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "635289",
+        "title": "핵쏘고 시작하는 회귀자 대통령",
+        "author": "방구석용사",
+        "view_count": 208,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634809",
+        "title": "좌천된 사무관이 5조로 미국 범죄도시를 갈아엎음",
+        "author": "덴마크장인",
+        "view_count": 122,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "637744",
+        "title": "방출당한 내야수의 피지컬이 미쳤다",
+        "author": "온필수",
+        "view_count": 91,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635218",
+        "title": "EX급 대장장이는 탑도 혼자 털어먹음",
+        "author": "조잘조잘",
+        "view_count": 77,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "635451",
+        "title": "해고당한 공장장이 정비소 열었더니 재벌들이 집착함",
+        "author": "금강산경",
+        "view_count": 61,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "634770",
+        "title": "S급 제조기인 줄 모르고 D급을 해고함",
+        "author": "북극사슴",
+        "view_count": 47,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "639274",
+        "title": "국가에게 버림받은 S급 힐러는 재앙급 무신이었다",
+        "author": "글술술술술",
+        "view_count": 40,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "632601",
+        "title": "이혼하고 산 무인도에서 석유가 터졌다",
+        "author": "월백남",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
