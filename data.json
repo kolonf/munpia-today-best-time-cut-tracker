@@ -787295,5 +787295,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-01T03:30:43.923431+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "631628",
+        "title": "의선은 힐링 중, 회장님은 대기 중",
+        "author": "오늘은거",
+        "view_count": 2502,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "617148",
+        "title": "아포칼립스에서 나 혼자만 돈을 쓴다",
+        "author": "아아연하게",
+        "view_count": 1510,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626622",
+        "title": "고졸 백수 월가를 뒤집다",
+        "author": "서사의정원",
+        "view_count": 937,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "626442",
+        "title": "진주만 하루 전, 태평양함대 사령관이 되었다",
+        "author": "햄버그",
+        "view_count": 685,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631562",
+        "title": "영주권만 따려는데 미국이 나를 안 놔줌",
+        "author": "정공",
+        "view_count": 513,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "618179",
+        "title": "S급 또라이들이 내 말만 듣는 줄 모르고 해고당함",
+        "author": "짙은",
+        "view_count": 407,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "635106",
+        "title": "해고당하고 이혼했는데 비트코인 발견해서 농사로 힐링함",
+        "author": "해고힐링맨",
+        "view_count": 347,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "627062",
+        "title": "장희빈의 오빠로 살아남기",
+        "author": "누텔라.",
+        "view_count": 302,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "617606",
+        "title": "월가의 전설, 알고 보니 무능한 김대리였다",
+        "author": "로디로디",
+        "view_count": 240,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625893",
+        "title": "나를 무시하던 동네 전체를 1000억으로 통째로 샀다",
+        "author": "강그리니",
+        "view_count": 200,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
