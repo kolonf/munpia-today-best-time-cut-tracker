@@ -485854,5 +485854,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-31T23:00:52.059222+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "636230",
+        "title": "이혼 후 소꿉친구인 국민 여배우와 동거합니다",
+        "author": "신윤",
+        "view_count": 716,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "636680",
+        "title": "할아버지가 남긴 땅문서가 전부 개발 예정지",
+        "author": "과치감사",
+        "view_count": 340,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "637590",
+        "title": "1986년, 천재로 회귀하다.",
+        "author": "비부란",
+        "view_count": 195,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "638267",
+        "title": "S급 헌터들이 나 없이는 공략을 못 함",
+        "author": "외길신사",
+        "view_count": 125,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "635218",
+        "title": "해고당한 서포터가 버프를 회수했다",
+        "author": "범미르",
+        "view_count": 94,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "633074",
+        "title": "아포칼립스에 내 무인도만 대박났다",
+        "author": "르블랑",
+        "view_count": 79,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "639620",
+        "title": "선협에서 도파민 중독자가 천기를 조작함",
+        "author": "도파미인",
+        "view_count": 60,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "635952",
+        "title": "미친개 용병 의사가 돌아왔다",
+        "author": "시냅스",
+        "view_count": 50,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "638010",
+        "title": "선협에서 요리수선 시스템을 각성함",
+        "author": "태영(太影)",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "633619",
+        "title": "돌싱특집 나갔더니 인생이 터졌다",
+        "author": "혜인태",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
