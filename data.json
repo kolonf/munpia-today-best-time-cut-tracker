@@ -786143,5 +786143,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-31T21:31:01.313572+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "630249",
+        "title": "돈되는 특전이 쏟아져 선협이 너무 쉬움",
+        "author": "음음123",
+        "view_count": 2627,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "624128",
+        "title": "1982",
+        "author": "팥고당",
+        "view_count": 1514,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "632944",
+        "title": "대한민국 대리가 무한 에너지로 전 세계를 줄 세우다",
+        "author": "한담고월",
+        "view_count": 982,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630602",
+        "title": "이혼 후 소꿉친구인 국민 여배우와 동거합니다",
+        "author": "신윤",
+        "view_count": 681,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631782",
+        "title": "선협에서 시체를 주울수록 강해짐",
+        "author": "진백양",
+        "view_count": 555,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631806",
+        "title": "폐공장 떠안았더니 순금과 희귀금속이 쏟아진다",
+        "author": "말랑제이",
+        "view_count": 428,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631560",
+        "title": "해고당한 날 이혼통보 받았으니 회사는 알아서 키우세요",
+        "author": "동화구연가",
+        "view_count": 354,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "630092",
+        "title": "퇴사했더니 몬스터들이 말을 걸어온다",
+        "author": "오늘도쉼",
+        "view_count": 301,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "623105",
+        "title": "러시아 제국의 성자가 되었다",
+        "author": "빅타이거",
+        "view_count": 227,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625413",
+        "title": "방출된 투수가 160km를 던짐",
+        "author": "검은은하",
+        "view_count": 170,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
