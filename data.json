@@ -784703,5 +784703,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2026-12-31T14:30:48.768275+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628887",
+        "title": "망한 신의 권능을 경매로 1000원에 샀다",
+        "author": "24시수면중",
+        "view_count": 2260,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626598",
+        "title": "위장 결혼한 아내가 10조 재벌 상속녀",
+        "author": "뒷자리",
+        "view_count": 1260,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "635891",
+        "title": "이혼 후 잭팟이 멈추지 않는다",
+        "author": "레테라투",
+        "view_count": 948,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "632912",
+        "title": "해고하셨으니 아포칼립스는 알아서 막으세요",
+        "author": "아몬드리치",
+        "view_count": 725,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629824",
+        "title": "S급 또라이들이 내 말만 듣는 줄 모르고 해고당함",
+        "author": "짙은",
+        "view_count": 536,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "628312",
+        "title": "AI 안경 들고 회귀했더니 통역이 너무 쉽다",
+        "author": "염주",
+        "view_count": 435,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "623105",
+        "title": "멸망에서 나만 예외라 동물들이랑 힐링 여행함",
+        "author": "마에스토소",
+        "view_count": 373,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "625424",
+        "title": "나를 무시하던 동네 전체를 1000억으로 통째로 샀다",
+        "author": "강그리니",
+        "view_count": 303,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "635975",
+        "title": "해고당한 날 이혼통보 받았으니 회사는 알아서 키우세요",
+        "author": "동화구연가",
+        "view_count": 239,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 198,
+        "novel_id": "629418",
+        "title": "퇴사했더니 몬스터들이 말을 걸어온다",
+        "author": "오늘도쉼",
+        "view_count": 197,
+        "substituted": true
+      }
+    },
+    "ok": true
   }
 ]
