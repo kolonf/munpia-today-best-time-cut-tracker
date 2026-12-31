@@ -485950,5 +485950,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-01T03:00:56.233115+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "635570",
+        "title": "회귀하고 부자아빠가 되었다",
+        "author": "예성",
+        "view_count": 690,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "637080",
+        "title": "퇴사했더니 몬스터들이 말을 걸어온다",
+        "author": "오늘도쉼",
+        "view_count": 356,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "635161",
+        "title": "해고당한 백수 아빠가 인류 최강이라고?",
+        "author": "블루티풀",
+        "view_count": 229,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "633387",
+        "title": "장인회사 다 키워놨더니 해고당함",
+        "author": "흑푸우",
+        "view_count": 123,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "631517",
+        "title": "귀환한 아빠가 너무 세다",
+        "author": "사바희",
+        "view_count": 97,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632721",
+        "title": "실적 뺏고 좌천시키더니, 위약금 청구서가 날아옴",
+        "author": "꿈가득남",
+        "view_count": 77,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "632732",
+        "title": "핵우산 치우길래 북핵 120기 압수합니다",
+        "author": "이소파",
+        "view_count": 65,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "639389",
+        "title": "해고당한 소드마스터는 오히려 좋다.",
+        "author": "폭파중",
+        "view_count": 53,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "638254",
+        "title": "아포칼립스에 내 아파트가 움직인다",
+        "author": "윤시온",
+        "view_count": 45,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "635891",
+        "title": "2028 한일전쟁 : 포방부 K9으로 해전을 씹어먹다",
+        "author": "계식혜",
+        "view_count": 35,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
