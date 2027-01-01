@@ -789407,5 +789407,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-01T13:30:42.354474+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632773",
+        "title": "망한 신의 권능을 경매로 1000원에 샀다",
+        "author": "24시수면중",
+        "view_count": 1868,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "638405",
+        "title": "피라미드 팔아서 미국 발명왕",
+        "author": "코락스",
+        "view_count": 1177,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633987",
+        "title": "세금 피하러 장원급제",
+        "author": "담배맛동산",
+        "view_count": 869,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "632910",
+        "title": "선협에서 전생 계승 시스템을 얻었다",
+        "author": "킹슬레이",
+        "view_count": 681,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "636373",
+        "title": "1920 미국 브로드웨이의 천재 극작가가 되었다",
+        "author": "이터널",
+        "view_count": 498,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "630136",
+        "title": "아포칼립스에 나 혼자 무한 파밍",
+        "author": "자하산장",
+        "view_count": 416,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "637565",
+        "title": "귀환한 대마법사는 소소하게 산다",
+        "author": "천서경",
+        "view_count": 350,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633277",
+        "title": "300억 백수가 찜질방에 누웠더니 다들 따라 누움",
+        "author": "챠슈",
+        "view_count": 262,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "635610",
+        "title": "퇴사하려던 김 과장, 바이오 재벌이 되다",
+        "author": "엽전한냥",
+        "view_count": 206,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631250",
+        "title": "미국땅 1평 샀더니 100평을 공짜로 받음",
+        "author": "한탄경",
+        "view_count": 165,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
