@@ -487006,5 +487006,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-02T01:30:41.816237+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "637201",
+        "title": "선협에서 남의 수명을 다 뺏음",
+        "author": "맛소금타로",
+        "view_count": 651,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "633751",
+        "title": "핵쏘고 시작하는 회귀자 대통령",
+        "author": "방구석용사",
+        "view_count": 334,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633797",
+        "title": "선협에서 전생 계승 시스템을 얻었다",
+        "author": "킹슬레이",
+        "view_count": 186,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634475",
+        "title": "주둔비 내라길래 전역합니다. 장벽은 알아서 지키세요",
+        "author": "진독자",
+        "view_count": 127,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "639503",
+        "title": "추방했으니 지구는 알아서 지키세요",
+        "author": "노란안경",
+        "view_count": 97,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "637477",
+        "title": "한국에서 쫓겨났더니 세계 유일의 안전지대를 만듦",
+        "author": "유니글로",
+        "view_count": 75,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "632874",
+        "title": "해고당한 서포터가 버프를 회수했다",
+        "author": "범미르",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "634265",
+        "title": "주둔비 내라길래 1중대 2소대는 전역합니다",
+        "author": "동시",
+        "view_count": 52,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "638521",
+        "title": "해고당했더니 거래처들이 따라왔다",
+        "author": "글쓰는랭커",
+        "view_count": 43,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "634816",
+        "title": "미국이 버린 천재, 제3차 세계대전의 판도를 바꾸다",
+        "author": "강야수",
+        "view_count": 34,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
