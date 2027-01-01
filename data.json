@@ -789599,5 +789599,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-01T14:30:40.097940+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "629540",
+        "title": "해고당하고 EX급 무공서 제작 각성함",
+        "author": "자까떼껄룩",
+        "view_count": 2202,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "633235",
+        "title": "선협에서 분신이 매일 늘어남",
+        "author": "골드별",
+        "view_count": 1232,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633987",
+        "title": "전지적 풀옵션 재벌 막내 시점으로 힐링합니다",
+        "author": "오징어금값",
+        "view_count": 887,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "627710",
+        "title": "선협의 과금전사가 되었다",
+        "author": "글호떡",
+        "view_count": 695,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "624963",
+        "title": "월가의 전설, 알고 보니 무능한 김대리였다",
+        "author": "로디로디",
+        "view_count": 522,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "631787",
+        "title": "아포칼립스에 나 혼자 무한 파밍",
+        "author": "자하산장",
+        "view_count": 429,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "628318",
+        "title": "멸망에서 나만 예외라 동물들이랑 힐링 여행함",
+        "author": "마에스토소",
+        "view_count": 344,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633277",
+        "title": "1997년, 나 혼자 170km를 던진다",
+        "author": "낡은지구9043",
+        "view_count": 274,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 179,
+        "novel_id": "634929",
+        "title": "영주권만 따려는데 미국이 나를 안 놔줌",
+        "author": "정공",
+        "view_count": 226,
+        "substituted": true
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631250",
+        "title": "미국땅 1평 샀더니 100평을 공짜로 받음",
+        "author": "한탄경",
+        "view_count": 175,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
