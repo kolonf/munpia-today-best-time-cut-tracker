@@ -790559,5 +790559,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-01T19:00:43.304063+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "628887",
+        "title": "탄핵했으면 나라는 알아서 지키세요",
+        "author": "나이와키",
+        "view_count": 2795,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "627347",
+        "title": "주둔비 내라길래 제 군단 뺍니다",
+        "author": "시간포식자",
+        "view_count": 1418,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633987",
+        "title": "선협에서 심마 면역을 숨김",
+        "author": "존매",
+        "view_count": 997,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "610745",
+        "title": "미국에서 헐값에 산 사막에 물이 터졌다",
+        "author": "글토닉",
+        "view_count": 753,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "612852",
+        "title": "가족과 힐링했더니 돈이 쌓인다",
+        "author": "방탄커피",
+        "view_count": 545,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635570",
+        "title": "대출 3억 남기고 잘린 가장이 15년 전으로 돌아갔다",
+        "author": "강그리니",
+        "view_count": 431,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "631333",
+        "title": "인생 2회차니까 우리가족은 알아서 재벌 될게요",
+        "author": "우유식빵",
+        "view_count": 339,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "631560",
+        "title": "재벌가의 베이비시터가 되었다",
+        "author": "향토문학",
+        "view_count": 276,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "626245",
+        "title": "비트코인 1조 찍고 퇴사 후 아내와 힐링합니다",
+        "author": "두유맛커피",
+        "view_count": 224,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631250",
+        "title": "퇴출됐으니 한국에는 신화 장비 안 팝니다",
+        "author": "B군",
+        "view_count": 183,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
