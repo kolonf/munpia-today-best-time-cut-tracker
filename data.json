@@ -789023,5 +789023,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-01T11:30:42.646438+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627347",
+        "title": "앞마당에 세계수를 심었다",
+        "author": "초선택자",
+        "view_count": 2707,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626924",
+        "title": "이탈리아로 귀농했더니 거물들이 매달림",
+        "author": "뜨끈아이스",
+        "view_count": 1367,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633443",
+        "title": "주식 대박날 줄 모르고 해고에 이혼당하고 버림받음",
+        "author": "늬파랑",
+        "view_count": 860,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634816",
+        "title": "다시 돌아온 괴물 스트라이커",
+        "author": "에에에",
+        "view_count": 701,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "629830",
+        "title": "전지적 풀옵션 재벌 막내 시점으로 힐링합니다",
+        "author": "오징어금값",
+        "view_count": 512,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "632765",
+        "title": "해고당하고 이혼했는데 비트코인 발견해서 농사로 힐링함",
+        "author": "해고힐링맨",
+        "view_count": 429,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "626245",
+        "title": "삼국지 : 여포의 외동딸을 임신시켰다",
+        "author": "히캣",
+        "view_count": 363,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "616346",
+        "title": "랭커들은 치트를 쓰니 저는 순수 실력으로 초월합니다",
+        "author": "노블조아",
+        "view_count": 289,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "627955",
+        "title": "정보상님, 제발 의뢰를 받아주세요",
+        "author": "태대비",
+        "view_count": 231,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "629540",
+        "title": "버림받은 E급 짐꾼, 회귀해 최초를 독식함",
+        "author": "기세(氣勢)",
+        "view_count": 183,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
