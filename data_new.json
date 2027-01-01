@@ -486910,5 +486910,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-01T17:30:48.102320+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "634719",
+        "title": "선협에서 전생 계승 시스템을 얻었다",
+        "author": "킹슬레이",
+        "view_count": 771,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "637201",
+        "title": "빙하기 D-30, 폐탄광을 지하 요새로 개조했다",
+        "author": "황금보리",
+        "view_count": 332,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "634613",
+        "title": "퇴출됐으니 한국에는 신화 장비 안 팝니다",
+        "author": "B군",
+        "view_count": 176,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "635817",
+        "title": "아기 용이랑 놀기만 했는데 헌터계가 벌벌 떰",
+        "author": "바바루",
+        "view_count": 138,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632679",
+        "title": "해고당한 서포터가 버프를 회수했다",
+        "author": "범미르",
+        "view_count": 103,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "637638",
+        "title": "무당파 둔재가 시간 정지를 숨김",
+        "author": "카페人",
+        "view_count": 80,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "635451",
+        "title": "해고당한 재벌 매니저가 엔터 인수하니 탑스타들이 집착함",
+        "author": "한꽃",
+        "view_count": 62,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "635218",
+        "title": "성인사이트에 아내 동영상이 올라왔다",
+        "author": "박석",
+        "view_count": 48,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "634770",
+        "title": "미국땅 1평 샀더니 100평을 공짜로 받음",
+        "author": "한탄경",
+        "view_count": 37,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "634236",
+        "title": "주둔비 내라길래 슬라임 1억마리 퇴근시킵니다",
+        "author": "기획자K",
+        "view_count": 33,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
