@@ -788639,5 +788639,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-01T09:37:00.181536+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632505",
+        "title": "전생을 각성한 북부 대공이 인벤토리를 숨김",
+        "author": "오브더",
+        "view_count": 2830,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "637565",
+        "title": "가족과 힐링했더니 돈이 쌓인다",
+        "author": "방탄커피",
+        "view_count": 1550,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "626910",
+        "title": "선협에서 폐품만 주워도 강해짐",
+        "author": "만점",
+        "view_count": 918,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "632420",
+        "title": "전직 국정원 요원이 사건 해결을 너무 잘함",
+        "author": "로드케이",
+        "view_count": 709,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "632910",
+        "title": "남부대공의 서자는 재앙급 무신이었다",
+        "author": "김판",
+        "view_count": 518,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "627757",
+        "title": "해고당하고 이혼했는데 비트코인 발견해서 농사로 힐링함",
+        "author": "해고힐링맨",
+        "view_count": 401,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "635662",
+        "title": "K-문화재 세공품에 재벌 거물이 집착함",
+        "author": "묵묵히간다",
+        "view_count": 347,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "637590",
+        "title": "랭커들은 치트를 쓰니 저는 순수 실력으로 초월합니다",
+        "author": "노블조아",
+        "view_count": 275,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "599072",
+        "title": "알바비 못 준대서 비트코인 캤습니다",
+        "author": "쓰리캣",
+        "view_count": 230,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625893",
+        "title": "공약대로 했을 뿐인데 역대급 대통령이 됨",
+        "author": "연무(煙霧)",
+        "view_count": 173,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
