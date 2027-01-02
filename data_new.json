@@ -487774,5 +487774,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-02T19:30:41.488264+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "633235",
+        "title": "다시 돌아온 괴물 스트라이커",
+        "author": "에에에",
+        "view_count": 623,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "635575",
+        "title": "해고 했으면 정화는 알아서 하세요",
+        "author": "커피시러러",
+        "view_count": 347,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "639044",
+        "title": "조선이 망한다길래 러시아 제국부터 합병합니다",
+        "author": "기신",
+        "view_count": 181,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "634054",
+        "title": "해고당한 서포터가 버프를 회수했다",
+        "author": "범미르",
+        "view_count": 127,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "637910",
+        "title": "해고당한 날 군함을 얻었더니 전 세계가 눈치를 봄",
+        "author": "한탄경",
+        "view_count": 88,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "635981",
+        "title": "선협에서 남들이 버린 단약으로 수련함",
+        "author": "소환왕",
+        "view_count": 71,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "635477",
+        "title": "SSS급 검술 재능 7중첩한 회귀 헌터",
+        "author": "아르케",
+        "view_count": 60,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "637741",
+        "title": "해고당했는데 잘 키운 자식들이 전부 효도함",
+        "author": "석유젤리",
+        "view_count": 48,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "638309",
+        "title": "NBA를 박살 낼 피지컬을 타고났다",
+        "author": "카스짱좋아",
+        "view_count": 36,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "634236",
+        "title": "사표 낸 다음 날 로또 1등, 딸과 세계여행 갑니다",
+        "author": "하루작가",
+        "view_count": 32,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
