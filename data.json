@@ -795071,5 +795071,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-02T17:00:42.767583+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "627417",
+        "title": "미국에서 추방당한 각성자가 너무 강함",
+        "author": "탈주병",
+        "view_count": 2668,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626622",
+        "title": "나혼자 힐링 농부 방송하는데 초월자들이 환장함",
+        "author": "라쿤캣",
+        "view_count": 1425,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "632944",
+        "title": "AI 안경 들고 회귀했더니 통역이 너무 쉽다",
+        "author": "염주",
+        "view_count": 1094,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "632912",
+        "title": "탑의 공략 대상이 너무 강함",
+        "author": "주창범",
+        "view_count": 807,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "637427",
+        "title": "나를 해고한 회사의 4조짜리 기술을 독점함",
+        "author": "또녜",
+        "view_count": 567,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "634929",
+        "title": "선협에서 시체를 주울수록 강해짐",
+        "author": "진백양",
+        "view_count": 452,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 139,
+        "novel_id": "628474",
+        "title": "추방당했으니 버프는 이자까지 쳐서 회수할게요",
+        "author": "타인증",
+        "view_count": 388,
+        "substituted": true
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "632732",
+        "title": "버림받은 사령술사는 무당이 되기로 했다",
+        "author": "선하SunHa",
+        "view_count": 315,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 178,
+        "novel_id": "637650",
+        "title": "해고당하고 F급 포식자로 재각성 했으니 다들 뒤졌어요",
+        "author": "원마운트힐",
+        "view_count": 274,
+        "substituted": true
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "631250",
+        "title": "지구로 귀환했는데 제국이 딸려왔다",
+        "author": "착둥",
+        "view_count": 199,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
