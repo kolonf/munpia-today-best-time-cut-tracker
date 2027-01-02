@@ -487678,5 +487678,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-02T18:30:42.268719+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "632641",
+        "title": "1986년, 천재로 회귀하다.",
+        "author": "비부란",
+        "view_count": 614,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "635610",
+        "title": "딸만 키웠는데 천하제일인이 되었다",
+        "author": "글럼프",
+        "view_count": 349,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "638545",
+        "title": "히틀러가 쳐들어왔길래 폴란드에 k2 전차를 납품합니다",
+        "author": "마음의음식",
+        "view_count": 190,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "639726",
+        "title": "폭군 협회장이 일을 너무 잘함",
+        "author": "도도새사촌",
+        "view_count": 130,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "639503",
+        "title": "삼국지 : 미방인데 관우가 안 죽여 준다",
+        "author": "갈색쥐",
+        "view_count": 90,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "634243",
+        "title": "방출당한 내야수의 피지컬이 미쳤다",
+        "author": "온필수",
+        "view_count": 72,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "636552",
+        "title": "탑에서 밥만 했는데 보스들이 단골 됨",
+        "author": "버머랜드",
+        "view_count": 59,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "639572",
+        "title": "식량도 안 주니까 북부는 독립하겠습니다",
+        "author": "랜디본즈",
+        "view_count": 51,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "638727",
+        "title": "이혼당하고 회귀한 나는 이런 선택을 해버림",
+        "author": "시온유",
+        "view_count": 38,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "633619",
+        "title": "해고당했는데 아내가 너무 좋아함",
+        "author": "최강이",
+        "view_count": 31,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
