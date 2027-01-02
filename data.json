@@ -795551,5 +795551,101 @@
       }
     },
     "ok": true
+  },
+  {
+    "timestamp": "2027-01-02T19:30:41.026024+09:00",
+    "ranks": {
+      "20": {
+        "target_rank": 20,
+        "actual_rank": 20,
+        "novel_id": "634816",
+        "title": "돈되는 특전이 쏟아져 선협이 너무 쉬움",
+        "author": "음음123",
+        "view_count": 2728,
+        "substituted": false
+      },
+      "40": {
+        "target_rank": 40,
+        "actual_rank": 40,
+        "novel_id": "626622",
+        "title": "나혼자 힐링 농부 방송하는데 초월자들이 환장함",
+        "author": "라쿤캣",
+        "view_count": 1542,
+        "substituted": false
+      },
+      "60": {
+        "target_rank": 60,
+        "actual_rank": 60,
+        "novel_id": "633443",
+        "title": "이혼했더니 자산이 미친듯 늘어남",
+        "author": "차원의방",
+        "view_count": 1088,
+        "substituted": false
+      },
+      "80": {
+        "target_rank": 80,
+        "actual_rank": 80,
+        "novel_id": "630602",
+        "title": "국가에 버림받은 S급 헌터는 포탑으로 나라를 세움",
+        "author": "시공전사",
+        "view_count": 756,
+        "substituted": false
+      },
+      "100": {
+        "target_rank": 100,
+        "actual_rank": 100,
+        "novel_id": "633987",
+        "title": "월가의 전설, 알고 보니 무능한 김대리였다",
+        "author": "로디로디",
+        "view_count": 584,
+        "substituted": false
+      },
+      "120": {
+        "target_rank": 120,
+        "actual_rank": 120,
+        "novel_id": "633327",
+        "title": "무능했던 재벌가 삼남이 회귀해 모두 집어삼킨다",
+        "author": "창조소설러",
+        "view_count": 476,
+        "substituted": false
+      },
+      "140": {
+        "target_rank": 140,
+        "actual_rank": 140,
+        "novel_id": "633797",
+        "title": "웃기고 멋진 놈, 강자강이 돌아왔다.",
+        "author": "통조림9호",
+        "view_count": 388,
+        "substituted": false
+      },
+      "160": {
+        "target_rank": 160,
+        "actual_rank": 160,
+        "novel_id": "633277",
+        "title": "3조 파워볼 당첨! 구단주로 신분상승",
+        "author": "웹소라디오",
+        "view_count": 315,
+        "substituted": false
+      },
+      "180": {
+        "target_rank": 180,
+        "actual_rank": 180,
+        "novel_id": "625626",
+        "title": "해고당한 날 이혼통보 받았으니 회사는 알아서 키우세요",
+        "author": "동화구연가",
+        "view_count": 249,
+        "substituted": false
+      },
+      "200": {
+        "target_rank": 200,
+        "actual_rank": 200,
+        "novel_id": "625413",
+        "title": "딸이 장난감인 줄 알고 숨긴 USB에 비트코인이 있었다",
+        "author": "과치감사",
+        "view_count": 203,
+        "substituted": false
+      }
+    },
+    "ok": true
   }
 ]
